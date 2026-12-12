@@ -1,0 +1,30 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+tunnel.env
+!tunnel.env.example
+**/monitor.local.json
+
+# Environments, builds, caches
+**/.venv/
+**/node_modules/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+
+# Data
+backend/var/
+**/*.db
+**/*.sqlite*
+backups/
+**/*.log
+frontend/public/ocr/
+
+# Capstone document builds
+docs/capstone/dist/
+docs/capstone/report/_report.html
+*.tsbuildinfo
