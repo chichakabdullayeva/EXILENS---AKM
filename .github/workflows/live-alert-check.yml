@@ -1,0 +1,96 @@
+name: EXILENS live alert check
+on:
+  workflow_dispatch:
+    inputs:
+      send_telegram:
+        description: Send the test finding to the configured Telegram chat
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: exilens-live-alert-check
+  cancel-in-progress: false
+jobs:
+  live-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - run: python -m pip install -r requirements.txt
+        working-directory: backend
+      - name: Check the AKM test paste and deliver its Telegram alert
+        env:
+          SEND_TELEGRAM: ${{ inputs.send_telegram }}
+          DATABASE_URL: ${{ secrets.EXILENS_ALERT_DATABASE_URL }}
+          EXILENS_TEST_BOT_TOKEN: ${{ secrets.EXILENS_ALERT_BOT_TOKEN }}
+          EXILENS_TEST_CHAT_ID: ${{ secrets.EXILENS_ALERT_CHAT_ID }}
+        working-directory: backend
+        run: |
+          python - <<'PY'
+          import hashlib
+          import os
+
+          from sqlalchemy import select
+
+          from app.collectors.pastes import scan_configured_pastes
+          from app.db import get_session, init_db
+          from app.dispatch import deliver
+          from app.models import Asset, Delivery, Finding, FindingAsset
+
+          send_telegram = os.environ["SEND_TELEGRAM"] == "true"
+          required = ["DATABASE_URL"]
+          if send_telegram:
+              required.extend(("EXILENS_TEST_BOT_TOKEN", "EXILENS_TEST_CHAT_ID"))
+          for name in required:
+              if not os.environ.get(name):
+                  raise SystemExit(f"Missing workflow secret for {name}")
+
+          company_id, asset_id = 2, 5
+          domain = "exilens.duckdns.org"
+          url = "https://pastebin.com/raw/52dxbY47"
+          digest = "cafc4ee09427b19a9942ea21e35ed7066487153d35fe2c0af4458b620367ee18"
+          try:
+              init_db()
+              with get_session() as db:
+                  asset = db.get(Asset, asset_id)
+                  if not asset or (asset.company_id, asset.kind, asset.value) != (
+                      company_id, "Domain", domain
+                  ) or not asset.verified_at:
+                      raise SystemExit("Verified AKM test domain was not found in this database")
+
+              _, errors = scan_configured_pastes(asset_id=asset_id, urls=[url])
+              if errors:
+                  raise SystemExit("Paste collection failed: " + errors[0])
+
+              # The finding stores a hash of its indicator, which is already a document hash.
+              indicator_digest = hashlib.sha256(digest.encode()).hexdigest()
+              with get_session() as db:
+                  finding_id = db.scalar(
+                      select(Finding.id).join(FindingAsset)
+                      .where(FindingAsset.asset_id == asset_id, Finding.source_url == url,
+                             Finding.entity_type == "document_fragment", Finding.entity_sha256 == indicator_digest)
+                  )
+              if finding_id is None:
+                  raise SystemExit("Test document did not match. Check its SHA-256 asset.")
+
+              if send_telegram:
+                  deliver(company_id, {"telegram": {
+                      "token_env": "EXILENS_TEST_BOT_TOKEN",
+                      "chat": os.environ["EXILENS_TEST_CHAT_ID"],
+                  }}, finding_id=finding_id)
+              with get_session() as db:
+                  delivery = db.get(Delivery, (finding_id, "telegram"))
+                  status = delivery.status if delivery else "Not queued"
+              print(f"Finding #{finding_id}: Telegram delivery {status}")
+              expected = ("Sent",) if send_telegram else ("Pending", "Sent")
+              if status not in expected:
+                  raise SystemExit("Check priority or Telegram settings before retrying.")
+          except Exception as exc:
+              raise SystemExit(f"Alert check failed ({type(exc).__name__}).") from None
+          PY

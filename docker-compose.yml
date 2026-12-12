@@ -1,0 +1,73 @@
+# Local/pilot stack: PostgreSQL 17, the API + React app, and the scheduled worker.
+# Ports bind to 127.0.0.1 only. Public access: the optional "tunnel" profile (Cloudflare Tunnel) or a TLS reverse proxy.
+#   docker compose --env-file .env up -d --build
+name: exilens-react
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-exilens}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: ${POSTGRES_DB:-exilens}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  web:
+    build: .
+    image: exilens-react:local
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-exilens}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-exilens}
+      EXILENS_SECURE_COOKIES: ${EXILENS_SECURE_COOKIES:-1}
+    ports:
+      - "127.0.0.1:${EXILENS_WEB_PORT:-8000}:8000"
+
+  worker:
+    image: exilens-react:local
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+      web:
+        condition: service_started
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-exilens}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-exilens}
+      EXILENS_MONITOR_CONFIG: ${EXILENS_MONITOR_CONFIG:-{"monitors":[]}}
+    command: ["python", "monitor.py", "--config-env"]
+    healthcheck:
+      disable: true
+
+  # Public access through Cloudflare Tunnel (outbound-only connection; no inbound ports are opened).
+  # The token is kept in tunnel.env so it is not injected into the application containers.
+  #   docker compose --env-file .env --profile tunnel up -d
+  tunnel:
+    profiles: ["tunnel"]
+    image: cloudflare/cloudflared:latest
+    restart: unless-stopped
+    depends_on:
+      web:
+        condition: service_healthy
+    env_file:
+      - path: tunnel.env
+        required: true
+    command: ["tunnel", "--no-autoupdate", "run"]
+    healthcheck:
+      disable: true
+
+volumes:
+  postgres_data:
