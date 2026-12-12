@@ -1,0 +1,27 @@
+npm notice run exilens-web@1.0.0 npx
+npm notice run playwright test
+[WebServer] INFO:     Started server process [524]
+[WebServer] INFO:     Waiting for application startup.
+[WebServer] INFO:     Application startup complete.
+[WebServer] INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+
+Running 15 tests using 1 worker
+
+  ok  1 e2e\visual.spec.ts:43:1 › authentication screens (7.6s)
+  ok  2 e2e\visual.spec.ts:63:1 › all workspace screens at every viewport (Owner, English) (35.3s)
+  ok  3 e2e\visual.spec.ts:80:1 › Azerbaijani and Russian layouts (29.5s)
+  ok  4 e2e\visual.spec.ts:97:1 › analyst views (9.1s)
+  ok  5 e2e\visual.spec.ts:106:1 › dialogs, dropdowns, drawers, focus, loading and error states (9.6s)
+  ok  6 e2e\visual.spec.ts:169:1 › automated accessibility scan (axe, WCAG 2.1 A/AA) (13.1s)
+  ok  7 e2e\workflows.spec.ts:16:1 › register, sign out and sign in again (1.2s)
+  ok  8 e2e\workflows.spec.ts:40:1 › wrong password shows an error and does not sign in (582ms)
+  ok  9 e2e\workflows.spec.ts:49:1 › overview shows real counts that match the findings list (992ms)
+  ok 10 e2e\workflows.spec.ts:67:1 › search, open a finding, record a decision and create an investigation (1.9s)
+  ok 11 e2e\workflows.spec.ts:113:1 › assets show DNS instructions and sources require a verified domain (1.0s)
+  ok 12 e2e\workflows.spec.ts:127:1 › alerts and reports use real records and download a masked CSV (1.2s)
+  ok 13 e2e\workflows.spec.ts:142:1 › language switch translates the shell and persists (982ms)
+  ok 14 e2e\workflows.spec.ts:156:1 › analyst sees the workspace but not owner controls (874ms)
+  ok 15 e2e\workflows.spec.ts:178:1 › one tenant cannot read another tenant through the browser session (1.1s)
+
+  15 passed (2.0m)
+exit=0

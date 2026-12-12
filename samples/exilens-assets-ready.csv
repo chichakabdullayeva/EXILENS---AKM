@@ -1,0 +1,11 @@
+type,value,priority
+Domain,exilens.site,Critical
+Domain,www.exilens.site,High
+Email,security@exilens.site,Critical
+Email,admin@exilens.site,Critical
+Email,info@exilens.site,High
+Email,support@exilens.site,High
+Email,test-user@exilens.site,Medium
+Brand,EXILENS,High
+Repository,exilens-akm/EXILENS,High
+Project reference,EXILENS Capstone,Medium

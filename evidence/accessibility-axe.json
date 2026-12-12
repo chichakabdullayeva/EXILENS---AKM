@@ -1,0 +1,35 @@
+{
+  "login": {
+    "violations": []
+  },
+  "overview": {
+    "violations": []
+  },
+  "findings": {
+    "violations": []
+  },
+  "assets": {
+    "violations": []
+  },
+  "attack-surface": {
+    "violations": []
+  },
+  "sources": {
+    "violations": []
+  },
+  "investigations": {
+    "violations": []
+  },
+  "alerts": {
+    "violations": []
+  },
+  "analysis": {
+    "violations": []
+  },
+  "reports": {
+    "violations": []
+  },
+  "settings": {
+    "violations": []
+  }
+}

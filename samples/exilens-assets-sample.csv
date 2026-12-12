@@ -1,0 +1,18 @@
+# EXILENS asset import sample. Assets -> Import assets -> "Choose a CSV or text file".
+# Lines starting with # are ignored. Columns: type,value,priority (priority: Low, Medium, High, Critical).
+# Replace the example values with your own. 203.0.113.x and AS64500 are documentation-only values.
+type,value,priority
+Domain,exilens.site,Critical
+Domain,app.exilens.site,High
+Email,security@exilens.site,Critical
+Email,admin@exilens.site,Critical
+Email,support@exilens.site,High
+Email,hr@exilens.site,High
+IP,203.0.113.10,Medium
+IP,203.0.113.11,Medium
+ASN,AS64500,Low
+Repository,exilens-akm/EXILENS,High
+Brand,EXILENS,Medium
+Project reference,Project Sentinel,Medium
+Cloud tenant,exilens-prod,High
+Key identifier,Production API key,High
