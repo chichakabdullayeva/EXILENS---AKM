@@ -1,0 +1,315 @@
+/* Fonts are bundled locally (no CDN). */
+@import '@fontsource/ibm-plex-sans/400.css';
+@import '@fontsource/ibm-plex-sans/500.css';
+@import '@fontsource/ibm-plex-sans/600.css';
+@import '@fontsource/ibm-plex-sans/700.css';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/500.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Design tokens: near-black surfaces in three steps (page, chrome, panel), hairline borders and the brand crimson as the
+     one accent. Risk red in the charts is a lighter coral, so a High finding never reads as a button. */
+  --ex-bg: #08090c;
+  --ex-surface: #0e1015;
+  --ex-card: #0f1217;
+  --ex-card-hover: #141820;
+  --ex-border: #1d222a;
+  --ex-border-strong: #2a313b;
+  --ex-text: #e8eaed;
+  --ex-text-muted: #9aa3af;
+  --ex-text-dim: #6b7280;
+  --ex-crimson: #e11d48;
+  --ex-high: #e11d48;
+  --ex-medium: #f59e0b;
+  --ex-low: #64748b;
+  --ex-success: #10b981;
+  --ex-info: #38bdf8;
+  --ex-radius: 4px;
+  --ex-th: #0c0f13;
+  --ex-header-h: 64px;
+  --ex-sidebar-w: 280px;
+  --ex-selection: rgb(var(--c-accent-500) / 0.45);
+  --ex-scrollbar: #27272a;
+  --ex-scrollbar-hover: #3f3f46;
+  --ex-high-card: #0f1217;
+  /* Solid surfaces (the names stay for the components that use them; nothing is translucent any more). */
+  --ex-page: #08090c;
+  --ex-chrome: #0c0e12;
+  --ex-glass: #0f1217;
+  --ex-glass-strong: #13171d;
+  --ex-glass-border: #1d222a;
+  --ex-glass-shadow: none;
+  --ex-field: #0a0c10;
+  --ex-row-hover: rgba(255, 255, 255, 0.025);
+  /* Theme palette as RGB channels (tailwind.config.js). Dark is the default. */
+  --c-white: 240 242 245;
+  --c-card: 15 18 23;
+  --c-ink-950: 6 7 9;
+  --c-ink-900: 8 9 12;
+  --c-ink-850: 14 16 21;
+  --c-ink-800: 19 23 29;
+  --c-ink-750: 24 28 36;
+  --c-ink-700: 29 34 42;
+  --c-ink-600: 42 49 59;
+  /* Accent = the brand crimson (buttons, active navigation, focus, links). */
+  --c-accent-300: 253 164 175;
+  --c-accent-400: 251 113 133;
+  --c-accent-500: 190 18 60;
+  --c-accent-600: 159 18 57;
+  --c-zinc-100: 244 244 245;
+  --c-zinc-200: 228 228 231;
+  --c-zinc-300: 212 212 216;
+  --c-zinc-400: 161 161 170;
+  --c-zinc-500: 134 134 145;  /* 4.5:1 on the darkest surface, for the small labels */
+  --c-zinc-600: 82 82 91;
+  --c-zinc-700: 63 63 70;
+  --c-zinc-800: 39 39 42;
+  --c-crimson-300: 253 164 175;
+  --c-crimson-400: 251 113 133;
+  --c-crimson-700: 159 18 57;
+  --c-crimson-800: 136 19 55;
+  --c-crimson-900: 76 5 25;
+  --c-sky-200: 186 230 253;
+  --c-sky-300: 125 211 252;
+  --c-sky-400: 56 189 248;
+  --c-emerald-300: 110 231 183;
+  --c-emerald-400: 52 211 153;
+  --c-amber-300: 252 211 77;
+  --c-slate-300: 203 213 225;
+  --c-violet-300: 196 181 253;
+  --c-cyan-300: 103 232 249;
+  color-scheme: dark;
+}
+
+/* Light theme: surfaces become light, text tokens dark, and accent text darker so it keeps WCAG AA contrast. */
+:root[data-theme='light'] {
+  --ex-bg: #f5f6f8;
+  --ex-surface: #ffffff;
+  --ex-card: #ffffff;
+  --ex-card-hover: #f8f9fb;
+  --ex-border: #e3e6ec;
+  --ex-border-strong: #cfd4dc;
+  --ex-text: #18181b;
+  --ex-text-muted: #52525b;
+  --ex-text-dim: #63636b;
+  --ex-selection: rgb(var(--c-accent-500) / 0.22);
+  --ex-scrollbar: #d4d4d8;
+  --ex-scrollbar-hover: #a1a1aa;
+  --ex-high-card: #ffffff;
+  --ex-page: #f4f6f8;
+  --ex-chrome: #ffffff;
+  --ex-glass: #ffffff;
+  --ex-glass-strong: #ffffff;
+  --ex-glass-border: #e1e5eb;
+  --ex-glass-shadow: none;
+  --ex-th: #f7f8fa;
+  --ex-field: #ffffff;
+  --ex-row-hover: rgba(15, 23, 42, 0.025);
+  --c-white: 17 24 39;
+  --c-card: 255 255 255;
+  --c-accent-300: 136 19 55;
+  --c-accent-400: 159 18 57;
+  --c-accent-500: 190 18 60;
+  --c-accent-600: 159 18 57;
+  --c-ink-950: 236 238 242;
+  --c-ink-900: 245 246 248;
+  --c-ink-850: 255 255 255;
+  --c-ink-800: 255 255 255;
+  --c-ink-750: 240 242 245;
+  --c-ink-700: 227 230 236;
+  --c-ink-600: 207 212 220;
+  --c-zinc-100: 24 24 27;
+  --c-zinc-200: 39 39 42;
+  --c-zinc-300: 63 63 70;
+  --c-zinc-400: 82 82 91;
+  --c-zinc-500: 99 99 107;
+  --c-zinc-600: 161 161 170;
+  --c-zinc-700: 212 212 216;
+  --c-zinc-800: 228 228 231;
+  --c-crimson-300: 159 18 57;
+  --c-crimson-400: 190 18 60;
+  --c-crimson-700: 253 164 175;
+  --c-crimson-800: 254 205 211;
+  --c-crimson-900: 255 228 230;
+  --c-sky-200: 7 89 133;
+  --c-sky-300: 3 105 161;
+  --c-sky-400: 2 132 199;
+  --c-emerald-300: 6 95 70;
+  --c-emerald-400: 6 95 70;
+  --c-amber-300: 146 64 14;
+  --c-slate-300: 51 65 85;
+  --c-violet-300: 109 40 217;
+  --c-cyan-300: 14 116 144;
+  color-scheme: light;
+}
+
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+  body {
+    @apply font-sans text-zinc-100 antialiased;
+    background-color: var(--ex-page);
+  }
+  ::selection {
+    background: var(--ex-selection);
+    color: rgb(var(--c-white));
+  }
+  :focus-visible {
+    outline: 2px solid rgb(var(--c-accent-400));
+    outline-offset: 2px;
+  }
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--ex-scrollbar);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--ex-scrollbar-hover);
+  }
+}
+
+@layer components {
+  /* Panel: solid surface, hairline border, small radius. */
+  .ex-card {
+    position: relative;
+    border-radius: var(--ex-radius);
+    border: 1px solid var(--ex-border);
+    background: var(--ex-card);
+    box-shadow: var(--ex-glass-shadow);
+  }
+  /* A card with an open menu stays above its neighbours. */
+  .ex-card:focus-within {
+    z-index: 20;
+  }
+  .ex-glass {
+    border: 1px solid var(--ex-border-strong);
+    background: var(--ex-glass-strong);
+  }
+  .ex-card-pad {
+    @apply p-4 sm:p-5;
+  }
+  .ex-label {
+    @apply mb-1.5 block text-[13px] font-medium text-zinc-300;
+  }
+  .ex-input {
+    @apply w-full rounded border px-2.5 py-[7px] text-sm text-zinc-100 placeholder:text-zinc-500
+      transition-colors focus:border-accent-500 focus:outline-none focus:ring-2 focus:ring-accent-500/25 disabled:opacity-60;
+    border-color: var(--ex-border-strong);
+    background-color: var(--ex-field);
+  }
+  .ex-btn {
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded px-3 py-1.5 text-[13px] font-medium transition-colors
+      disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .ex-btn-primary {
+    @apply ex-btn border border-accent-600 bg-accent-500 text-snow hover:bg-accent-600;
+  }
+  /* Disabled primary: neutral, so it never reads as a dimmed brand colour. */
+  .ex-btn-primary:disabled {
+    @apply border-ink-600 bg-ink-750 text-zinc-400 opacity-100;
+  }
+  .ex-btn-secondary {
+    @apply ex-btn border text-zinc-200 hover:text-white;
+    border-color: var(--ex-border-strong);
+    background-color: var(--ex-glass-strong);
+  }
+  .ex-btn-secondary:hover:not(:disabled) {
+    background-color: var(--ex-card-hover);
+  }
+  .ex-btn-ghost {
+    @apply ex-btn text-zinc-300 hover:bg-white/5 hover:text-white;
+  }
+  .ex-btn-danger {
+    @apply ex-btn border border-crimson-800 bg-crimson-900/40 text-crimson-400 hover:bg-crimson-900/70;
+  }
+  .ex-table th {
+    @apply whitespace-nowrap border-b px-4 py-2 text-left text-xs font-medium text-zinc-400;
+    border-color: var(--ex-border);
+    background: var(--ex-th);
+  }
+  .ex-table td {
+    @apply px-4 py-2 align-middle text-[13px] text-zinc-200;
+  }
+  .ex-mono {
+    @apply font-mono text-[12.5px];
+  }
+}
+
+/* Public pages: a faint measuring grid that fades out towards the bottom (decoration only). */
+.ex-grid-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgb(var(--c-white) / 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--c-white) / 0.045) 1px, transparent 1px);
+  background-size: 44px 44px;
+  background-position: -1px -1px;
+  -webkit-mask-image: radial-gradient(ellipse 90% 75% at 50% 0%, #000 30%, transparent 100%);
+  mask-image: radial-gradient(ellipse 90% 75% at 50% 0%, #000 30%, transparent 100%);
+}
+
+/* Public-page motion. Everything below only runs when the visitor has not asked for reduced motion; otherwise the
+   elements simply show their final state. Only opacity, transform and a fading row tint move, never text colour. */
+.ex-scan { display: none; }
+
+@keyframes ex-rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@keyframes ex-feed-in {
+  0% { opacity: 0; transform: translateY(-10px); background-color: rgb(var(--c-accent-500) / 0.16); }
+  25% { opacity: 1; transform: none; }
+  100% { background-color: rgb(var(--c-accent-500) / 0); }
+}
+@keyframes ex-pulse {
+  0% { box-shadow: 0 0 0 0 rgb(var(--c-accent-500) / 0.6); }
+  70%, 100% { box-shadow: 0 0 0 6px rgb(var(--c-accent-500) / 0); }
+}
+@keyframes ex-scan { from { top: -140px; } to { top: 100%; } }
+@keyframes ex-draw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+@media (prefers-reduced-motion: no-preference) {
+  .ex-rise { animation: ex-rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; animation-delay: var(--d, 0ms); }
+  .ex-feed-in { animation: ex-feed-in 2.4s ease-out both; box-shadow: inset 2px 0 0 rgb(var(--c-accent-500)); }
+  .ex-live-dot { animation: ex-pulse 1.8s ease-out infinite; }
+  .ex-reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.7s ease-out, transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.2s;
+    transition-delay: var(--d, 0ms);
+  }
+  .ex-reveal.is-in { opacity: 1; transform: none; }
+  .ex-draw { transform: scaleX(0); transform-origin: left; }
+  .is-in .ex-draw { animation: ex-draw 1.4s cubic-bezier(0.4, 0, 0.2, 1) 0.2s both; }
+  .ex-scan {
+    display: block;
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 140px;
+    background: linear-gradient(180deg, transparent, rgb(var(--c-accent-500) / 0.07));
+    border-bottom: 1px solid rgb(var(--c-accent-500) / 0.35);
+    animation: ex-scan 7s linear infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

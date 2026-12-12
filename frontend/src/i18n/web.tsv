@@ -1,0 +1,1468 @@
+12 to 256 characters.	12–256 simvol.	От 12 до 256 символов.
+A workspace Owner can connect Jira Cloud in Settings.	İş sahəsinin sahibi Jira Cloud-u Parametrlərdə qoşa bilər.	Владелец рабочего пространства может подключить Jira Cloud в настройках.
+ASN	ASN	ASN
+Account	Hesab	Учётная запись
+Account menu	Hesab menyusu	Меню учётной записи
+Actions	Əməliyyatlar	Действия
+After saving, publish the DNS TXT record shown for the domain and verify it to unlock live sources.	Saxladıqdan sonra domen üçün göstərilən DNS TXT qeydini dərc edin və canlı mənbələri açmaq üçün onu təsdiqləyin.	После сохранения опубликуйте показанную DNS TXT-запись домена и подтвердите её, чтобы открыть живые источники.
+Alerts are queued for confirmed or high-priority exposures on monitored assets.	Xəbərdarlıqlar izlənən aktivlərdəki təsdiqlənmiş və ya yüksək prioritetli ifşalar üçün növbəyə qoyulur.	Оповещения ставятся в очередь для подтверждённых или высокоприоритетных утечек по отслеживаемым активам.
+Alerts: {count} pending deliveries	Xəbərdarlıqlar: {count} gözləyən çatdırılma	Оповещения: ожидают доставки — {count}
+All channels	Bütün kanallar	Все каналы
+All severities	Bütün ciddilik səviyyələri	Любая критичность
+All sources	Bütün mənbələr	Все источники
+All statuses	Bütün statuslar	Все статусы
+All time	Bütün dövr	За всё время
+Already have an account?	Artıq hesabınız var?	Уже есть учётная запись?
+Alternative explanation	Alternativ izah	Альтернативное объяснение
+Analyst access: source configuration is managed by workspace Owners.	Analitik girişi: mənbə konfiqurasiyasını iş sahəsinin sahibləri idarə edir.	Доступ аналитика: источники настраивают владельцы рабочего пространства.
+Analyst access: you can review assets. Owners register assets, verify domains and change priorities.	Analitik girişi: aktivlərə baxa bilərsiniz. Sahiblər aktivləri qeydiyyata alır, domenləri təsdiqləyir və prioritetləri dəyişir.	Доступ аналитика: вы можете просматривать активы. Владельцы регистрируют активы, подтверждают домены и меняют приоритеты.
+Approved public sources only	Yalnız təsdiqlənmiş açıq mənbələr	Только разрешённые открытые источники
+Asset relationships	Aktiv əlaqələri	Связи активов
+Asset saved.	Aktiv saxlanıldı.	Актив сохранён.
+Assets and domains	Aktivlər və domenlər	Активы и домены
+Associated findings	Əlaqəli tapıntılar	Связанные находки
+Attribution decision saved.	Atribusiya qərarı saxlanıldı.	Решение об атрибуции сохранено.
+CSV export downloaded.	CSV ixracı endirildi.	Экспорт CSV загружен.
+Cancel	Ləğv et	Отмена
+Category priorities override asset priorities when scoring business impact. Each change is versioned.	Biznes təsiri hesablanarkən kateqoriya prioritetləri aktiv prioritetlərini əvəz edir. Hər dəyişiklik versiyalanır.	При оценке влияния на бизнес приоритеты категорий заменяют приоритеты активов. Каждое изменение версионируется.
+Check the highlighted fields.	Qeyd olunmuş sahələri yoxlayın.	Проверьте выделенные поля.
+Close	Bağla	Закрыть
+Close navigation	Naviqasiyanı bağla	Закрыть навигацию
+Company name	Şirkət adı	Название компании
+Company-owned bot and group	Şirkətə məxsus bot və qrup	Собственный бот и группа компании
+Confirm password	Parolu təsdiqləyin	Подтвердите пароль
+Content versions	Məzmun versiyaları	Версии содержимого
+Copy	Kopyala	Копировать
+Counts are delivery records written by the alert queue and the scheduled worker. Sent means the worker recorded a successful send.	Saylar xəbərdarlıq növbəsi və planlı işçi prosesin yazdığı çatdırılma qeydləridir. «Göndərildi» işçi prosesin uğurlu göndərişi qeyd etdiyi deməkdir.	Счётчики — это записи доставки, созданные очередью оповещений и плановым обработчиком. «Отправлено» означает, что обработчик зафиксировал успешную отправку.
+Create a workspace	İş sahəsi yaradın	Создать рабочее пространство
+Create investigation	Araşdırma yarat	Создать расследование
+Create the account here and share the password through a secure channel. Email invitations are not supported.	Hesabı burada yaradın və parolu təhlükəsiz kanalla paylaşın. E-poçt dəvətləri dəstəklənmir.	Создайте учётную запись здесь и передайте пароль по защищённому каналу. Приглашения по электронной почте не поддерживаются.
+Create workspace	İş sahəsi yarat	Создать пространство
+Cross-origin request refused.	Başqa mənşəli sorğu rədd edildi.	Междоменный запрос отклонён.
+DNS changes can take time to propagate. Verification checks the live record; it never succeeds without it.	DNS dəyişikliklərinin yayılması vaxt apara bilər. Təsdiq canlı qeydi yoxlayır və onsuz heç vaxt uğurlu olmur.	Распространение изменений DNS может занять время. Проверка смотрит действующую запись и без неё не проходит.
+Daily limit	Gündəlik limit	Дневной лимит
+Daily totals, UTC	Gündəlik cəmlər, UTC	Итоги по дням, UTC
+Detected	Aşkarlandı	Обнаружено
+Detection timeline	Aşkarlanma xronologiyası	Хронология обнаружения
+Detector reasons	Detektorun səbəbləri	Причины детектора
+Domain ownership verified.	Domen sahibliyi təsdiqləndi.	Владение доменом подтверждено.
+Enter a company name of up to 120 characters.	Şirkət adı ən çox 120 simvol ola bilər.	Название компании должно содержать не более 120 символов.
+Every save records a note in the investigation timeline.	Hər saxlama araşdırma xronologiyasına qeyd əlavə edir.	Каждое сохранение добавляет заметку в хронологию расследования.
+Every workspace is isolated	Hər iş sahəsi təcrid olunub	Каждое рабочее пространство изолировано
+Evidence	Sübut	Доказательство
+Evidence is masked by default	Sübutlar standart olaraq maskalanır	Доказательства маскируются по умолчанию
+Excluded	Daxil edilməyib	Исключены
+Expiring, owner-recorded relationships between registered assets.	Qeydiyyatlı aktivlər arasında sahibin qeyd etdiyi müddətli əlaqələr.	Связи между зарегистрированными активами, записанные владельцем, с ограниченным сроком.
+Export CSV	CSV ixrac et	Экспорт CSV
+Export failed.	İxrac alınmadı.	Экспорт не выполнен.
+Exposure policies	İfşa siyasətləri	Политики утечек
+Exposure states	İfşa vəziyyətləri	Состояния утечек
+Filter findings	Tapıntıları süz	Фильтр находок
+Finding #{id}	Tapıntı #{id}	Находка #{id}
+Findings awaiting an attribution decision	Atribusiya qərarı gözləyən tapıntılar	Находки, ожидающие решения об атрибуции
+Findings over time: {count} findings in the selected period	Zamana görə tapıntılar: seçilmiş dövrdə {count} tapıntı	Находки во времени: {count} за выбранный период
+First rows	İlk sətirlər	Первые строки
+Health	Vəziyyət	Состояние
+Hide password	Parolu gizlət	Скрыть пароль
+IP	IP	IP
+Included	Daxil edilib	Включены
+Indicators are masked	Göstəricilər maskalanıb	Индикаторы замаскированы
+Invalid login.	Yanlış giriş.	Неверные данные для входа.
+Investigation	Araşdırma	Расследование
+Investigation #{id} opened.	Araşdırma #{id} açıldı.	Расследование #{id} открыто.
+Investigation timeline	Araşdırma xronologiyası	Хронология расследования
+Investigation unavailable.	Araşdırma əlçatan deyil.	Расследование недоступно.
+Investigation updated.	Araşdırma yeniləndi.	Расследование обновлено.
+Jira ticket {key} linked.	Jira tiketi {key} bağlandı.	Тикет Jira {key} связан.
+Language	Dil	Язык
+Language: {language}	Dil: {language}	Язык: {language}
+Last 14 days	Son 14 gün	Последние 14 дней
+Last 30 days	Son 30 gün	Последние 30 дней
+Last 7 days	Son 7 gün	Последние 7 дней
+Last 90 days	Son 90 gün	Последние 90 дней
+Last check	Son yoxlama	Последняя проверка
+Latest 100 checks for this workspace.	Bu iş sahəsi üçün son 100 yoxlama.	Последние 100 проверок этого рабочего пространства.
+Loading…	Yüklənir…	Загрузка…
+Masked indicator	Maskalanmış göstərici	Замаскированный индикатор
+Masked indicators	Maskalanmış göstəricilər	Замаскированные индикаторы
+Matching content versions recorded for this workspace (URLs without query strings).	Bu iş sahəsi üçün qeydə alınmış uyğun məzmun versiyaları (sorğu sətri olmadan URL-lər).	Совпавшие версии содержимого этого рабочего пространства (URL без строки запроса).
+Missing fact	Çatışmayan fakt	Недостающий факт
+Monitoring execution history	Monitorinq icra tarixçəsi	История выполнения мониторинга
+Monitoring health	Monitorinqin vəziyyəti	Состояние мониторинга
+Monitoring policies	Monitorinq siyasətləri	Политики мониторинга
+More results available — refine the search.	Daha çox nəticə var — axtarışı dəqiqləşdirin.	Есть ещё результаты — уточните запрос.
+Most affected assets	Ən çox təsirlənən aktivlər	Наиболее затронутые активы
+Name	Ad	Имя
+Navigate	Keçid	Перемещение
+New Jira tickets cannot be created for this workspace until a connection is saved again.	Bağlantı yenidən saxlanılana qədər bu iş sahəsi üçün yeni Jira tiketləri yaradıla bilməz.	Новые тикеты Jira для этого пространства нельзя будет создать, пока подключение не будет сохранено снова.
+New findings appear after an approved source check.	Yeni tapıntılar təsdiqlənmiş mənbə yoxlamasından sonra görünür.	Новые находки появляются после проверки разрешённого источника.
+New to EXILENS?	EXILENS-də yenisiniz?	Впервые в EXILENS?
+Newest first	Əvvəlcə ən yenilər	Сначала новые
+Next page	Növbəti səhifə	Следующая страница
+No category policies yet. Asset priorities apply.	Hələ kateqoriya siyasəti yoxdur. Aktiv prioritetləri tətbiq olunur.	Политик категорий пока нет. Действуют приоритеты активов.
+No content versions recorded yet.	Hələ məzmun versiyası qeydə alınmayıb.	Версии содержимого пока не записаны.
+No findings available.	Tapıntı yoxdur.	Нет доступных находок.
+No findings for this asset.	Bu aktiv üçün tapıntı yoxdur.	По этому активу нет находок.
+No findings match the current filters.	Cari filtrlərə uyğun tapıntı yoxdur.	Нет находок, соответствующих фильтрам.
+No relationships recorded.	Əlaqə qeydə alınmayıb.	Связи не записаны.
+No results in this workspace.	Bu iş sahəsində nəticə yoxdur.	В этом рабочем пространстве ничего не найдено.
+Not found.	Tapılmadı.	Не найдено.
+Not linked to an investigation.	Araşdırmaya bağlı deyil.	Не связано с расследованием.
+Nothing awaiting review.	Baxış gözləyən heç nə yoxdur.	Нет находок, ожидающих проверки.
+One-off check of an approved raw paste for a verified domain.	Təsdiqlənmiş domen üçün icazəli xam paste-in birdəfəlik yoxlanışı.	Разовая проверка разрешённой raw-вставки для подтверждённого домена.
+Only approved public sources are accepted. Forum feeds must resolve to a public HTTPS destination.	Yalnız təsdiqlənmiş açıq mənbələr qəbul edilir. Forum lentləri açıq HTTPS ünvanına yönəlməlidir.	Принимаются только разрешённые открытые источники. Ленты форумов должны вести на публичный HTTPS-адрес.
+Open investigation	Araşdırma aç	Открыть расследование
+Open investigations	Açıq araşdırmalar	Открытые расследования
+Open navigation	Naviqasiyanı aç	Открыть навигацию
+Open source URL	Mənbə URL-ni aç	Открыть URL источника
+Opt-in advisory analysis sends enumerated metadata only to an operator-approved endpoint.	İstəyə bağlı məsləhət təhlili yalnız sadalanan metaməlumatları operatorun təsdiqlədiyi ünvana göndərir.	Добровольный консультативный анализ отправляет только перечисленные метаданные на одобренный оператором адрес.
+Owner email	Sahibin e-poçtu	Почта владельца
+PDF report downloaded.	PDF hesabatı endirildi.	PDF-отчёт загружен.
+Page {page} of {pages}	Səhifə {page} / {pages}	Страница {page} из {pages}
+Pagination	Səhifələmə	Постраничная навигация
+Password	Parol	Пароль
+Preview	Önizləmə	Предпросмотр
+Previous page	Əvvəlki səhifə	Предыдущая страница
+Priority (BPS, TCS)	Prioritet (BPS, TCS)	Приоритет (BPS, TCS)
+Priority updated.	Prioritet yeniləndi.	Приоритет обновлён.
+Private chat pairing	Şəxsi söhbətin qoşulması	Привязка личного чата
+Register a domain	Domeni qeydiyyata al	Зарегистрировать домен
+Register and verify your domain in Assets, then add approved sources in Sources to start monitoring.	Monitorinqə başlamaq üçün domeninizi Aktivlərdə qeydiyyata alın və təsdiqləyin, sonra Mənbələrdə təsdiqlənmiş mənbələr əlavə edin.	Зарегистрируйте и подтвердите домен в разделе «Активы», затем добавьте разрешённые источники в разделе «Источники», чтобы начать мониторинг.
+Report configuration	Hesabat konfiqurasiyası	Параметры отчёта
+Report preview	Hesabatın önizləməsi	Предпросмотр отчёта
+Request too large.	Sorğu çox böyükdür.	Слишком большой запрос.
+Reset filters	Filtrləri sıfırla	Сбросить фильтры
+Results	Nəticələr	Результаты
+Rows per page	Səhifədə sətir	Строк на странице
+Scheduled source saved.	Planlı mənbə saxlanıldı.	Плановый источник сохранён.
+Score explanation	Balın izahı	Пояснение оценки
+Search ({shortcut})	Axtarış ({shortcut})	Поиск ({shortcut})
+Search findings, indicators, assets, sources, investigations…	Tapıntılar, göstəricilər, aktivlər, mənbələr, araşdırmalar üzrə axtarış…	Поиск по находкам, индикаторам, активам, источникам, расследованиям…
+Search is unavailable. Try again.	Axtarış əlçatan deyil. Yenidən cəhd edin.	Поиск недоступен. Повторите попытку.
+Search the workspace ({shortcut})	İş sahəsində axtarış ({shortcut})	Поиск по рабочему пространству ({shortcut})
+Searching…	Axtarılır…	Поиск…
+Security token missing or invalid. Refresh the page.	Təhlükəsizlik tokeni yoxdur və ya yanlışdır. Səhifəni yeniləyin.	Маркер безопасности отсутствует или недействителен. Обновите страницу.
+Select a decision	Qərar seçin	Выберите решение
+Show password	Parolu göstər	Показать пароль
+Showing up to 25 rows, ordered by business priority and confidence.	Biznes prioriteti və etibarlılığa görə sıralanmış ən çox 25 sətir göstərilir.	Показано до 25 строк по убыванию бизнес-приоритета и достоверности.
+Sign in	Daxil ol	Войти
+Sign in to your EXILENS workspace.	EXILENS iş sahənizə daxil olun.	Войдите в рабочее пространство EXILENS.
+Sign-in failed. Check the email and password, or wait 15 minutes after repeated failures.	Giriş alınmadı. E-poçtu və parolu yoxlayın və ya təkrar uğursuz cəhdlərdən sonra 15 dəqiqə gözləyin.	Не удалось войти. Проверьте почту и пароль или подождите 15 минут после нескольких неудачных попыток.
+Skip to content	Məzmuna keç	Перейти к содержимому
+Something went wrong. Try again.	Xəta baş verdi. Yenidən cəhd edin.	Что-то пошло не так. Повторите попытку.
+Sort by	Sıralama	Сортировка
+Source check failed	Mənbə yoxlaması alınmadı	Проверка источника не выполнена
+States reflect stored configuration and recorded deliveries only. Live delivery is never assumed.	Vəziyyətlər yalnız saxlanılmış konfiqurasiyanı və qeydə alınmış çatdırılmaları əks etdirir. Canlı çatdırılma heç vaxt fərz edilmir.	Состояния отражают только сохранённые настройки и записанные доставки. Живая доставка никогда не предполагается.
+Stored encrypted. It is never shown again.	Şifrələnmiş saxlanılır. Bir daha göstərilmir.	Хранится в зашифрованном виде и больше не показывается.
+Summary	Xülasə	Сводка
+Summary of the rows that will be exported.	İxrac ediləcək sətirlərin xülasəsi.	Сводка строк, которые будут экспортированы.
+Synthetic demo data loaded: {count} fictional findings.	Sintetik demo məlumatları yükləndi: {count} uydurma tapıntı.	Синтетические демо-данные загружены: вымышленных находок — {count}.
+Telegram alerts for this workspace stop until a destination is configured again.	Təyinat yenidən qurulana qədər bu iş sahəsi üçün Telegram xəbərdarlıqları dayanır.	Оповещения Telegram для этого пространства прекратятся, пока получатель не будет настроен снова.
+Telegram disconnected.	Telegram ayrıldı.	Telegram отключён.
+Telegram group saved after verification by Telegram.	Telegram qrupu Telegram tərəfindən yoxlanıldıqdan sonra saxlanıldı.	Группа Telegram сохранена после проверки в Telegram.
+Test queued. The scheduled worker sends it; refresh to see the recorded status.	Test növbəyə qoyuldu. Onu planlı işçi proses göndərir; qeydə alınmış statusu görmək üçün yeniləyin.	Тест поставлен в очередь. Его отправит плановый обработчик; обновите, чтобы увидеть записанный статус.
+The EXILENS service could not be reached.	EXILENS xidmətinə qoşulmaq mümkün olmadı.	Не удалось подключиться к сервису EXILENS.
+The passwords do not match.	Parollar uyğun gəlmir.	Пароли не совпадают.
+The same masked indicator observed in more than one source.	Eyni maskalanmış göstərici birdən çox mənbədə müşahidə edilib.	Один и тот же замаскированный индикатор замечен в нескольких источниках.
+The scheduled worker checks enabled sources; Check now runs one immediately.	Planlı işçi proses aktiv mənbələri yoxlayır; «İndi yoxla» birini dərhal işə salır.	Плановый обработчик проверяет включённые источники; «Проверить сейчас» запускает проверку немедленно.
+The start date must be on or before the end date.	Başlanğıc tarixi bitmə tarixindən gec olmamalıdır.	Дата начала не может быть позже даты окончания.
+Threat intelligence platform	Təhdid kəşfiyyatı platforması	Платформа анализа угроз
+Title	Başlıq	Заголовок
+Trends and distributions computed from the findings in the current report filters.	Cari hesabat filtrlərindəki tapıntılardan hesablanmış meyllər və paylanmalar.	Тенденции и распределения по находкам в текущих фильтрах отчёта.
+Try again	Yenidən cəhd et	Повторить
+Type at least two characters, or #ID.	Ən azı iki simvol və ya #ID yazın.	Введите не менее двух символов или #ID.
+Unknown attribution state.	Naməlum atribusiya vəziyyəti.	Неизвестное состояние атрибуции.
+Unknown risk level.	Naməlum risk səviyyəsi.	Неизвестный уровень риска.
+Update investigation	Araşdırmanı yenilə	Обновить расследование
+Versioned evidence	Versiyalı sübut	Версионированные доказательства
+View all	Hamısına bax	Смотреть все
+Weekly totals, UTC	Həftəlik cəmlər, UTC	Итоги по неделям, UTC
+Welcome to EXILENS.	EXILENS-ə xoş gəlmisiniz.	Добро пожаловать в EXILENS.
+Workspace Owners configure Telegram delivery.	Telegram çatdırılmasını iş sahəsinin sahibləri qurur.	Доставку в Telegram настраивают владельцы рабочего пространства.
+Workspace Owners configure integrations.	İnteqrasiyaları iş sahəsinin sahibləri qurur.	Интеграции настраивают владельцы рабочего пространства.
+Workspace navigation	İş sahəsi naviqasiyası	Навигация по рабочему пространству
+You become the workspace Owner. After sign-in, register your domain in Assets and verify it with a DNS TXT record.	Siz iş sahəsinin sahibi olursunuz. Daxil olduqdan sonra domeninizi Aktivlərdə qeydiyyata alın və DNS TXT qeydi ilə təsdiqləyin.	Вы станете владельцем рабочего пространства. После входа зарегистрируйте домен в разделе «Активы» и подтвердите его DNS TXT-записью.
+Your session has expired. Sign in again.	Sessiyanızın vaxtı bitib. Yenidən daxil olun.	Сеанс истёк. Войдите снова.
+private	özəl	закрытый
+{count} items	{count} element	элементов: {count}
+{count} members	{count} üzv	участников: {count}
+{count} on Critical-priority assets	{count} kritik prioritetli aktivlərdə	{count} — на активах с критическим приоритетом
+{count} synthetic demo rows	{count} sintetik demo sətri	синтетических демо-строк: {count}
+{from}–{to} of {total}	{from}–{to} / {total}	{from}–{to} из {total}
+Retrying after a failed attempt	Uğursuz cəhddən sonra təkrar	Повтор после неудачной попытки
+A failed send stays Pending and is retried with backoff.	Uğursuz göndəriş «Gözləyir» vəziyyətində qalır və fasilələrlə təkrarlanır.	Неудачная отправка остаётся в статусе «Ожидает» и повторяется с увеличивающейся паузой.
+Length required.	Uzunluq tələb olunur.	Требуется длина запроса.
+12 to 256 characters. Passwords found in known breaches are refused.	12–256 simvol. Məlum sızmalarda tapılan parollar qəbul edilmir.	От 12 до 256 символов. Пароли из известных утечек не принимаются.
+A member must change their password when it is found in a breach at sign-in, when their address is confirmed in an exposure, or when an Owner requests it.	Üzvün parolu girişdə sızmada tapıldıqda, ünvanı ifşada təsdiqləndikdə və ya Sahib tələb etdikdə o, parolunu dəyişməlidir.	Участник должен сменить пароль, если при входе пароль найден в утечке, если его адрес подтверждён в утечке или если этого требует владелец.
+Add {count} assets	{count} aktiv əlavə et	Добавить активы: {count}
+Assets to import	İdxal ediləcək aktivlər	Активы для импорта
+Change password	Parolu dəyiş	Сменить пароль
+Change your password	Parolunuzu dəyişin	Смените пароль
+Change your password to continue	Davam etmək üçün parolunuzu dəyişin	Смените пароль, чтобы продолжить
+Change your password to continue.	Davam etmək üçün parolunuzu dəyişin.	Смените пароль, чтобы продолжить.
+Check password	Parolu yoxla	Проверить пароль
+Check whether a password appears in known data breaches. The password never leaves your browser: only the first 5 characters of its SHA-1 hash are sent.	Parolun məlum məlumat sızmalarında olub-olmadığını yoxlayın. Parol brauzerinizdən çıxmır: yalnız SHA-1 həşinin ilk 5 simvolu göndərilir.	Проверьте, встречается ли пароль в известных утечках. Пароль не покидает браузер: отправляются только первые 5 символов его хеша SHA-1.
+Choose a CSV or text file	CSV və ya mətn faylı seçin	Выберите CSV или текстовый файл
+Country	Ölkə	Страна
+Current password	Cari parol	Текущий пароль
+Default priority	Defolt prioritet	Приоритет по умолчанию
+Done	Tamamlandı	Готово
+Download CSV template	CSV şablonunu endir	Скачать шаблон CSV
+Each line is hashed with SHA-256 on this device; only the hash is sent. A finding is raised when the same value appears in a monitored source after api_key=, access_token=, password= or secret=.	Hər sətir bu cihazda SHA-256 ilə həşlənir və yalnız həş göndərilir. Eyni dəyər izlənən mənbədə api_key=, access_token=, password= və ya secret= ifadəsindən sonra görünəndə tapıntı yaranır.	Каждая строка хешируется SHA-256 на этом устройстве; отправляется только хеш. Находка появляется, когда то же значение встречается в отслеживаемом источнике после api_key=, access_token=, password= или secret=.
+Employees	İşçi sayı	Сотрудников
+Enter a domain such as company.com.	company.com kimi domen daxil edin.	Введите домен, например company.com.
+Fingerprint type	Barmaq izi növü	Тип отпечатка
+Found in data breaches	Məlumat sızmalarında tapıldı	Найден в утечках данных
+Hide checklist	Siyahını gizlət	Скрыть чек-лист
+Import assets	Aktivləri idxal et	Импорт активов
+Import preview	İdxalın önizləməsi	Предпросмотр импорта
+Industry	Sahə	Отрасль
+List or CSV file	Siyahı və ya CSV faylı	Список или файл CSV
+Member password status	Üzvlərin parol vəziyyəti	Статус паролей участников
+Must start with https://	https:// ilə başlamalıdır	Должен начинаться с https://
+New password	Yeni parol	Новый пароль
+Next step	Növbəti addım	Следующий шаг
+Not found in known breaches	Məlum sızmalarda tapılmadı	Не найден в известных утечках
+One API key, token or password per line	Hər sətirdə bir API açarı, token və ya parol	Один API-ключ, токен или пароль на строку
+One asset per line. The type is detected automatically for domains, emails, IPs, ASNs, repositories and SHA-256 hashes; for other types write it first, e.g. Brand,Acme. A CSV with the header type,value,priority also works (save Excel files as CSV).	Hər sətirdə bir aktiv. Domen, e-poçt, IP, ASN, repo və SHA-256 həşləri üçün növ avtomatik təyin olunur; digər növlər üçün əvvəlcə növü yazın, məsələn Brand,Acme. type,value,priority başlıqlı CSV də qəbul olunur (Excel fayllarını CSV kimi saxlayın).	Один актив на строку. Тип определяется автоматически для доменов, почты, IP, ASN, репозиториев и хешей SHA-256; для остальных типов укажите его первым, например Brand,Acme. Подходит и CSV с заголовком type,value,priority (сохраните файл Excel как CSV).
+Optional. Added as a Critical asset; you verify it with a DNS TXT record after sign-in.	İstəyə bağlı. Kritik aktiv kimi əlavə olunur; daxil olduqdan sonra DNS TXT qeydi ilə təsdiqləyirsiniz.	Необязательно. Добавляется как критический актив; после входа вы подтверждаете его DNS TXT-записью.
+Other sessions are signed out after the change.	Dəyişiklikdən sonra digər sessiyalar bağlanır.	После смены другие сеансы завершаются.
+Password breach check	Parol sızma yoxlaması	Проверка пароля на утечки
+Password changed.	Parol dəyişdirildi.	Пароль изменён.
+Password to check	Yoxlanacaq parol	Пароль для проверки
+Primary domain	Əsas domen	Основной домен
+Profile	Profil	Профиль
+Require password change	Parol dəyişməsini tələb et	Потребовать смену пароля
+Save profile	Profili saxla	Сохранить профиль
+Secret fingerprints	Sirr barmaq izləri	Отпечатки секретов
+Secrets never leave your browser	Sirrlər brauzerinizdən çıxmır	Секреты не покидают браузер
+Secrets, one per line	Sirrlər, hər sətirdə bir	Секреты, по одному на строку
+Security	Təhlükəsizlik	Безопасность
+Set up your workspace	İş sahənizi qurun	Настройте рабочее пространство
+Setup progress	Quraşdırma gedişatı	Ход настройки
+Show checklist	Siyahını göstər	Показать чек-лист
+This does not prove the password is strong; use a long, unique password.	Bu, parolun güclü olduğunu sübut etmir; uzun və unikal parol istifadə edin.	Это не доказывает надёжность пароля; используйте длинный уникальный пароль.
+This password appeared {count} times in known breaches. Change it everywhere it is used.	Bu parol məlum sızmalarda {count} dəfə görünüb. İstifadə olunduğu hər yerdə dəyişin.	Этот пароль встречался в известных утечках {count} раз. Смените его везде, где он используется.
+To do	Görüləcək	Сделать
+Used for reports and to tailor monitoring recommendations.	Hesabatlarda və monitorinq tövsiyələrinin uyğunlaşdırılmasında istifadə olunur.	Используется в отчётах и для подбора рекомендаций по мониторингу.
+Website	Veb sayt	Веб-сайт
+Workspace profile	İş sahəsinin profili	Профиль рабочего пространства
+Workspace profile saved.	İş sahəsinin profili saxlanıldı.	Профиль рабочего пространства сохранён.
+Your password must be changed: it was found in a known data breach, your address was confirmed in an exposure, or your workspace Owner requested it. Other sessions will be signed out.	Parolunuz dəyişdirilməlidir: o, məlum sızmada tapılıb, ünvanınız ifşada təsdiqlənib və ya iş sahəsinin Sahibi bunu tələb edib. Digər sessiyalar bağlanacaq.	Пароль нужно сменить: он найден в известной утечке, ваш адрес подтверждён в утечке или этого потребовал владелец пространства. Другие сеансы будут завершены.
+you	siz	вы
+{count} assets added.	{count} aktiv əlavə olundu.	Добавлено активов: {count}.
+{count} lines contain characters or a length the detector cannot match (8–256 characters: letters, digits and _ . / + = -).	{count} sətirdə detektorun uyğunlaşdıra bilmədiyi simvol və ya uzunluq var (8–256 simvol: hərflər, rəqəmlər və _ . / + = -).	Строк с символами или длиной, которые детектор не сопоставит: {count} (8–256 символов: буквы, цифры и _ . / + = -).
+{done} of {total} steps complete	{total} addımdan {done} tamamlanıb	Выполнено шагов: {done} из {total}
+{email} must change their password at the next request.	{email} növbəti sorğuda parolunu dəyişməlidir.	{email} должен сменить пароль при следующем запросе.
+{email} will be asked to change their password before doing anything else, and their other sessions will end after the change.	{email} başqa bir şey etməzdən əvvəl parolunu dəyişməli olacaq; dəyişiklikdən sonra digər sessiyaları bağlanacaq.	{email} должен будет сменить пароль, прежде чем делать что-либо ещё; после смены другие его сеансы завершатся.
+Complete the workspace profile	İş sahəsinin profilini doldurun	Заполните профиль рабочего пространства
+Register your primary domain	Əsas domeninizi qeydiyyata alın	Зарегистрируйте основной домен
+Verify domain ownership with the DNS TXT record	Domen sahibliyini DNS TXT qeydi ilə təsdiqləyin	Подтвердите владение доменом записью DNS TXT
+Add emails, brands, repositories and other assets	E-poçt, brend, repo və digər aktivləri əlavə edin	Добавьте почту, бренды, репозитории и другие активы
+Register secret fingerprints (hashed in your browser)	Sirr barmaq izlərini qeydiyyata alın (brauzerinizdə həşlənir)	Зарегистрируйте отпечатки секретов (хешируются в браузере)
+Start monitoring (automatic after domain verification)	Monitorinqi başladın (domen təsdiqindən sonra avtomatik)	Запустите мониторинг (автоматически после подтверждения домена)
+Connect Telegram alerts	Telegram xəbərdarlıqlarını qoşun	Подключите оповещения Telegram
+Receive a Telegram test message	Telegram test mesajını alın	Получите тестовое сообщение Telegram
+Add an analyst to the team	Komandaya analitik əlavə edin	Добавьте аналитика в команду
+Review a finding and record a decision	Tapıntıya baxıb qərar qeyd edin	Рассмотрите находку и запишите решение
+Will be added	Əlavə olunacaq	Будет добавлен
+Added	Əlavə olundu	Добавлен
+Already registered	Artıq qeydiyyatdadır	Уже зарегистрирован
+Duplicate in list	Siyahıda təkrardır	Дубликат в списке
+Invalid	Yanlış	Неверно
+Password found in a breach	Parol sızmada tapılıb	Пароль найден в утечке
+Email confirmed in an exposure	E-poçt ifşada təsdiqlənib	Почта подтверждена в утечке
+Requested by Owner	Sahib tələb edib	Запрошено владельцем
+Password change required	Parol dəyişməsi tələb olunur	Требуется смена пароля
+No action needed	Tədbir tələb olunmur	Действий не требуется
+Finance	Maliyyə	Финансы
+Government	Dövlət	Госсектор
+Healthcare	Səhiyyə	Здравоохранение
+Education	Təhsil	Образование
+Retail	Pərakəndə	Розничная торговля
+Technology	Texnologiya	Технологии
+Telecommunications	Telekommunikasiya	Телекоммуникации
+Energy	Enerji	Энергетика
+Manufacturing	İstehsal	Производство
+This password appears in known data breaches. Choose a different password.	Bu parol məlum məlumat sızmalarında görünür. Başqa parol seçin.	Этот пароль встречается в известных утечках. Выберите другой пароль.
+The current password is incorrect.	Cari parol yanlışdır.	Текущий пароль неверен.
+Choose a password different from the current one.	Cari paroldan fərqli parol seçin.	Выберите пароль, отличный от текущего.
+Choose the asset type for this row (for example: Brand,Acme).	Bu sətir üçün aktiv növünü göstərin (məsələn: Brand,Acme).	Укажите тип актива для этой строки (например: Brand,Acme).
+Unknown asset type.	Naməlum aktiv növü.	Неизвестный тип актива.
+Import up to 500 assets at a time.	Bir dəfəyə ən çox 500 aktiv idxal edin.	Импортируйте не более 500 активов за раз.
+Paste assets or upload a file to import.	İdxal üçün aktivləri yapışdırın və ya fayl yükləyin.	Вставьте активы или загрузите файл для импорта.
+Member unavailable.	Üzv əlçatan deyil.	Участник недоступен.
+The password breach service is unavailable. Try again later.	Parol sızma xidməti əlçatan deyil. Sonra yenidən cəhd edin.	Сервис проверки паролей недоступен. Повторите попытку позже.
+Invalid prefix.	Yanlış prefiks.	Неверный префикс.
+Add	Əlavə et	Добавить
+Add a catalog source	Kataloqa mənbə əlavə edin	Добавить источник в каталог
+Add only public sources you are allowed to monitor. Private invite links (t.me/+…) are not supported. Customers see the label, not the address.	Yalnız izləməyə icazəniz olan açıq mənbələri əlavə edin. Gizli dəvət linkləri (t.me/+…) dəstəklənmir. Müştərilər ünvanı deyil, etiketi görür.	Добавляйте только публичные источники, которые вам разрешено отслеживать. Закрытые ссылки-приглашения (t.me/+…) не поддерживаются. Клиенты видят метку, а не адрес.
+Add public Telegram channels or forum feeds where leaks are published.	Sızmaların paylaşıldığı açıq Telegram kanallarını və ya forum lentlərini əlavə edin.	Добавьте публичные Telegram-каналы или ленты форумов, где публикуются утечки.
+Automatic monitoring	Avtomatik monitorinq	Автоматический мониторинг
+Automatic monitoring catalog	Avtomatik monitorinq kataloqu	Каталог автоматического мониторинга
+Automatic monitoring is switched off by the EXILENS operator.	Avtomatik monitorinq EXILENS operatoru tərəfindən söndürülüb.	Автоматический мониторинг отключён оператором EXILENS.
+Automatic monitoring is switched off on this server (EXILENS_AUTO_MONITORING=0).	Bu serverdə avtomatik monitorinq söndürülüb (EXILENS_AUTO_MONITORING=0).	На этом сервере автоматический мониторинг отключён (EXILENS_AUTO_MONITORING=0).
+Automatic monitoring stops reading this source. Findings already recorded stay in each workspace.	Avtomatik monitorinq bu mənbəni oxumağı dayandırır. Artıq qeydə alınmış tapıntılar hər iş sahəsində qalır.	Автоматический мониторинг перестанет читать этот источник. Уже записанные находки останутся в каждом рабочем пространстве.
+Certificate Transparency	Certificate Transparency	Certificate Transparency
+EXILENS checks these sources for your verified domains automatically. No setup is needed.	EXILENS təsdiqlənmiş domenləriniz üçün bu mənbələri avtomatik yoxlayır. Heç bir quraşdırma lazım deyil.	EXILENS автоматически проверяет эти источники для ваших подтверждённых доменов. Настройка не требуется.
+Inactive	Aktiv deyil	Неактивен
+Label shown to customers	Müştərilərə göstərilən etiket	Метка, видимая клиентам
+Look-alike domains in new TLS certificates	Yeni TLS sertifikatlarında oxşar domenlər	Похожие домены в новых TLS-сертификатах
+Matches appear in Findings and in the execution history. You can still add your own sources below.	Uyğunluqlar Tapıntılarda və icra tarixçəsində görünür. Aşağıda öz mənbələrinizi də əlavə edə bilərsiniz.	Совпадения появляются в находках и в истории выполнения. Ниже можно добавить и собственные источники.
+Platform catalog	Platforma kataloqu	Каталог платформы
+Public channel username or HTTPS feed	Açıq kanalın username-i və ya HTTPS lent	Имя публичного канала или HTTPS-лента
+Remove	Sil	Удалить
+Remove catalog source	Kataloq mənbəyini silin	Удалить источник каталога
+Shared Telegram and forum sources appear here as the EXILENS team adds them to the catalog.	EXILENS komandası kataloqa əlavə etdikcə ortaq Telegram və forum mənbələri burada görünəcək.	Общие источники Telegram и форумов появятся здесь, когда команда EXILENS добавит их в каталог.
+Shared public sources. The worker reads each one once per cycle and matches it against every workspace’s verified domains.	Ortaq açıq mənbələr. Worker hər birini dövrdə bir dəfə oxuyur və bütün iş sahələrinin təsdiqlənmiş domenləri ilə tutuşdurur.	Общие публичные источники. Обработчик читает каждый из них один раз за цикл и сопоставляет с подтверждёнными доменами всех рабочих пространств.
+Source type	Mənbə növü	Тип источника
+The catalog is empty.	Kataloq boşdur.	Каталог пуст.
+Verified domains covered: {count}	Əhatə olunan təsdiqlənmiş domenlər: {count}	Охвачено подтверждённых доменов: {count}
+Verify a domain in Assets to start automatic monitoring.	Avtomatik monitorinqi başlatmaq üçün Aktivlər bölməsində domeni təsdiqləyin.	Подтвердите домен в разделе «Активы», чтобы запустить автоматический мониторинг.
+daily	gündəlik	ежедневно
+Waiting for the first check	İlk yoxlama gözlənilir	Ожидается первая проверка
+Catalog source added.	Kataloq mənbəyi əlavə edildi.	Источник каталога добавлен.
+Catalog source removed.	Kataloq mənbəyi silindi.	Источник каталога удалён.
+This catalog source already exists.	Bu kataloq mənbəyi artıq mövcuddur.	Этот источник каталога уже существует.
+This catalog source is unavailable.	Bu kataloq mənbəyi əlçatan deyil.	Этот источник каталога недоступен.
+Unsupported catalog source.	Dəstəklənməyən kataloq mənbəyi.	Неподдерживаемый источник каталога.
+Enter a label of up to 80 characters.	80 simvola qədər etiket daxil edin.	Введите метку длиной до 80 символов.
+Telegram collection is not configured on this server.	Bu serverdə Telegram toplanması qurulmayıb.	Сбор из Telegram на этом сервере не настроен.
+Expected a public Telegram channel or public group.	Açıq Telegram kanalı və ya açıq qrup gözlənilir.	Ожидается публичный Telegram-канал или публичная группа.
+Add discovered channels to the catalog automatically (up to 10 per day)	Tapılan kanalları kataloqa avtomatik əlavə et (gündə 10-a qədər)	Автоматически добавлять найденные каналы в каталог (до 10 в день)
+Add to catalog	Kataloqa əlavə et	Добавить в каталог
+Brave Search key (optional, paid plan)	Brave Search açarı (opsional, ödənişli plan)	Ключ Brave Search (необязательно, платный план)
+Certificate Transparency and known-breach checks for email assets need no key and are always on.	Certificate Transparency və e-poçt aktivləri üçün məlum breach yoxlamaları açar tələb etmir və həmişə aktivdir.	Certificate Transparency и проверка адресов по известным утечкам не требуют ключа и всегда включены.
+Configured on the server	Serverdə qurulub	Настроено на сервере
+Credential encryption is not configured on this server.	Bu serverdə açarların şifrələnməsi qurulmayıb.	Шифрование учётных данных на этом сервере не настроено.
+Discovered channels	Tapılan kanallar	Найденные каналы
+Discovery complete. New channels: {count}.	Axtarış bitdi. Yeni kanallar: {count}.	Поиск завершён. Новых каналов: {count}.
+Dismiss	İmtina et	Отклонить
+Finds Telegram posts and paste-site pages that mention each verified domain. Storing results requires a Brave plan with storage rights.	Hər təsdiqlənmiş domeni qeyd edən Telegram postlarını və paste səhifələrini tapır. Nəticələri saxlamaq üçün saxlama hüququ olan Brave planı lazımdır.	Находит посты Telegram и страницы paste-сайтов, где упоминается каждый подтверждённый домен. Для хранения результатов нужен план Brave с правом хранения.
+Finds public Telegram channels and groups by keyword once a day, so nobody has to type channel names.	Açar sözlərə görə açıq Telegram kanal və qruplarını gündə bir dəfə tapır, kanal adlarını əl ilə yazmaq lazım olmur.	Раз в день находит публичные Telegram-каналы и группы по ключевым словам, чтобы никому не приходилось вводить их вручную.
+Found	Tapılıb	Найден
+Get a key	Açar alın	Получить ключ
+GitHub token (free)	GitHub token (pulsuz)	Токен GitHub (бесплатно)
+Keyword	Açar söz	Ключевое слово
+Keywords (comma-separated)	Açar sözlər (vergüllə)	Ключевые слова (через запятую)
+Members	Üzvlər	Участники
+New key	Yeni açar	Новый ключ
+No channels are waiting for a decision.	Qərar gözləyən kanal yoxdur.	Нет каналов, ожидающих решения.
+One key serves every workspace. Saved keys take effect from the next worker cycle, without a restart.	Bir açar bütün iş sahələrinə xidmət edir. Saxlanan açarlar restart olmadan növbəti worker dövründən işləyir.	Один ключ обслуживает все рабочие пространства. Сохранённые ключи действуют со следующего цикла обработчика, без перезапуска.
+Our Brave plan includes search result storage rights	Brave planımız axtarış nəticələrini saxlamaq hüququnu əhatə edir	Наш план Brave включает право хранения результатов поиска
+Platform	Platforma	Платформа
+Review discovered channels before adding them: monitor only public sources you are allowed to read.	Tapılan kanalları əlavə etməzdən əvvəl yoxlayın: yalnız oxumağa icazəniz olan açıq mənbələri izləyin.	Проверяйте найденные каналы перед добавлением: отслеживайте только публичные источники, которые вам разрешено читать.
+Save key	Açarı saxla	Сохранить ключ
+Save keywords	Açar sözləri saxla	Сохранить ключевые слова
+Saved	Saxlanılıb	Сохранено
+Search now	İndi axtar	Искать сейчас
+Search providers	Axtarış provayderləri	Поисковые провайдеры
+Searches all public code on GitHub for each verified domain every 6 hours. A fine-grained token with public repository read access is enough.	Hər təsdiqlənmiş domeni 6 saatdan bir GitHub-dakı bütün açıq kodda axtarır. Açıq repozitoriyaları oxuma icazəsi olan fine-grained token kifayətdir.	Каждые 6 часов ищет каждый подтверждённый домен во всём публичном коде GitHub. Достаточно fine-grained токена с доступом на чтение публичных репозиториев.
+Telegram channel discovery	Telegram kanal kəşfi	Поиск Telegram-каналов
+Test	Yoxla	Проверить
+The key works.	Açar işləyir.	Ключ работает.
+Not enabled yet	Hələ aktiv deyil	Ещё не включено
+Public code that mentions your domain	Domeninizi qeyd edən açıq kod	Публичный код, где упоминается ваш домен
+Telegram posts that mention your domain (web search)	Domeninizi qeyd edən Telegram postları (veb axtarış)	Посты Telegram, где упоминается ваш домен (веб-поиск)
+Paste sites that mention your domain	Domeninizi qeyd edən paste saytları	Paste-сайты, где упоминается ваш домен
+Your email assets in known data breaches	Məlum məlumat sızmalarında olan e-poçt aktivləriniz	Ваши адреса в известных утечках данных
+GitHub code search	GitHub kod axtarışı	Поиск кода GitHub
+Telegram search	Telegram axtarışı	Поиск в Telegram
+Paste search	Paste axtarışı	Поиск по paste-сайтам
+Known data breaches	Məlum məlumat sızmaları	Известные утечки данных
+Key saved. It is used from the next worker cycle.	Açar saxlandı. Növbəti worker dövründən istifadə olunacaq.	Ключ сохранён. Он будет использоваться со следующего цикла обработчика.
+Key removed.	Açar silindi.	Ключ удалён.
+Settings saved.	Ayarlar saxlandı.	Настройки сохранены.
+Paste the key exactly as the provider shows it.	Açarı provayderin göstərdiyi kimi dəqiq yapışdırın.	Вставьте ключ точно так, как его показывает провайдер.
+Enter each keyword separately.	Hər açar sözü ayrıca daxil edin.	Вводите каждое ключевое слово отдельно.
+Save a GitHub token first.	Əvvəlcə GitHub token-i saxlayın.	Сначала сохраните токен GitHub.
+Save a Brave Search key first.	Əvvəlcə Brave Search açarını saxlayın.	Сначала сохраните ключ Brave Search.
+The GitHub token was rejected.	GitHub token-i qəbul edilmədi.	Токен GitHub отклонён.
+GitHub rate limit reached. The next check retries later.	GitHub limiti doldu. Növbəti yoxlama sonra təkrar cəhd edəcək.	Достигнут лимит GitHub. Следующая проверка повторит попытку позже.
+Brave Search is not configured on this server.	Bu serverdə Brave Search qurulmayıb.	Brave Search на этом сервере не настроен.
+Brave discovery requires a plan with search result storage rights.	Brave axtarışı nəticələri saxlamaq hüququ olan plan tələb edir.	Для поиска Brave нужен план с правом хранения результатов.
+This suggestion is unavailable.	Bu təklif əlçatan deyil.	Это предложение недоступно.
+Breach lookup rate limit reached. The next check retries later.	Breach yoxlaması limiti doldu. Növbəti yoxlama sonra təkrar cəhd edəcək.	Достигнут лимит проверки утечек. Следующая проверка повторит попытку позже.
+Leak dump	Sızma faylı (dump)	Дамп утечки
+Email and password pairs	E-poçt və şifrə cütləri	Пары адрес и пароль
+Registered secrets	Qeydiyyatlı sirlər	Зарегистрированные секреты
+Email addresses	E-poçt ünvanları	Адреса электронной почты
+Usernames	İstifadəçi adları	Имена пользователей
+Credential keywords	Giriş məlumatı açar sözləri	Ключевые слова учётных данных
+Document markers	Sənəd işarələri	Метки документов
+Registered document fragments	Qeydiyyatlı sənəd fraqmentləri	Зарегистрированные фрагменты документов
+Domain mentions	Domen qeydləri	Упоминания домена
+Look-alike domains	Oxşar domenlər	Похожие домены
+Registered IP addresses	Qeydiyyatlı IP ünvanları	Зарегистрированные IP-адреса
+Project references	Layihə istinadları	Ссылки на проекты
+Brand mentions	Brend qeydləri	Упоминания бренда
+Cloud tenants	Bulud tenantları	Облачные арендаторы
+This upload could not be identified. Choose the file again.	Bu yükləmə tanınmadı. Faylı yenidən seçin.	Не удалось определить загрузку. Выберите файл ещё раз.
+Choose where the dump was found.	Faylın harada tapıldığını seçin.	Выберите, где был найден дамп.
+Enter a name for this dump.	Bu fayl üçün ad daxil edin.	Введите название дампа.
+Send between 1 and 5000 lines at a time.	Bir dəfəyə 1 ilə 5000 arasında sətir göndərin.	Отправляйте от 1 до 5000 строк за раз.
+Verify a domain before checking a leak dump.	Sızma faylını yoxlamazdan əvvəl domeni təsdiqləyin.	Подтвердите домен перед проверкой дампа.
+Check a leak dump	Sızma faylını yoxla	Проверить дамп утечки
+Choose a dump file found on a forum, Telegram or a paste site. It is read on this device: only lines that mention your verified domains are sent, and only masked findings are kept.	Forumda, Telegram-da və ya paste saytında tapılan dump faylını seçin. Fayl bu cihazda oxunur: serverə yalnız təsdiqlənmiş domenlərinizi qeyd edən sətirlər göndərilir və yalnız maskalanmış tapıntılar saxlanılır.	Выберите дамп, найденный на форуме, в Telegram или на paste-сайте. Файл читается на этом устройстве: отправляются только строки с вашими подтверждёнными доменами, сохраняются только замаскированные находки.
+Dump file	Dump faylı	Файл дампа
+Choose a file (.txt, .csv, .sql, .json, .log or .gz)	Fayl seçin (.txt, .csv, .sql, .json, .log və ya .gz)	Выберите файл (.txt, .csv, .sql, .json, .log или .gz)
+Name of this dump	Faylın adı	Название дампа
+For example: forum post, 12 March	Məsələn: forum postu, 12 mart	Например: пост на форуме, 12 марта
+Where was it found?	Harada tapılıb?	Где найден?
+Publicly available	Açıq mənbədə	В открытом доступе
+Received privately or unknown	Şəxsi yolla alınıb və ya məlum deyil	Получен частным образом или неизвестно
+Check dump	Faylı yoxla	Проверить дамп
+Reading the file on this device… {percent}%	Fayl bu cihazda oxunur… {percent}%	Чтение файла на этом устройстве… {percent}%
+Checking matching lines… {done}/{total}	Uyğun sətirlər yoxlanılır… {done}/{total}	Проверка подходящих строк… {done}/{total}
+None of the {total} lines mention your verified domains. Nothing was sent.	{total} sətirdən heç biri təsdiqlənmiş domenlərinizi qeyd etmir. Heç nə göndərilmədi.	Ни одна из {total} строк не упоминает ваши подтверждённые домены. Ничего не отправлено.
+Only the first {count} matching lines were checked. Split the file to check the rest.	Yalnız ilk {count} uyğun sətir yoxlanıldı. Qalanını yoxlamaq üçün faylı bölün.	Проверены только первые {count} подходящих строк. Разделите файл, чтобы проверить остальные.
+Lines in the file	Fayldakı sətirlər	Строк в файле
+Lines that mention your domains	Domenlərinizi qeyd edən sətirlər	Строки с вашими доменами
+Found in this dump	Bu faylda tapılanlar	Найдено в этом дампе
+Passwords are never stored. Findings appear in Findings with masked values.	Şifrələr heç vaxt saxlanılmır. Tapıntılar «Tapıntılar» bölməsində maskalanmış şəkildə görünür.	Пароли никогда не сохраняются. Находки появятся в разделе «Находки» в замаскированном виде.
+Alerts and weekly reports stop reaching this webhook.	Xəbərdarlıqlar və həftəlik hesabatlar bu webhook-a göndərilməyəcək.	Оповещения и еженедельные отчёты перестанут поступать на этот webhook.
+Connect a webhook or Telegram to receive the weekly report.	Həftəlik hesabatı almaq üçün webhook və ya Telegram qoşun.	Подключите webhook или Telegram, чтобы получать еженедельный отчёт.
+Deliver alerts	Xəbərdarlıqları göndər	Отправлять оповещения
+Destination	Ünvan	Адрес
+Every Monday at 06:00 UTC: new findings, leaked credentials and the highest-risk items of the last seven days.	Hər bazar ertəsi 06:00 UTC: son yeddi günün yeni tapıntıları, sızmış giriş məlumatları və ən yüksək riskli elementləri.	Каждый понедельник в 06:00 UTC: новые находки, утёкшие учётные данные и самые рискованные элементы за последние семь дней.
+Last delivery	Son göndəriş	Последняя доставка
+Last report	Son hesabat	Последний отчёт
+Last seven days: {start} – {end} (UTC)	Son yeddi gün: {start} – {end} (UTC)	Последние семь дней: {start} – {end} (UTC)
+Leaked credentials	Sızmış giriş məlumatları	Утёкшие учётные данные
+Next report	Növbəti hesabat	Следующий отчёт
+Off	Söndürülüb	Выключено
+Only findings detected after the webhook is saved are sent. Messages contain masked indicators only.	Yalnız webhook saxlanandan sonra aşkarlanan tapıntılar göndərilir. Mesajlarda yalnız maskalanmış göstəricilər olur.	Отправляются только находки, обнаруженные после сохранения webhook. Сообщения содержат только замаскированные индикаторы.
+Public HTTPS only. Stored encrypted and never shown again.	Yalnız açıq HTTPS. Şifrələnmiş saxlanılır və bir daha göstərilmir.	Только публичный HTTPS. Хранится в зашифрованном виде и больше не показывается.
+Receivers can verify X-EXILENS-Signature: HMAC-SHA256 of "timestamp.body" with this secret.	Qəbul edən sistem X-EXILENS-Signature başlığını bu sirrlə yoxlaya bilər: "timestamp.body" üzərində HMAC-SHA256.	Получатель может проверить X-EXILENS-Signature этим секретом: HMAC-SHA256 от "timestamp.body".
+Remove webhook	Webhook-u sil	Удалить webhook
+Replace webhook URL	Webhook URL-ni dəyiş	Заменить URL webhook
+Save webhook	Webhook-u saxla	Сохранить webhook
+Send masked alerts and the weekly report to Slack, Discord, a SIEM or any HTTPS endpoint that accepts JSON.	Maskalanmış xəbərdarlıqları və həftəlik hesabatı Slack, Discord, SIEM və ya JSON qəbul edən istənilən HTTPS ünvanına göndərin.	Отправляйте замаскированные оповещения и еженедельный отчёт в Slack, Discord, SIEM или любой HTTPS-адрес, принимающий JSON.
+Send now	İndi göndər	Отправить сейчас
+Send test message	Test mesajı göndər	Отправить тестовое сообщение
+Send the weekly report	Həftəlik hesabatı göndər	Отправлять еженедельный отчёт
+Signing secret (shown once)	İmza sirri (bir dəfə göstərilir)	Секрет подписи (показывается один раз)
+Signing secret copied.	İmza sirri kopyalandı.	Секрет подписи скопирован.
+The report reached only some channels.	Hesabat yalnız bəzi kanallara çatdı.	Отчёт дошёл не во все каналы.
+The webhook accepted the test message.	Webhook test mesajını qəbul etdi.	Webhook принял тестовое сообщение.
+To Telegram	Telegram-a	В Telegram
+To the webhook	Webhook-a	На webhook
+Webhook	Webhook	Webhook
+Webhook URL	Webhook URL	URL webhook
+Webhook removed.	Webhook silindi.	Webhook удалён.
+Webhook saved. Send a test to check it.	Webhook saxlandı. Yoxlamaq üçün test göndərin.	Webhook сохранён. Отправьте тест, чтобы проверить его.
+Weekly exposure report	Həftəlik sızma hesabatı	Еженедельный отчёт об утечках
+Weekly report sent.	Həftəlik hesabat göndərildi.	Еженедельный отчёт отправлен.
+Partial	Qismən	Частично
+Use a public HTTPS webhook URL on port 443. All destination addresses must be public.	443 portunda açıq HTTPS webhook URL-i istifadə edin. Bütün təyinat ünvanları açıq olmalıdır.	Используйте публичный HTTPS URL webhook на порту 443. Все адреса назначения должны быть публичными.
+Could not resolve the webhook address to a public destination.	Webhook ünvanı açıq təyinata həll olunmadı.	Не удалось определить публичный адрес webhook.
+Could not connect to the webhook address.	Webhook ünvanına qoşulmaq mümkün olmadı.	Не удалось подключиться к адресу webhook.
+No webhook is configured for this workspace.	Bu iş sahəsi üçün webhook qurulmayıb.	Для этого рабочего пространства webhook не настроен.
+The weekly report could not be delivered.	Həftəlik hesabat göndərilə bilmədi.	Не удалось доставить еженедельный отчёт.
+A code from the app or a recovery code.	Tətbiqdəki kod və ya bərpa kodu.	Код из приложения или код восстановления.
+Accept the Terms of Service and Privacy Policy to continue.	Davam etmək üçün İstifadə şərtlərini və Məxfilik siyasətini qəbul edin.	Чтобы продолжить, примите Условия использования и Политику конфиденциальности.
+After your password, sign-in asks for a 6-digit code from an authenticator app (Google Authenticator, Microsoft Authenticator, 1Password, Authy).	Şifrədən sonra giriş autentifikator tətbiqindən 6 rəqəmli kod tələb edir (Google Authenticator, Microsoft Authenticator, 1Password, Authy).	После пароля вход запрашивает 6-значный код из приложения-аутентификатора (Google Authenticator, Microsoft Authenticator, 1Password, Authy).
+Authentication code	Təsdiq kodu	Код подтверждения
+Back to EXILENS	EXILENS-ə qayıt	Вернуться в EXILENS
+Back to sign in	Girişə qayıt	Вернуться ко входу
+Cannot scan? Enter this key manually:	Skan edə bilmirsiniz? Bu açarı əl ilə daxil edin:	Не получается отсканировать? Введите ключ вручную:
+Code from the app	Tətbiqdəki kod	Код из приложения
+Each code works once if you lose your phone. They are not shown again.	Telefonunuzu itirsəniz, hər kod bir dəfə işləyir. Kodlar bir daha göstərilmir.	Если вы потеряете телефон, каждый код сработает один раз. Коды больше не будут показаны.
+Enter the 6-digit code from your authenticator app, or one of your recovery codes.	Autentifikator tətbiqindəki 6 rəqəmli kodu və ya bərpa kodlarınızdan birini daxil edin.	Введите 6-значный код из приложения-аутентификатора или один из кодов восстановления.
+Enter the 6-digit code it shows.	Tətbiqin göstərdiyi 6 rəqəmli kodu daxil edin.	Введите показанный 6-значный код.
+I agree to the {terms} and the {privacy}.	{terms} və {privacy} ilə razıyam.	Я принимаю {terms} и {privacy}.
+New recovery codes	Yeni bərpa kodları	Новые коды восстановления
+On	Aktiv	Включено
+On since {date}. Recovery codes left: {count}.	{date} tarixindən aktivdir. Qalan bərpa kodları: {count}.	Включено с {date}. Осталось кодов восстановления: {count}.
+Privacy Policy	Məxfilik siyasəti	Политика конфиденциальности
+Protects your account even if your password leaks.	Şifrəniz sızsa belə hesabınızı qoruyur.	Защищает учётную запись, даже если пароль утёк.
+QR code for your authenticator app	Autentifikator tətbiqi üçün QR kod	QR-код для приложения-аутентификатора
+Recovery codes copied.	Bərpa kodları kopyalandı.	Коды восстановления скопированы.
+Save your recovery codes now	Bərpa kodlarınızı indi saxlayın	Сохраните коды восстановления сейчас
+Scan the QR code with your authenticator app.	QR kodu autentifikator tətbiqi ilə skan edin.	Отсканируйте QR-код приложением-аутентификатором.
+Set up two-factor sign-in	İki faktorlu girişi qur	Настроить двухфакторный вход
+Terms of Service	İstifadə şərtləri	Условия использования
+The old recovery codes stop working.	Köhnə bərpa kodları işləməyəcək.	Старые коды восстановления перестанут работать.
+Turn off	Söndür	Выключить
+Turn off two-factor sign-in	İki faktorlu girişi söndür	Выключить двухфакторный вход
+Turn on	Aktivləşdir	Включить
+Two-factor sign-in	İki faktorlu giriş	Двухфакторный вход
+Two-factor sign-in is off.	İki faktorlu giriş söndürülüb.	Двухфакторный вход выключен.
+Two-factor sign-in is on.	İki faktorlu giriş aktivdir.	Двухфакторный вход включён.
+Verify	Təsdiqlə	Подтвердить
+Invalid code.	Kod yanlışdır.	Неверный код.
+Two-factor sign-in is already on.	İki faktorlu giriş artıq aktivdir.	Двухфакторный вход уже включён.
+Start the two-factor setup again.	İki faktorlu girişin qurulmasına yenidən başlayın.	Начните настройку двухфакторного входа заново.
+The sign-in step expired. Sign in again.	Giriş mərhələsinin vaxtı bitdi. Yenidən daxil olun.	Время шага входа истекло. Войдите снова.
+Choose a new password	Yeni şifrə seçin	Выберите новый пароль
+Confirm your email address	E-poçt ünvanınızı təsdiqləyin	Подтвердите адрес электронной почты
+Create a key with sending access for your verified domain in Resend.	Resend-də təsdiqlənmiş domeniniz üçün göndərmə icazəli açar yaradın.	Создайте в Resend ключ с правом отправки для подтверждённого домена.
+Email address confirmed	E-poçt ünvanı təsdiqləndi	Адрес электронной почты подтверждён
+Email me a reset link	Bərpa linkini e-poçtuma göndər	Отправить ссылку для сброса
+Forgot password?	Şifrəni unutmusunuz?	Забыли пароль?
+I have confirmed it	Təsdiqlədim	Я подтвердил
+If an account uses this address, we sent a link to reset the password. It is valid for one hour.	Bu ünvanla hesab varsa, şifrəni bərpa etmək üçün link göndərdik. Link bir saat etibarlıdır.	Если с этим адресом есть учётная запись, мы отправили ссылку для сброса пароля. Она действует один час.
+Open EXILENS	EXILENS-i aç	Открыть EXILENS
+Password changed. Every session was signed out.	Şifrə dəyişdirildi. Bütün sessiyalar bağlandı.	Пароль изменён. Все сеансы завершены.
+Ready	Hazırdır	Готово
+Resend API key	Resend API açarı	API-ключ Resend
+Reset your password	Şifrənizi bərpa edin	Сброс пароля
+Save	Saxla	Сохранить
+Save the new password	Yeni şifrəni saxla	Сохранить новый пароль
+Send the email again	E-poçtu yenidən göndər	Отправить письмо ещё раз
+Sender	Göndərən	Отправитель
+Sends email address confirmations at registration and password reset links. Without it, accounts are not asked to confirm their address.	Qeydiyyatda e-poçt təsdiqini və şifrə bərpa linklərini göndərir. Bu qurulmayıbsa, hesablardan ünvan təsdiqi tələb olunmur.	Отправляет подтверждение адреса при регистрации и ссылки для сброса пароля. Без этого подтверждение адреса не запрашивается.
+Site address for links	Linklər üçün sayt ünvanı	Адрес сайта для ссылок
+The link did not work	Link işləmədi	Ссылка не сработала
+The sender must use the domain verified in Resend. Links in emails always use the site address, never the address of the request.	Göndərən Resend-də təsdiqlənmiş domendən olmalıdır. Məktublardakı linklər həmişə sayt ünvanından istifadə edir, sorğunun ünvanından yox.	Отправитель должен использовать домен, подтверждённый в Resend. Ссылки в письмах всегда используют адрес сайта, а не адрес запроса.
+We sent a confirmation link to {email}. Open it to start using EXILENS. Check the spam folder if it does not arrive.	{email} ünvanına təsdiq linki göndərdik. EXILENS-dən istifadəyə başlamaq üçün onu açın. Məktub gəlməsə, spam qovluğunu yoxlayın.	Мы отправили ссылку для подтверждения на {email}. Откройте её, чтобы начать работу с EXILENS. Если письма нет, проверьте папку «Спам».
+We sent the email again.	E-poçtu yenidən göndərdik.	Мы отправили письмо ещё раз.
+Send me a test email	Mənə test məktubu göndər	Отправить мне тестовое письмо
+Test email sent. Check your inbox.	Test məktubu göndərildi. Poçt qutunuzu yoxlayın.	Тестовое письмо отправлено. Проверьте почту.
+Verify your email address to continue.	Davam etmək üçün e-poçt ünvanınızı təsdiqləyin.	Подтвердите адрес электронной почты, чтобы продолжить.
+Wait a minute before requesting another email.	Yeni məktub istəməzdən əvvəl bir dəqiqə gözləyin.	Подождите минуту, прежде чем запросить ещё одно письмо.
+This link is invalid or has expired. Request a new one.	Bu link etibarsızdır və ya vaxtı bitib. Yenisini istəyin.	Ссылка недействительна или устарела. Запросите новую.
+Password reset by email is not available on this server.	Bu serverdə e-poçtla şifrə bərpası mövcud deyil.	Сброс пароля по электронной почте на этом сервере недоступен.
+Email is not configured on this server.	Bu serverdə e-poçt qurulmayıb.	Электронная почта на этом сервере не настроена.
+The email could not be sent. Try again later.	Məktub göndərilə bilmədi. Sonra yenidən cəhd edin.	Не удалось отправить письмо. Повторите попытку позже.
+Enter a sender such as EXILENS <no-reply@exilens.site>.	Göndərəni bu formada daxil edin: EXILENS <no-reply@exilens.site>.	Укажите отправителя в виде EXILENS <no-reply@exilens.site>.
+Enter the site address such as https://exilens.site.	Sayt ünvanını bu formada daxil edin: https://exilens.site.	Укажите адрес сайта в виде https://exilens.site.
+Save the Resend key, the sender and the site address first.	Əvvəlcə Resend açarını, göndərəni və sayt ünvanını saxlayın.	Сначала сохраните ключ Resend, отправителя и адрес сайта.
+Email is not configured on this server, so create the account here and share the password through a secure channel.	Bu serverdə e-poçt qurulmayıb, ona görə hesabı burada yaradın və şifrəni təhlükəsiz kanalla ötürün.	Электронная почта на этом сервере не настроена: создайте учётную запись здесь и передайте пароль по защищённому каналу.
+Every member must now use two-factor sign-in.	İndi bütün üzvlər iki faktorlu girişdən istifadə etməlidir.	Теперь все участники обязаны использовать двухфакторный вход.
+Expires {date}	Bitmə vaxtı: {date}	Истекает {date}
+Invite a member	Üzv dəvət et	Пригласить участника
+Join the workspace	İş sahəsinə qoşul	Присоединиться
+Join {company}	{company} iş sahəsinə qoşulun	Присоединиться к {company}
+Members without it are asked to set it up before they can continue.	Bu funksiyası olmayan üzvlərdən davam etməzdən əvvəl onu qurmaq tələb olunur.	Участников без него попросят настроить его, прежде чем продолжить.
+Require two-factor sign-in for every member	Bütün üzvlər üçün iki faktorlu girişi məcburi et	Требовать двухфакторный вход для всех участников
+Resend	Yenidən göndər	Отправить снова
+Revoke	Ləğv et	Отозвать
+Send invitation	Dəvət göndər	Отправить приглашение
+They receive an email link valid for 7 days and choose their own password.	Dəvət olunan şəxs 7 gün etibarlı link alır və şifrəsini özü seçir.	Приглашённый получит ссылку на 7 дней и сам выберет пароль.
+Two-factor sign-in is optional again.	İki faktorlu giriş yenidən könüllüdür.	Двухфакторный вход снова необязателен.
+Two-factor sign-in is required	İki faktorlu giriş məcburidir	Требуется двухфакторный вход
+You were invited as {role}. Choose a password for {email}.	Siz {role} kimi dəvət olunmusunuz. {email} üçün şifrə seçin.	Вас пригласили как {role}. Выберите пароль для {email}.
+Your workspace requires two-factor sign-in. Set it up below to continue.	İş sahəniz iki faktorlu giriş tələb edir. Davam etmək üçün onu aşağıda qurun.	Ваше рабочее пространство требует двухфакторный вход. Настройте его ниже, чтобы продолжить.
+Invitation sent.	Dəvət göndərildi.	Приглашение отправлено.
+Invitation sent again.	Dəvət yenidən göndərildi.	Приглашение отправлено повторно.
+Invitation revoked.	Dəvət ləğv edildi.	Приглашение отозвано.
+Choose Analyst or Owner.	Analyst və ya Owner seçin.	Выберите Analyst или Owner.
+This invitation is invalid or has expired. Ask the workspace Owner for a new one.	Bu dəvət etibarsızdır və ya vaxtı bitib. İş sahəsinin Owner-indən yenisini istəyin.	Приглашение недействительно или истекло. Попросите владельца рабочего пространства отправить новое.
+This address already has an EXILENS account.	Bu ünvanın artıq EXILENS hesabı var.	Для этого адреса уже есть учётная запись EXILENS.
+Invitation unavailable.	Dəvət əlçatan deyil.	Приглашение недоступно.
+Revoke unused invitations before inviting more people.	Daha çox adam dəvət etməzdən əvvəl istifadə olunmamış dəvətləri ləğv edin.	Отзовите неиспользованные приглашения, прежде чем приглашать новых участников.
+Turn on two-factor sign-in for your own account first.	Əvvəlcə öz hesabınız üçün iki faktorlu girişi aktivləşdirin.	Сначала включите двухфакторный вход для своей учётной записи.
+Your workspace requires two-factor sign-in. Set it up to continue.	İş sahəniz iki faktorlu giriş tələb edir. Davam etmək üçün onu qurun.	Ваше рабочее пространство требует двухфакторный вход. Настройте его, чтобы продолжить.
+Remove member	Üzvü sil	Удалить участника
+{email} loses access immediately: every session ends and they can no longer sign in. Their reviews and investigation history stay; open investigations assigned to them move to you.	{email} girişi dərhal itirir: bütün sessiyaları bağlanır və bir daha daxil ola bilmir. Onun qərarları və araşdırma tarixçəsi qalır; ona təyin olunmuş açıq araşdırmalar sizə keçir.	{email} сразу теряет доступ: все сеансы завершаются, войти снова нельзя. Решения и история расследований сохраняются; открытые расследования переходят к вам.
+{email} was removed from the workspace.	{email} iş sahəsindən silindi.	{email} удалён из рабочего пространства.
+You cannot remove your own account.	Öz hesabınızı silə bilməzsiniz.	Нельзя удалить собственную учётную запись.
+Adds "Continue with Google" to the sign-in and registration pages. A Google sign-in replaces the password only; two-factor sign-in still applies.	Giriş və qeydiyyat səhifələrinə "Google ilə davam et" düyməsini əlavə edir. Google ilə giriş yalnız şifrəni əvəz edir; iki faktorlu giriş yenə tətbiq olunur.	Добавляет кнопку «Продолжить с Google» на страницы входа и регистрации. Вход через Google заменяет только пароль; двухфакторный вход по-прежнему действует.
+Authorized redirect URI (paste it in Google Cloud)	İcazəli yönləndirmə URI-si (Google Cloud-a yapışdırın)	Разрешённый URI перенаправления (вставьте в Google Cloud)
+Client ID	Client ID	Client ID
+Client secret	Client secret	Client secret
+Copied.	Kopyalandı.	Скопировано.
+Create an OAuth client of type "Web application" in Google Cloud and add the redirect URI above.	Google Cloud-da "Web application" tipli OAuth client yaradın və yuxarıdakı yönləndirmə URI-sini əlavə edin.	Создайте в Google Cloud OAuth-клиент типа «Web application» и добавьте указанный выше URI перенаправления.
+Google confirmed {email}. Name your workspace to finish.	Google {email} ünvanını təsdiqlədi. Bitirmək üçün iş sahənizə ad verin.	Google подтвердил {email}. Укажите название рабочего пространства, чтобы завершить.
+Google sign-in	Google ilə giriş	Вход через Google
+Google sign-in did not complete. Try again.	Google ilə giriş tamamlanmadı. Yenidən cəhd edin.	Вход через Google не завершён. Попробуйте ещё раз.
+Google sign-in is not configured on this server.	Bu serverdə Google ilə giriş qurulmayıb.	Вход через Google на этом сервере не настроен.
+Save the site address in Email first.	Əvvəlcə Email bölməsində sayt ünvanını saxlayın.	Сначала сохраните адрес сайта в разделе Email.
+or	və ya	или
+Continue with Google	Google ilə davam et	Продолжить с Google
+Sign up with Google	Google ilə qeydiyyat	Зарегистрироваться через Google
+This Google sign-up expired. Start again.	Google ilə qeydiyyatın vaxtı bitdi. Yenidən başlayın.	Срок регистрации через Google истёк. Начните заново.
+Paste the client ID exactly as Google shows it.	Client ID-ni Google-un göstərdiyi kimi dəqiq yapışdırın.	Вставьте Client ID точно так, как его показывает Google.
+Current address	Cari ünvan	Текущий адрес
+Email address	E-poçt ünvanı	Адрес электронной почты
+Email address changed	E-poçt ünvanı dəyişdirildi	Адрес электронной почты изменён
+New email address	Yeni e-poçt ünvanı	Новый адрес электронной почты
+Send confirmation link	Təsdiq linkini göndər	Отправить ссылку для подтверждения
+Sign in with {email}.	{email} ilə daxil olun.	Войдите с адресом {email}.
+Waiting for confirmation of {email} (until {date}).	{email} ünvanının təsdiqi gözlənilir ({date} tarixinə qədər).	Ожидается подтверждение {email} (до {date}).
+We sent a confirmation link to the new address.	Yeni ünvana təsdiq linki göndərdik.	Мы отправили ссылку для подтверждения на новый адрес.
+Your address changes only after you open the confirmation link sent to the new address. You then sign in again.	Ünvanınız yalnız yeni ünvana göndərilən təsdiq linkini açdıqdan sonra dəyişir. Sonra yenidən daxil olursunuz.	Адрес изменится только после перехода по ссылке, отправленной на новый адрес. Затем войдите снова.
+Enter a different address from the current one.	Cari ünvandan fərqli ünvan daxil edin.	Укажите адрес, отличный от текущего.
+Add administrator	Admin əlavə et	Добавить администратора
+Added by	Əlavə edən	Источник
+Admin panel	Admin paneli	Панель администратора
+Administrator added.	Admin əlavə edildi.	Администратор добавлен.
+Administrator removed.	Admin silindi.	Администратор удалён.
+Administrators	Adminlər	Администраторы
+Administrators manage provider keys, email, Google sign-in and the monitoring catalog for every workspace. Access is tied to the account, so it survives an email change.	Adminlər bütün iş sahələri üçün provayder açarlarını, e-poçtu, Google ilə girişi və monitorinq kataloqunu idarə edir. Giriş hesaba bağlıdır, ona görə e-poçt dəyişəndə itmir.	Администраторы управляют ключами провайдеров, почтой, входом через Google и каталогом мониторинга для всех рабочих пространств. Доступ привязан к учётной записи и сохраняется при смене адреса.
+Automatic checks	Avtomatik yoxlamalar	Автоматические проверки
+Email and sign-in	E-poçt və giriş	Почта и вход
+Email of an existing account	Mövcud hesabın e-poçtu	Адрес существующей учётной записи
+Monitoring	Monitorinq	Мониторинг
+Platform administrators	Platforma adminləri	Администраторы платформы
+Platform overview	Platformaya ümumi baxış	Обзор платформы
+Platform-wide settings shared by every workspace. Customers never see this page.	Bütün iş sahələri üçün ümumi platforma ayarları. Müştərilər bu səhifəni heç vaxt görmür.	Общие настройки платформы для всех рабочих пространств. Клиенты эту страницу не видят.
+Providers that run for every verified domain.	Hər təsdiqlənmiş domen üçün işləyən provayderlər.	Провайдеры, работающие для каждого подтверждённого домена.
+Remove administrator	Admini sil	Удалить администратора
+Server setting	Server ayarı	Настройка сервера
+Turn on two-factor sign-in for every administrator account: these accounts can change keys used by all workspaces.	Hər admin hesabı üçün iki faktorlu girişi aktivləşdirin: bu hesablar bütün iş sahələrinin istifadə etdiyi açarları dəyişə bilir.	Включите двухфакторный вход для каждого администратора: эти учётные записи могут менять ключи, используемые всеми рабочими пространствами.
+{email} will no longer manage the platform. Their workspace account is not affected.	{email} artıq platformanı idarə etməyəcək. Onun iş sahəsi hesabına toxunulmur.	{email} больше не будет управлять платформой. Учётная запись в рабочем пространстве не затрагивается.
+Workspaces	İş sahələri	Рабочие пространства
+Accounts	Hesablar	Учётные записи
+Findings in the last 7 days	Son 7 gündə tapıntılar	Находки за 7 дней
+Catalog sources	Kataloq mənbələri	Источники каталога
+Brave web search	Brave veb axtarışı	Веб-поиск Brave
+Keep at least one platform administrator.	Ən azı bir platforma admini qalmalıdır.	Должен остаться хотя бы один администратор платформы.
+This administrator is listed in EXILENS_PLATFORM_ADMINS; remove the address there.	Bu admin EXILENS_PLATFORM_ADMINS siyahısındadır; ünvanı oradan silin.	Этот администратор указан в EXILENS_PLATFORM_ADMINS; удалите адрес оттуда.
+No account uses this address. Ask the person to register first.	Bu ünvanla hesab yoxdur. Əvvəlcə həmin şəxs qeydiyyatdan keçməlidir.	С этим адресом нет учётной записи. Попросите человека сначала зарегистрироваться.
+Admin console	Admin konsolu	Консоль администратора
+Admin console navigation	Admin konsolu naviqasiyası	Навигация консоли администратора
+Company or owner email	Şirkət və ya sahibin e-poçtu	Компания или адрес владельца
+Dashboard	İdarə paneli	Панель
+Every catalog source is working.	Bütün kataloq mənbələri işləyir.	Все источники каталога работают.
+Every customer workspace, its size and its activity. Findings themselves stay inside each workspace.	Hər müştəri iş sahəsi, onun ölçüsü və fəaliyyəti. Tapıntıların özü hər iş sahəsinin daxilində qalır.	Все рабочие пространства клиентов, их размер и активность. Сами находки остаются внутри каждого пространства.
+Failing catalog sources	Xəta verən kataloq mənbələri	Источники каталога с ошибками
+Findings across all workspaces	Bütün iş sahələri üzrə tapıntılar	Находки во всех рабочих пространствах
+For EXILENS platform administrators only. Customers sign in to their workspace.	Yalnız EXILENS platforma adminləri üçün. Müştərilər öz iş sahələrinə daxil olur.	Только для администраторов платформы EXILENS. Клиенты входят в своё рабочее пространство.
+Joined	Qoşulub	Присоединился
+Last 14 days, by risk (demo data excluded).	Son 14 gün, riskə görə (demo məlumatlar daxil deyil).	Последние 14 дней по уровню риска (без демо-данных).
+Last 14 days: succeeded and failed checks run by the worker.	Son 14 gün: worker-in uğurlu və uğursuz yoxlamaları.	Последние 14 дней: успешные и неудачные проверки обработчика.
+Never	Heç vaxt	Никогда
+No sign-ups yet.	Hələ qeydiyyat yoxdur.	Регистраций пока нет.
+No workspaces match.	Uyğun iş sahəsi yoxdur.	Нет подходящих рабочих пространств.
+Open my workspace	İş sahəmi aç	Открыть моё рабочее пространство
+Platform administration	Platforma idarəçiliyi	Администрирование платформы
+Recent sign-ups	Son qeydiyyatlar	Последние регистрации
+Search workspaces	İş sahələrində axtar	Поиск рабочих пространств
+Sign in with a platform administrator account.	Platforma admini hesabı ilə daxil olun.	Войдите под учётной записью администратора платформы.
+Source checks	Mənbə yoxlamaları	Проверки источников
+Source checks: {count} in the last 14 days	Mənbə yoxlamaları: son 14 gündə {count}	Проверки источников: {count} за 14 дней
+System health	Sistemin vəziyyəti	Состояние системы
+This account cannot open the admin console	Bu hesab admin konsolunu aça bilməz	Эта учётная запись не может открыть консоль администратора
+Worker last active	Worker son dəfə aktiv olub	Последняя активность обработчика
+Workspace sign-in	İş sahəsinə giriş	Вход в рабочее пространство
+Health and activity of the whole platform.	Bütün platformanın vəziyyəti və fəaliyyəti.	Состояние и активность всей платформы.
+Customers using EXILENS.	EXILENS-dən istifadə edən müştərilər.	Клиенты, использующие EXILENS.
+Search providers, Telegram discovery and the shared catalog.	Axtarış provayderləri, Telegram kəşfi və ümumi kataloq.	Поисковые провайдеры, поиск Telegram-каналов и общий каталог.
+Transactional email and Google sign-in for every workspace.	Bütün iş sahələri üçün sistem məktubları və Google ilə giriş.	Системные письма и вход через Google для всех рабочих пространств.
+Who can manage the platform.	Platformanı kim idarə edə bilər.	Кто может управлять платформой.
+High risk in the last 7 days	Son 7 gündə yüksək risk	Высокий риск за 7 дней
+Credential encryption	Açarların şifrələnməsi	Шифрование ключей
+Email (Resend)	E-poçt (Resend)	Почта (Resend)
+Telegram collection	Telegram toplanması	Сбор из Telegram
+Add all	Hamısını əlavə et	Добавить все
+Add many sources	Çoxlu mənbə əlavə et	Добавить много источников
+Already in the catalog	Artıq kataloqdadır	Уже в каталоге
+Discovery complete. New channels: {count}. Already in the catalog or reviewed before: {known}.	Axtarış bitdi. Yeni kanallar: {count}. Artıq kataloqda olan və ya əvvəl baxılmış: {known}.	Поиск завершён. Новых каналов: {count}. Уже в каталоге или рассмотрены ранее: {known}.
+Not added	Əlavə edilmədi	Не добавлено
+One source per line, optionally followed by a comma and a label. Telegram: @channel, t.me/channel or channel. Forums: the https:// address of their RSS/Atom feed.	Hər sətirdə bir mənbə; istəsəniz vergüldən sonra ad yazın. Telegram: @kanal, t.me/kanal və ya kanal. Forumlar: RSS/Atom lentinin https:// ünvanı.	По одному источнику в строке, при желании после запятой — название. Telegram: @канал, t.me/канал или канал. Форумы: https://-адрес их RSS/Atom-ленты.
+Sources added: {count}.	Əlavə olunan mənbələr: {count}.	Добавлено источников: {count}.
+Words, or exact channel usernames such as @channel or t.me/channel.	Sözlər və ya dəqiq kanal adları, məsələn @kanal və ya t.me/kanal.	Слова или точные имена каналов, например @channel или t.me/channel.
+Add at most 200 sources at a time.	Bir dəfəyə ən çox 200 mənbə əlavə edin.	Добавляйте не более 200 источников за раз.
+Theme	Mövzu	Тема
+Theme: {theme}	Mövzu: {theme}	Тема: {theme}
+Dark	Tünd	Тёмная
+Light	Açıq	Светлая
+Same as device	Cihazdakı kimi	Как на устройстве
+A weekly summary for the team and exportable reports for management.	Komanda üçün həftəlik xülasə və rəhbərlik üçün ixrac edilə bilən hesabatlar.	Еженедельная сводка для команды и экспортируемые отчёты для руководства.
+Act on alerts	Xəbərdarlıqlara reaksiya verin	Реагируйте на оповещения
+Add one DNS TXT record; monitoring starts automatically.	Bir DNS TXT qeydi əlavə edin; monitorinq avtomatik başlayır.	Добавьте одну DNS-запись TXT, и мониторинг начнётся автоматически.
+EXILENS analysis: timeline, risk distribution and findings by source	EXILENS təhlili: zaman xətti, risk paylanması və mənbələr üzrə tapıntılar	Анализ EXILENS: хронология, распределение рисков и находки по источникам
+EXILENS findings list with masked indicators, risk and source	Maskalanmış göstəricilər, risk və mənbə ilə EXILENS tapıntılar siyahısı	Список находок EXILENS с замаскированными индикаторами, риском и источником
+EXILENS overview in the light theme	Açıq temada EXILENS icmalı	Обзор EXILENS в светлой теме
+EXILENS overview: risk counters, findings over time and severity distribution	EXILENS icmalı: risk sayğacları, zamanla tapıntılar və risk paylanması	Обзор EXILENS: счётчики рисков, находки во времени и распределение по критичности
+Email, Telegram and signed webhooks the moment something is found; Jira for investigations.	Nəsə tapılan kimi e-poçt, Telegram və imzalı webhook-lar; araşdırmalar üçün Jira.	Email, Telegram и подписанные вебхуки сразу после обнаружения; Jira для расследований.
+Every finding gets a risk level and an attribution decision, so the team knows what to fix first.	Hər tapıntı risk səviyyəsi və aidiyyət qərarı alır, beləliklə komanda nəyi birinci düzəltməli olduğunu bilir.	Каждая находка получает уровень риска и решение об атрибуции, поэтому команда знает, что исправлять в первую очередь.
+Forums	Forumlar	Форумы
+GitHub	GitHub	GitHub
+Instant alerts	Ani xəbərdarlıqlar	Мгновенные оповещения
+Integration keys are stored encrypted	İnteqrasiya açarları şifrələnmiş saxlanılır	Ключи интеграций хранятся в зашифрованном виде
+Leak dump analysis	Sızma faylı təhlili	Анализ дампов утечек
+Light theme	Açıq tema	Светлая тема
+Paste sites	Paste saytları	Paste-сайты
+Public Telegram channels	Açıq Telegram kanalları	Публичные Telegram-каналы
+Review findings, open investigations and record decisions.	Tapıntıları nəzərdən keçirin, araşdırma açın və qərarları qeyd edin.	Просматривайте находки, открывайте расследования и фиксируйте решения.
+Risk scoring and ownership	Risk qiymətləndirməsi və aidiyyət	Оценка риска и принадлежность
+Secret fingerprints are hashed in your browser	Gizli məlumat izləri brauzerinizdə heşlənir	Отпечатки секретов хешируются в вашем браузере
+Sign up with email or Google. No servers, no installation.	E-poçt və ya Google ilə qeydiyyatdan keçin. Server yoxdur, quraşdırma yoxdur.	Зарегистрируйтесь по email или через Google. Без серверов и установки.
+Two-factor sign-in and Google sign-in	İki mərhələli giriş və Google ilə giriş	Двухфакторный вход и вход через Google
+Upload a leaked file and see at once which of your emails, domains and secrets it contains.	Sızmış faylı yükləyin və onda hansı e-poçtlarınızın, domenlərinizin və gizli məlumatlarınızın olduğunu dərhal görün.	Загрузите утёкший файл и сразу увидите, какие ваши адреса, домены и секреты в нём есть.
+Verify your domain	Domeninizi təsdiqləyin	Подтвердите домен
+Verify your domain once. EXILENS watches public Telegram channels, paste sites, forums, GitHub and certificate logs for you, with no sources to configure.	Domeninizi bir dəfə təsdiqləyin. EXILENS açıq Telegram kanallarını, paste saytlarını, forumları, GitHub-u və sertifikat jurnallarını sizin üçün izləyir; heç bir mənbə qurmağa ehtiyac yoxdur.	Подтвердите домен один раз. EXILENS следит за публичными Telegram-каналами, paste-сайтами, форумами, GitHub и журналами сертификатов, без настройки источников.
+Your company email addresses are checked against known data breaches.	Şirkətinizin e-poçt ünvanları məlum məlumat sızmalarında yoxlanılır.	Корпоративные адреса электронной почты проверяются по известным утечкам данных.
+A leak monitoring tool must not become a leak itself. EXILENS keeps evidence masked and every customer separate.	Sızma monitorinqi aləti özü sızma mənbəyinə çevrilməməlidir. EXILENS sübutları maskalanmış, hər müştərini isə ayrı saxlayır.	Инструмент мониторинга утечек не должен сам стать утечкой. EXILENS маскирует доказательства и изолирует каждого клиента.
+Built for sensitive data	Həssas məlumatlar üçün qurulub	Создан для чувствительных данных
+Create a workspace, verify your domain and let EXILENS do the watching.	İş sahəsi yaradın, domeninizi təsdiqləyin, izləməni EXILENS-ə həvalə edin.	Создайте рабочее пространство, подтвердите домен, а наблюдение доверьте EXILENS.
+EXILENS monitors the open web and leak sources for your domains, emails and secrets, scores every finding and alerts your team, automatically.	EXILENS açıq internetdə və sızma mənbələrində domenlərinizi, e-poçtlarınızı və gizli məlumatlarınızı avtomatik izləyir, hər tapıntını qiymətləndirir və komandanızı xəbərdar edir.	EXILENS автоматически отслеживает ваши домены, адреса и секреты в открытом интернете и источниках утечек, оценивает каждую находку и оповещает команду.
+Everything a security team needs to catch leaks	Təhlükəsizlik komandasının sızmaları tutmaq üçün ehtiyacı olan hər şey	Всё, что нужно команде безопасности, чтобы ловить утечки
+Features	İmkanlar	Возможности
+How it works	Necə işləyir	Как это работает
+Legal	Hüquqi	Правовая информация
+One platform from discovery to decision. No scripts, no servers, no manual source lists.	Aşkarlamadan qərara qədər bir platforma. Skript yoxdur, server yoxdur, əl ilə mənbə siyahısı yoxdur.	Одна платформа от обнаружения до решения. Без скриптов, серверов и ручных списков источников.
+Open the platform	Platformaya keç	Перейти в платформу
+Page sections	Səhifə bölmələri	Разделы страницы
+Real screens of the platform with synthetic demo data.	Platformanın sintetik demo məlumatlarla real ekranları.	Реальные экраны платформы с синтетическими демо-данными.
+Screens	Ekranlar	Экраны
+See it in action	İşdə görün	Посмотрите в работе
+See leaked company data before attackers use it	Sızmış şirkət məlumatlarını hücumçulardan əvvəl görün	Узнавайте об утечках данных компании раньше злоумышленников
+Sources EXILENS watches	EXILENS-in izlədiyi mənbələr	Источники, которые отслеживает EXILENS
+Start monitoring your company today	Şirkətinizi bu gün izləməyə başlayın	Начните мониторинг компании уже сегодня
+Up and running in minutes	Bir neçə dəqiqəyə hazır	Запуск за несколько минут
+Medium and above send alerts; Low only records findings.	Orta və yuxarı prioritet xəbərdarlıq göndərir; Aşağı yalnız tapıntını qeyd edir.	Средний и выше отправляют оповещения; Низкий только записывает находки.
+Your company on ransomware leak sites (dark web)	Şirkətiniz ransomware sızma saytlarında (dark web)	Ваша компания на сайтах утечек вымогателей (даркнет)
+Ransomware leak sites · RansomLook (CC BY 4.0) · hourly	Ransomware sızma saytları · RansomLook (CC BY 4.0) · saatlıq	Сайты утечек вымогателей · RansomLook (CC BY 4.0) · ежечасно
+Ransomware claim	Ransomware iddiası	Заявление вымогателей
+Discord servers cannot be monitored: Discord allows reading a server only through a bot that its owner invites.	Discord serverləri izlənə bilməz: Discord serveri yalnız sahibinin dəvət etdiyi bot vasitəsilə oxumağa icazə verir.	Серверы Discord нельзя отслеживать: Discord разрешает читать сервер только через бота, приглашённого владельцем.
+Enter the site's RSS or Atom feed address (for example …/feed, …/rss or …/index.rss), not its home page.	Saytın ana səhifəsini deyil, RSS və ya Atom lentinin ünvanını daxil edin (məsələn …/feed, …/rss və ya …/index.rss).	Укажите адрес RSS- или Atom-ленты сайта (например …/feed, …/rss или …/index.rss), а не его главную страницу.
+Your domain in posts across all public Telegram channels	Bütün açıq Telegram kanallarının postlarında domeniniz	Ваш домен в постах всех публичных Telegram-каналов
+Telegram global post search · daily, free searches only	Telegram qlobal post axtarışı · gündəlik, yalnız pulsuz axtarışlar	Глобальный поиск постов Telegram · ежедневно, только бесплатные запросы
+Reset the password of the affected account now.	Təsirə məruz qalan hesabın şifrəsini dərhal dəyişin.	Немедленно смените пароль затронутой учётной записи.
+Sign the account out of every session and revoke its app passwords and tokens.	Hesabı bütün sessiyalardan çıxarın, onun tətbiq şifrələrini və tokenlərini ləğv edin.	Завершите все сеансы учётной записи и отзовите её пароли приложений и токены.
+Make sure two-factor sign-in is on for this account.	Bu hesab üçün iki faktorlu girişin aktiv olduğuna əmin olun.	Убедитесь, что для этой учётной записи включён двухфакторный вход.
+Review sign-in logs since the leak for access from unknown places.	Sızmadan sonrakı giriş jurnallarını naməlum yerlərdən daxilolmalar üçün yoxlayın.	Проверьте журналы входа с момента утечки на входы из незнакомых мест.
+Tell the employee not to reuse the password anywhere else.	İşçiyə bu şifrəni başqa heç yerdə istifadə etməməyi bildirin.	Попросите сотрудника не использовать этот пароль где-либо ещё.
+Revoke or rotate the exposed key or token now.	İfşa olunmuş açarı və ya tokeni dərhal ləğv edin və ya yeniləyin.	Немедленно отзовите или замените раскрытый ключ или токен.
+Check the provider's audit log for any use of the key.	Açarın istifadə olunub-olunmadığını provayderin audit jurnalında yoxlayın.	Проверьте журнал аудита провайдера на любое использование ключа.
+Remove the secret from the code or document and from its history.	Sirri koddan və ya sənəddən, həmçinin onun tarixçəsindən silin.	Удалите секрет из кода или документа и из их истории.
+Store the replacement in a secrets manager, not in code.	Yeni açarı kodda deyil, sirr menecerində saxlayın.	Храните новый ключ в менеджере секретов, а не в коде.
+Warn the employee about targeted phishing that uses this address.	İşçini bu ünvandan istifadə edən hədəfli fişinq barədə xəbərdar edin.	Предупредите сотрудника о целевом фишинге с использованием этого адреса.
+Check whether a password for this address was leaked too.	Bu ünvan üçün şifrənin də sızıb-sızmadığını yoxlayın.	Проверьте, не утёк ли также пароль для этого адреса.
+Identify the vendor or system this canary address was given to.	Bu tələ ünvanının verildiyi vendoru və ya sistemi müəyyən edin.	Определите поставщика или систему, которым был выдан этот адрес-ловушка.
+Ask that party to investigate and confirm the breach in writing.	Həmin tərəfdən sızmanı araşdırmağı və yazılı təsdiqləməyi tələb edin.	Попросите эту сторону расследовать утечку и подтвердить её письменно.
+Review which of your data that party holds and assess the impact.	Həmin tərəfdə hansı məlumatlarınızın olduğunu nəzərdən keçirin və təsirini qiymətləndirin.	Проверьте, какие ваши данные есть у этой стороны, и оцените последствия.
+Replace the canary with a new address to keep watching that party.	Həmin tərəfi izləməyə davam etmək üçün tələ ünvanını yenisi ilə əvəz edin.	Замените адрес-ловушку новым, чтобы продолжать наблюдение за этой стороной.
+Confirm which document leaked and how sensitive it is.	Hansı sənədin sızdığını və nə dərəcədə həssas olduğunu təsdiqləyin.	Установите, какой документ утёк и насколько он конфиденциален.
+Ask the hosting site to remove it.	Onu yerləşdirən saytdan silinməsini tələb edin.	Попросите сайт, где он размещён, удалить его.
+Check notification duties with your legal team (for example the GDPR 72-hour rule).	Bildiriş öhdəliklərini hüquq komandanızla yoxlayın (məsələn, GDPR-in 72 saat qaydası).	Уточните обязанности по уведомлению с юристами (например, правило 72 часов GDPR).
+Find the internal source of the leak and restrict access to the original.	Sızmanın daxili mənbəyini tapın və orijinala girişi məhdudlaşdırın.	Найдите внутренний источник утечки и ограничьте доступ к оригиналу.
+Check whether the domain hosts a site that imitates yours.	Domendə sizin saytınızı təqlid edən sayt olub-olmadığını yoxlayın.	Проверьте, размещён ли на домене сайт, имитирующий ваш.
+Report it to the registrar's abuse contact (prepare a takedown request).	Onu registratorun abuse ünvanına bildirin (bağlatma sorğusu hazırlayın).	Сообщите о нём в службу abuse регистратора (подготовьте запрос на блокировку).
+Report phishing pages to Google Safe Browsing and Microsoft.	Fişinq səhifələrini Google Safe Browsing və Microsoft-a bildirin.	Сообщите о фишинговых страницах в Google Safe Browsing и Microsoft.
+Warn staff and customers about the look-alike address.	İşçiləri və müştəriləri oxşar ünvan barədə xəbərdar edin.	Предупредите сотрудников и клиентов о похожем адресе.
+Consider registering the most likely variants yourself.	Ən ehtimal olunan variantları özünüz qeydiyyatdan keçirməyi düşünün.	Рассмотрите возможность самим зарегистрировать наиболее вероятные варианты.
+Start your incident response plan now.	İnsidentə cavab planınızı dərhal işə salın.	Немедленно запустите план реагирования на инциденты.
+Verify the claim with your IT and backup teams; do not contact the group.	İddianı IT və ehtiyat nüsxə komandalarınızla yoxlayın; qrupla əlaqə saxlamayın.	Проверьте заявление с ИТ-командой и командой резервного копирования; не связывайтесь с группировкой.
+Preserve logs and evidence before anything is changed.	Hər hansı dəyişiklikdən əvvəl jurnalları və sübutları qoruyub saxlayın.	Сохраните журналы и доказательства до любых изменений.
+Inform management and legal; notify regulators and the national CERT where required.	Rəhbərliyi və hüquq şöbəsini məlumatlandırın; tələb olunduqda tənzimləyicilərə və milli CERT-ə bildirin.	Сообщите руководству и юристам; при необходимости уведомите регуляторов и национальный CERT.
+Check what is exposed on this address and whether it should be public.	Bu ünvanda nəyin açıq olduğunu və açıq olmalı olub-olmadığını yoxlayın.	Проверьте, что доступно по этому адресу и должно ли оно быть публичным.
+Close unneeded services and patch the ones that must stay open.	Lazımsız xidmətləri bağlayın, açıq qalmalı olanları isə yeniləyin.	Закройте ненужные сервисы и обновите те, что должны оставаться открытыми.
+Publish or correct the DNS record named in this finding.	Bu tapıntıda göstərilən DNS qeydini dərc edin və ya düzəldin.	Опубликуйте или исправьте DNS-запись, указанную в этой находке.
+Move DMARC from p=none to quarantine, then reject, once the reports look clean.	Hesabatlar təmiz görünəndə DMARC-ı p=none-dan quarantine-ə, sonra reject-ə keçirin.	Когда отчёты будут чистыми, переведите DMARC с p=none на quarantine, затем на reject.
+Ask your email provider for the exact SPF and DKIM values.	Dəqiq SPF və DKIM dəyərlərini email provayderinizdən soruşun.	Запросите точные значения SPF и DKIM у вашего почтового провайдера.
+Confirm the subdomain belongs to a service you run.	Subdomenin sizin işlətdiyiniz xidmətə aid olduğunu təsdiqləyin.	Убедитесь, что поддомен относится к сервису, которым вы управляете.
+Delete DNS records of services you no longer use.	Artıq istifadə etmədiyiniz xidmətlərin DNS qeydlərini silin.	Удалите DNS-записи сервисов, которыми вы больше не пользуетесь.
+If the target is unclaimed, remove the record before someone else claims it.	Hədəf sahibsizdirsə, başqası onu ələ keçirməmiş qeydi silin.	Если цель не занята, удалите запись, пока её не занял кто-то другой.
+Open the source and confirm whether it concerns your organisation.	Mənbəni açın və onun təşkilatınıza aid olub-olmadığını təsdiqləyin.	Откройте источник и подтвердите, касается ли он вашей организации.
+Record your decision in the attribution review.	Qərarınızı aidiyyət yoxlamasında qeyd edin.	Зафиксируйте решение в проверке принадлежности.
+Canary email	Tələ email (canary)	Email-ловушка (canary)
+Enter who this canary address was given to (up to 120 characters).	Bu tələ ünvanının kimə verildiyini daxil edin (120 simvola qədər).	Укажите, кому выдан этот адрес-ловушка (до 120 символов).
+Use a canary address on one of your registered domains.	Qeydiyyatdan keçmiş domenlərinizdən birində tələ ünvanı istifadə edin.	Используйте адрес-ловушку на одном из ваших зарегистрированных доменов.
+Given to	Kimə verilib	Кому выдан
+For example: CRM vendor, payroll provider	Məsələn: CRM vendoru, əmək haqqı provayderi	Например: поставщик CRM, расчётный провайдер
+A canary is an address you create for one vendor or system only. If it ever appears in a leak, EXILENS knows exactly who leaked it. Use an address on one of your registered domains.	Tələ (canary) ünvanı yalnız bir vendor və ya sistem üçün yaratdığınız ünvandır. O, nə vaxtsa sızmada görünərsə, EXILENS kimin sızdırdığını dəqiq bilir. Qeydiyyatdan keçmiş domenlərinizdən birində ünvan istifadə edin.	Адрес-ловушка (canary) — это адрес, который вы создаёте только для одного поставщика или системы. Если он когда-либо появится в утечке, EXILENS точно узнает, кто её допустил. Используйте адрес на одном из ваших зарегистрированных доменов.
+Canary address given only to: {party}	Tələ ünvanı yalnız bu tərəfə verilib: {party}	Адрес-ловушка выдан только: {party}
+What to do now	İndi nə etməli	Что делать сейчас
+Registered an asset	Aktiv qeydiyyata alındı	Зарегистрирован актив
+Imported assets	Aktivlər idxal edildi	Импортированы активы
+Applied a priority import	Prioritet idxalı tətbiq edildi	Применён импорт приоритетов
+Changed an asset's priority	Aktivin prioriteti dəyişdirildi	Изменён приоритет актива
+Verified a domain	Domen təsdiqləndi	Домен подтверждён
+Signed in	Daxil olundu	Выполнен вход
+Signed out	Çıxış edildi	Выполнен выход
+Changed the password	Şifrə dəyişdirildi	Изменён пароль
+Requested an email change	Email dəyişikliyi tələb edildi	Запрошена смена email
+Changed the email address	Email ünvanı dəyişdirildi	Изменён адрес email
+Turned on two-factor sign-in	İki faktorlu giriş aktiv edildi	Включён двухфакторный вход
+Turned off two-factor sign-in	İki faktorlu giriş söndürüldü	Отключён двухфакторный вход
+Created new recovery codes	Yeni bərpa kodları yaradıldı	Созданы новые коды восстановления
+Recorded an attribution decision	Aidiyyət qərarı qeyd edildi	Записано решение о принадлежности
+Changed recurrence suppression	Təkrar susdurma dəyişdirildi	Изменено подавление повторов
+Requested an advisory analysis	Məsləhət təhlili tələb edildi	Запрошен консультативный анализ
+Connected Jira	Jira qoşuldu	Подключена Jira
+Disconnected Jira	Jira ayrıldı	Jira отключена
+Disconnected Telegram	Telegram ayrıldı	Telegram отключён
+Connected a Telegram bot	Telegram botu qoşuldu	Подключён Telegram-бот
+Started Telegram pairing	Telegram qoşulması başladıldı	Начато подключение Telegram
+Saved the webhook	Webhook yadda saxlanıldı	Webhook сохранён
+Paused or resumed the webhook	Webhook dayandırıldı və ya bərpa edildi	Webhook приостановлен или возобновлён
+Removed the webhook	Webhook silindi	Webhook удалён
+Saved the push notification topic	Push bildiriş mövzusu yadda saxlanıldı	Сохранена тема push-уведомлений
+Removed the push notification topic	Push bildiriş mövzusu silindi	Удалена тема push-уведомлений
+Opened an investigation	Araşdırma açıldı	Открыто расследование
+Updated an investigation	Araşdırma yeniləndi	Обновлено расследование
+Sent an investigation to Jira	Araşdırma Jira-ya göndərildi	Расследование отправлено в Jira
+Changed the weekly report	Həftəlik hesabat dəyişdirildi	Изменён еженедельный отчёт
+Sent the weekly report	Həftəlik hesabat göndərildi	Отправлен еженедельный отчёт
+Exported findings (CSV)	Tapıntılar ixrac edildi (CSV)	Экспортированы находки (CSV)
+Exported a PDF report	PDF hesabat ixrac edildi	Экспортирован PDF-отчёт
+Exported findings (STIX 2.1)	Tapıntılar ixrac edildi (STIX 2.1)	Экспортированы находки (STIX 2.1)
+Exported findings (MISP)	Tapıntılar ixrac edildi (MISP)	Экспортированы находки (MISP)
+Changed the advisory budget	Məsləhət limiti dəyişdirildi	Изменён лимит консультаций
+Added an analyst	Analitik əlavə edildi	Добавлен аналитик
+Invited a member	Üzv dəvət edildi	Приглашён участник
+Withdrew an invitation	Dəvət geri götürüldü	Приглашение отозвано
+Resent an invitation	Dəvət yenidən göndərildi	Приглашение отправлено повторно
+Removed a member	Üzv silindi	Участник удалён
+Required a password change	Şifrə dəyişikliyi tələb edildi	Потребована смена пароля
+Changed a category policy	Kateqoriya siyasəti dəyişdirildi	Изменена политика категории
+Changed the workspace profile	İş sahəsinin profili dəyişdirildi	Изменён профиль рабочего пространства
+Linked assets	Aktivlər əlaqələndirildi	Связаны активы
+Changed the sign-in security policy	Giriş təhlükəsizlik siyasəti dəyişdirildi	Изменена политика безопасности входа
+Saved a scheduled source	Planlı mənbə yadda saxlanıldı	Сохранён источник по расписанию
+Checked a leak dump	Sızma faylı yoxlanıldı	Проверен дамп утечки
+Checked a paste	Paste yoxlanıldı	Проверен paste
+Paused or resumed a source	Mənbə dayandırıldı və ya bərpa edildi	Источник приостановлен или возобновлён
+Checked a source now	Mənbə indi yoxlanıldı	Источник проверен сейчас
+Added a platform administrator	Platforma administratoru əlavə edildi	Добавлен администратор платформы
+Removed a platform administrator	Platforma administratoru silindi	Удалён администратор платформы
+Added a catalog source	Kataloq mənbəyi əlavə edildi	Добавлен источник каталога
+Added catalog sources in bulk	Kataloq mənbələri toplu əlavə edildi	Источники каталога добавлены пакетно
+Paused or resumed a catalog source	Kataloq mənbəyi dayandırıldı və ya bərpa edildi	Источник каталога приостановлен или возобновлён
+Removed a catalog source	Kataloq mənbəyi silindi	Удалён источник каталога
+Checked a catalog source now	Kataloq mənbəyi indi yoxlanıldı	Источник каталога проверен сейчас
+Ran Telegram discovery	Telegram kəşfi işə salındı	Запущен поиск каналов Telegram
+Changed provider settings	Provayder ayarları dəyişdirildi	Изменены настройки провайдеров
+Tested a provider key	Provayder açarı yoxlanıldı	Проверен ключ провайдера
+Decided on a discovered channel	Tapılan kanal barədə qərar verildi	Принято решение по найденному каналу
+Created a backup	Ehtiyat nüsxə yaradıldı	Создана резервная копия
+Created the workspace	İş sahəsi yaradıldı	Создано рабочее пространство
+Joined the workspace	İş sahəsinə qoşuldu	Присоединился к рабочему пространству
+Verified the email address	Email ünvanı təsdiqləndi	Адрес email подтверждён
+Started two-factor setup	İki faktorlu giriş quraşdırılmasına başlanıldı	Начата настройка двухфакторного входа
+Changed the demo data	Demo məlumatları dəyişdirildi	Изменены демо-данные
+Sent a Jira test issue	Jira test tapşırığı göndərildi	Отправлена тестовая задача Jira
+Sent a Telegram test message	Telegram test mesajı göndərildi	Отправлено тестовое сообщение Telegram
+Sent a webhook test message	Webhook test mesajı göndərildi	Отправлено тестовое сообщение webhook
+Sent a push notification test	Push bildiriş testi göndərildi	Отправлено тестовое push-уведомление
+Failed sign-in attempt	Uğursuz giriş cəhdi	Неудачная попытка входа
+Enter the HTTPS address of your heartbeat check, for example from Healthchecks.io.	Heartbeat yoxlamanızın HTTPS ünvanını daxil edin, məsələn Healthchecks.io-dan.	Введите HTTPS-адрес проверки heartbeat, например из Healthchecks.io.
+Changes to the platform catalog, providers and administrators.	Platforma kataloqu, provayderlər və administratorlardakı dəyişikliklər.	Изменения каталога платформы, провайдеров и администраторов.
+Audit log	Audit jurnalı	Журнал аудита
+Every change made through EXILENS, with who made it and when. Contents of requests (notes, passwords, keys) are never recorded. Kept for {days} days.	EXILENS vasitəsilə edilən hər dəyişiklik, kimin və nə vaxt etdiyi ilə birlikdə. Sorğuların məzmunu (qeydlər, şifrələr, açarlar) heç vaxt yazılmır. {days} gün saxlanılır.	Каждое изменение в EXILENS с указанием, кто и когда его сделал. Содержимое запросов (заметки, пароли, ключи) никогда не записывается. Хранится {days} дней.
+No changes recorded yet.	Hələ heç bir dəyişiklik qeyd olunmayıb.	Изменений пока нет.
+When	Nə vaxt	Когда
+Who	Kim	Кто
+Action	Əməliyyat	Действие
+Target	Obyekt	Объект
+Operations alerts	Əməliyyat xəbərdarlıqları	Операционные оповещения
+Platform administrators get an email (and a Telegram message in their own workspace chat) when the worker stops for 30 minutes or an automatic check fails three times in a row.	Worker 30 dəqiqə dayananda və ya avtomatik yoxlama ardıcıl üç dəfə uğursuz olanda platforma administratorları email (və öz iş sahəsi çatında Telegram mesajı) alır.	Администраторы платформы получают email (и сообщение Telegram в чат своего рабочего пространства), когда worker останавливается на 30 минут или автоматическая проверка трижды подряд завершается ошибкой.
+External heartbeat URL (optional)	Xarici heartbeat URL (istəyə bağlı)	Внешний heartbeat URL (необязательно)
+For an outage of the whole platform: the worker requests this address on every cycle, and the heartbeat service alerts you when the requests stop. Create a free check and paste its ping URL.	Bütün platforma dayandıqda: worker hər dövrdə bu ünvana sorğu göndərir və sorğular kəsiləndə heartbeat xidməti sizi xəbərdar edir. Pulsuz yoxlama yaradın və onun ping URL-ini yapışdırın.	На случай отказа всей платформы: worker запрашивает этот адрес в каждом цикле, а сервис heartbeat оповещает вас, когда запросы прекращаются. Создайте бесплатную проверку и вставьте её ping URL.
+{emails} email recipients, {chats} Telegram chats; external heartbeat: {heartbeat}.	{emails} email alıcısı, {chats} Telegram çatı; xarici heartbeat: {heartbeat}.	Получателей email: {emails}, чатов Telegram: {chats}; внешний heartbeat: {heartbeat}.
+on	aktiv	вкл.
+off	söndürülüb	выкл.
+Off on this server.	Bu serverdə söndürülüb.	Отключено на этом сервере.
+Reported: the worker stopped.	Bildirildi: worker dayandı.	Сообщено: worker остановлен.
+Reported: {count} automatic checks failing.	Bildirildi: {count} avtomatik yoxlama uğursuzdur.	Сообщено: сбоев автоматических проверок: {count}.
+Attack surface	Hücum səthi	Поверхность атаки
+Email security	Email təhlükəsizliyi	Безопасность почты
+Email spoofing protection (SPF, DMARC, DKIM, MTA-STS)	Email saxtakarlığından qorunma (SPF, DMARC, DKIM, MTA-STS)	Защита от подделки почты (SPF, DMARC, DKIM, MTA-STS)
+Subdomains in certificate logs and dangling DNS records	Sertifikat jurnallarındakı subdomenlər və asılı qalmış DNS qeydləri	Поддомены в журналах сертификатов и «висячие» DNS-записи
+Registered look-alike domains (typos, homoglyphs, other TLDs)	Qeydiyyatdan keçmiş oxşar domenlər (yazı səhvləri, homoqliflər, digər TLD-lər)	Зарегистрированные похожие домены (опечатки, гомоглифы, другие TLD)
+Email security · public DNS · daily	Email təhlükəsizliyi · açıq DNS · gündəlik	Безопасность почты · публичный DNS · ежедневно
+Subdomain inventory · Certificate Transparency · daily	Subdomen inventarı · Certificate Transparency · gündəlik	Инвентаризация поддоменов · Certificate Transparency · ежедневно
+Look-alike domains · public DNS · daily	Oxşar domenlər · açıq DNS · gündəlik	Похожие домены · публичный DNS · ежедневно
+Publish one TXT record starting with v=spf1 that lists your mail senders and ends with -all or ~all.	v=spf1 ilə başlayan, poçt göndərənlərinizi sadalayan və -all və ya ~all ilə bitən bir TXT qeydi dərc edin.	Опубликуйте одну TXT-запись, которая начинается с v=spf1, перечисляет ваших отправителей и заканчивается на -all или ~all.
+Merge the SPF records into one; receivers treat several records as an error.	SPF qeydlərini birində birləşdirin; alıcılar bir neçə qeydi xəta sayır.	Объедините SPF-записи в одну: получатели считают несколько записей ошибкой.
+End the record with -all (or ~all while testing); +all lets every server send as you.	Qeydi -all (sınaq zamanı ~all) ilə bitirin; +all istənilən serverə sizin adınızdan göndərməyə imkan verir.	Завершите запись на -all (или ~all на время проверки): +all позволяет любому серверу отправлять почту от вашего имени.
+End the record with -all or ~all so receivers can reject other senders.	Alıcıların digər göndərənləri rədd edə bilməsi üçün qeydi -all və ya ~all ilə bitirin.	Завершите запись на -all или ~all, чтобы получатели могли отклонять других отправителей.
+Publish _dmarc TXT "v=DMARC1; p=none; rua=mailto:...", read the reports, then move to p=quarantine and p=reject.	_dmarc TXT "v=DMARC1; p=none; rua=mailto:..." dərc edin, hesabatları oxuyun, sonra p=quarantine və p=reject-ə keçin.	Опубликуйте _dmarc TXT "v=DMARC1; p=none; rua=mailto:...", изучите отчёты, затем перейдите на p=quarantine и p=reject.
+p=none only reports spoofed mail; move to p=quarantine, then p=reject, once reports look clean.	p=none saxta məktubları yalnız bildirir; hesabatlar təmiz olanda p=quarantine-ə, sonra p=reject-ə keçin.	p=none только сообщает о поддельных письмах; когда отчёты будут чистыми, перейдите на p=quarantine, затем на p=reject.
+Set p=quarantine or p=reject in the DMARC record.	DMARC qeydində p=quarantine və ya p=reject təyin edin.	Укажите p=quarantine или p=reject в записи DMARC.
+Optional: MTA-STS makes other mail servers use TLS when they deliver to you.	İstəyə bağlı: MTA-STS digər poçt serverlərini sizə çatdırarkən TLS istifadə etməyə məcbur edir.	Необязательно: MTA-STS заставляет другие почтовые серверы использовать TLS при доставке вам.
+Serve https://mta-sts.<domain>/.well-known/mta-sts.txt with mode: enforce.	https://mta-sts.<domain>/.well-known/mta-sts.txt faylını mode: enforce ilə yerləşdirin.	Разместите https://mta-sts.<domain>/.well-known/mta-sts.txt с mode: enforce.
+Optional: a _smtp._tls TXT record sends you TLS delivery failure reports.	İstəyə bağlı: _smtp._tls TXT qeydi sizə TLS çatdırılma xətaları barədə hesabat göndərir.	Необязательно: TXT-запись _smtp._tls присылает вам отчёты о сбоях доставки по TLS.
+No DKIM key at the common selector names; ask your email provider which selector it uses.	Ümumi selektor adlarında DKIM açarı yoxdur; email provayderinizdən hansı selektoru istifadə etdiyini soruşun.	DKIM-ключ не найден под распространёнными именами селекторов; узнайте у почтового провайдера, какой селектор он использует.
+omission	hərf buraxılması	пропуск буквы
+repetition	hərf təkrarı	повтор буквы
+replacement	qonşu düymə	соседняя клавиша
+insertion	hərf əlavəsi	вставка буквы
+homoglyph	oxşar simvol	похожий символ
+vowel swap	sait dəyişməsi	замена гласной
+transposition	hərflərin yerdəyişməsi	перестановка букв
+hyphenation	defis əlavəsi	добавление дефиса
+addition	sona hərf əlavəsi	буква в конце
+added word	əlavə söz	добавленное слово
+other TLD	digər TLD	другой TLD
+unregistered target	qeydiyyatsız hədəf	незарегистрированная цель
+Registration data could not be retrieved; look up the registrar at https://lookup.icann.org.	Qeydiyyat məlumatları alına bilmədi; registratoru https://lookup.icann.org saytında axtarın.	Не удалось получить регистрационные данные; найдите регистратора на https://lookup.icann.org.
+This look-alike domain is unavailable.	Bu oxşar domen əlçatan deyil.	Этот похожий домен недоступен.
+A takedown request is available for look-alike domains only.	Bağlatma sorğusu yalnız oxşar domenlər üçündür.	Запрос на блокировку доступен только для похожих доменов.
+What attackers can see of your verified domains: email spoofing protection, subdomains in certificate logs and registered look-alike domains. Checked daily from public DNS and Certificate Transparency.	Təsdiqlənmiş domenlərinizdə hücumçuların gördükləri: email saxtakarlığından qorunma, sertifikat jurnallarındakı subdomenlər və qeydiyyatdan keçmiş oxşar domenlər. Hər gün açıq DNS və Certificate Transparency üzrə yoxlanılır.	Что злоумышленники видят о ваших подтверждённых доменах: защита от подделки почты, поддомены в журналах сертификатов и зарегистрированные похожие домены. Проверяется ежедневно по публичному DNS и Certificate Transparency.
+No verified domain yet.	Hələ təsdiqlənmiş domen yoxdur.	Подтверждённых доменов пока нет.
+Verify a domain in Assets to see its attack surface.	Hücum səthini görmək üçün Aktivlər bölməsində domeni təsdiqləyin.	Подтвердите домен в разделе «Активы», чтобы увидеть его поверхность атаки.
+Open Assets	Aktivləri aç	Открыть активы
+SPF, DMARC and DKIM decide whether others can send email that looks like yours; MTA-STS and TLS-RPT protect mail sent to you.	SPF, DMARC və DKIM başqalarının sizinki kimi görünən məktub göndərə bilib-bilməyəcəyini müəyyən edir; MTA-STS və TLS-RPT sizə göndərilən poçtu qoruyur.	SPF, DMARC и DKIM определяют, могут ли другие отправлять письма, похожие на ваши; MTA-STS и TLS-RPT защищают почту, отправляемую вам.
+Not checked yet.	Hələ yoxlanılmayıb.	Ещё не проверено.
+The first check runs within a day after the domain is verified.	İlk yoxlama domen təsdiqləndikdən sonra bir gün ərzində aparılır.	Первая проверка выполняется в течение суток после подтверждения домена.
+Grade {grade}	Qiymət {grade}	Оценка {grade}
+Receives email at {mx}	Poçtu {mx} qəbul edir	Принимает почту на {mx}
+No MX record: the domain does not receive email.	MX qeydi yoxdur: domen poçt qəbul etmir.	Нет MX-записи: домен не принимает почту.
+Checked {date}	Yoxlanılıb: {date}	Проверено: {date}
+Configured	Quraşdırılıb	Настроено
+Needs attention	Diqqət tələb edir	Требует внимания
+Missing or unsafe	Yoxdur və ya təhlükəlidir	Отсутствует или небезопасно
+Optional	İstəyə bağlı	Необязательно
+Subdomains ({count})	Subdomenlər ({count})	Поддомены ({count})
+Hostnames under your domain that appear in public certificate logs. A CNAME to a service that no longer exists can be taken over.	Açıq sertifikat jurnallarında görünən, domeninizə aid host adları. Artıq mövcud olmayan xidmətə yönələn CNAME ələ keçirilə bilər.	Имена хостов вашего домена из публичных журналов сертификатов. CNAME на несуществующий сервис может быть захвачен.
+Subdomains	Subdomenlər	Поддомены
+No subdomains found yet.	Hələ subdomen tapılmayıb.	Поддомены пока не найдены.
+Hostname	Host adı	Имя хоста
+Points to	Yönəlir	Указывает на
+Takeover risk: {service}	Ələ keçirilmə riski: {service}	Риск захвата: {service}
+New	Yeni	Новый
+Known	Məlum	Известный
+First seen	İlk görülüb	Впервые замечен
+Look-alike domains ({count})	Oxşar domenlər ({count})	Похожие домены ({count})
+Registered domains that imitate yours. One that can receive email is a strong sign that phishing is being prepared.	Sizinkini təqlid edən qeydiyyatlı domenlər. Poçt qəbul edə bilən domen fişinqin hazırlandığının güclü əlamətidir.	Зарегистрированные домены, имитирующие ваш. Домен, принимающий почту, — явный признак подготовки фишинга.
+No registered look-alike domains found.	Qeydiyyatdan keçmiş oxşar domen tapılmadı.	Зарегистрированных похожих доменов не найдено.
+Domain	Domen	Домен
+Technique	Üsul	Приём
+Email	Email	Email
+Can receive email	Poçt qəbul edə bilir	Может принимать почту
+Takedown request	Bağlatma sorğusu	Запрос на блокировку
+Look-alike domains are found by resolving common typos, homoglyphs, other top-level domains and added words such as "login" in public DNS. EXILENS never visits the look-alike sites.	Oxşar domenlər geniş yayılmış yazı səhvlərini, homoqlifləri, digər yuxarı səviyyəli domenləri və "login" kimi əlavə sözləri açıq DNS-də yoxlamaqla tapılır. EXILENS oxşar saytlara heç vaxt daxil olmur.	Похожие домены находятся проверкой распространённых опечаток, гомоглифов, других доменов верхнего уровня и добавленных слов вроде "login" в публичном DNS. EXILENS никогда не посещает эти сайты.
+Copy text	Mətni kopyala	Копировать текст
+Open in my email	Email-imdə aç	Открыть в моей почте
+Look-alike domain	Oxşar domen	Похожий домен
+Registrar	Registrator	Регистратор
+Abuse email	Abuse email ünvanı	Email для жалоб (abuse)
+Abuse phone	Abuse telefonu	Телефон для жалоб (abuse)
+Subject	Mövzu	Тема
+Complaint text (review before sending)	Şikayət mətni (göndərməzdən əvvəl yoxlayın)	Текст жалобы (проверьте перед отправкой)
+EXILENS does not send this request. Send it from your own mailbox: registrars act on reports from the brand owner.	EXILENS bu sorğunu göndərmir. Onu öz poçt qutunuzdan göndərin: registratorlar brend sahibinin şikayətlərinə əsasən hərəkət edir.	EXILENS не отправляет этот запрос. Отправьте его из своего почтового ящика: регистраторы реагируют на обращения владельца бренда.
+Prepare a takedown request	Bağlatma sorğusu hazırla	Подготовить запрос на блокировку
+Enter an ntfy topic address such as https://ntfy.sh/your-private-topic (letters, digits, - and _).	https://ntfy.sh/sizin-gizli-movzunuz kimi ntfy mövzu ünvanı daxil edin (hərflər, rəqəmlər, - və _).	Введите адрес темы ntfy, например https://ntfy.sh/your-private-topic (буквы, цифры, - и _).
+No push notification topic is configured for this workspace.	Bu iş sahəsi üçün push bildiriş mövzusu qurulmayıb.	Для этого рабочего пространства не настроена тема push-уведомлений.
+Could not connect to the ntfy server.	ntfy serverinə qoşulmaq mümkün olmadı.	Не удалось подключиться к серверу ntfy.
+ntfy	ntfy	ntfy
+STIX 2.1 bundle downloaded.	STIX 2.1 paketi endirildi.	Пакет STIX 2.1 загружен.
+MISP event downloaded.	MISP hadisəsi endirildi.	Событие MISP загружено.
+For SIEM and threat intelligence platforms. Look-alike domains are exported as indicators.	SIEM və təhdid kəşfiyyatı platformaları üçün. Oxşar domenlər indikator kimi ixrac olunur.	Для SIEM и платформ киберразведки. Похожие домены экспортируются как индикаторы.
+STIX 2.1	STIX 2.1	STIX 2.1
+MISP	MISP	MISP
+{n} min	{n} dəq	{n} мин
+{n} h	{n} saat	{n} ч
+{n} days	{n} gün	{n} дн.
+Time to detect	Aşkarlanma müddəti	Время обнаружения
+Time to triage	İlkin qiymətləndirmə müddəti	Время первичной оценки
+Time to resolve	Həll müddəti	Время устранения
+Median from publication to detection · {n} findings	Dərcdən aşkarlanmayadək median · {n} tapıntı	Медиана от публикации до обнаружения · находок: {n}
+Median from detection to the first decision · {pending} waiting	Aşkarlanmadan ilk qərara qədər median · {pending} gözləyir	Медиана от обнаружения до первого решения · ожидают: {pending}
+Median investigation time · {resolved} resolved, {open} open	Araşdırmanın median müddəti · {resolved} həll edilib, {open} açıqdır	Медианное время расследования · решено: {resolved}, открыто: {open}
+Response times	Cavab müddətləri	Время реагирования
+How quickly exposures are found, reviewed and closed. Medians, so a few old posts do not distort them.	Sızmaların nə qədər tez tapıldığı, yoxlanıldığı və bağlandığı. Median istifadə olunur ki, bir neçə köhnə post nəticəni təhrif etməsin.	Как быстро утечки находят, проверяют и закрывают. Используются медианы, чтобы старые публикации не искажали картину.
+Push topic saved. Subscribe to it in the ntfy app, then send a test.	Push mövzusu yadda saxlanıldı. ntfy tətbiqində ona abunə olun, sonra test göndərin.	Тема push-уведомлений сохранена. Подпишитесь на неё в приложении ntfy, затем отправьте тест.
+Test notification sent.	Test bildirişi göndərildi.	Тестовое уведомление отправлено.
+Push topic removed.	Push mövzusu silindi.	Тема push-уведомлений удалена.
+Push notifications (ntfy)	Push bildirişlər (ntfy)	Push-уведомления (ntfy)
+Free alerts on phones and desktops through the ntfy app. Anyone who knows the topic can read it, so use a long random topic.	ntfy tətbiqi vasitəsilə telefon və kompüterlərə pulsuz xəbərdarlıqlar. Mövzunu bilən hər kəs onu oxuya bilər, ona görə uzun təsadüfi mövzu istifadə edin.	Бесплатные оповещения на телефоны и компьютеры через приложение ntfy. Тему может читать любой, кто её знает, поэтому используйте длинную случайную тему.
+Paused	Dayandırılıb	Приостановлено
+Connected	Qoşulub	Подключено
+Server	Server	Сервер
+Subscribe to this topic in the ntfy app (Android, iOS or web): {topic}	ntfy tətbiqində (Android, iOS və ya veb) bu mövzuya abunə olun: {topic}	Подпишитесь на эту тему в приложении ntfy (Android, iOS или веб): {topic}
+Replace topic URL	Mövzu URL-ini dəyiş	Заменить URL темы
+Topic URL	Mövzu URL-i	URL темы
+Generate a private topic	Gizli mövzu yarat	Создать закрытую тему
+Save topic	Mövzunu yadda saxla	Сохранить тему
+Send a test notification	Test bildirişi göndər	Отправить тестовое уведомление
+Only findings detected after the topic is saved are sent. Messages contain masked indicators only.	Yalnız mövzu yadda saxlanıldıqdan sonra aşkarlanan tapıntılar göndərilir. Mesajlarda yalnız maskalanmış indikatorlar olur.	Отправляются только находки, обнаруженные после сохранения темы. Сообщения содержат только маскированные индикаторы.
+Backups	Ehtiyat nüsxələr	Резервные копии
+Encrypted backups of the whole database, downloaded or copied off-site every day.	Bütün verilənlər bazasının şifrələnmiş ehtiyat nüsxələri: endirilir və ya hər gün kənar yaddaşa köçürülür.	Зашифрованные резервные копии всей базы данных: скачиваются или ежедневно копируются во внешнее хранилище.
+Configure the storage endpoint, region, bucket and keys first.	Əvvəlcə yaddaşın endpoint-ini, regionunu, bucket-ini və açarlarını qurun.	Сначала настройте endpoint, регион, bucket и ключи хранилища.
+Enter the storage endpoint such as https://s3.us-west-004.backblazeb2.com.	https://s3.us-west-004.backblazeb2.com kimi yaddaş endpoint-i daxil edin.	Введите endpoint хранилища, например https://s3.us-west-004.backblazeb2.com.
+Enter the region exactly as the storage provider shows it (for example us-west-004 or auto).	Regionu yaddaş provayderinin göstərdiyi kimi daxil edin (məsələn us-west-004 və ya auto).	Введите регион точно так, как его показывает провайдер хранилища (например us-west-004 или auto).
+Enter the bucket name exactly as the storage provider shows it.	Bucket adını yaddaş provayderinin göstərdiyi kimi daxil edin.	Введите имя bucket точно так, как его показывает провайдер хранилища.
+Paste the site key exactly as Cloudflare shows it.	Sayt açarını Cloudflare-in göstərdiyi kimi yapışdırın.	Вставьте ключ сайта точно так, как его показывает Cloudflare.
+Complete the check that you are human, then try again.	İnsan olduğunuzu təsdiqləyən yoxlamanı tamamlayın, sonra yenidən cəhd edin.	Пройдите проверку, что вы человек, и повторите попытку.
+Download a backup	Ehtiyat nüsxəni endir	Скачать резервную копию
+The whole database, compressed and encrypted. It can only be read with the backup key (EXILENS_BACKUP_KEY, or the platform encryption key).	Bütün verilənlər bazası, sıxılmış və şifrələnmiş. Onu yalnız ehtiyat nüsxə açarı ilə (EXILENS_BACKUP_KEY və ya platformanın şifrələmə açarı) oxumaq olar.	Вся база данных, сжатая и зашифрованная. Прочитать её можно только ключом резервного копирования (EXILENS_BACKUP_KEY или ключ шифрования платформы).
+Download an encrypted backup	Şifrələnmiş ehtiyat nüsxəni endir	Скачать зашифрованную резервную копию
+Encrypted backup downloaded. Keep it with the encryption key in a safe place.	Şifrələnmiş ehtiyat nüsxə endirildi. Onu şifrələmə açarı ilə birlikdə təhlükəsiz yerdə saxlayın.	Зашифрованная резервная копия загружена. Храните её вместе с ключом шифрования в надёжном месте.
+Restore into an empty database with: python tools/restore_backup.py <file> <database URL>. Keep the key outside the hosting provider; without it the backup cannot be read.	Boş verilənlər bazasına bərpa: python tools/restore_backup.py <fayl> <baza URL-i>. Açarı hostinq provayderindən kənarda saxlayın; açar olmadan ehtiyat nüsxəni oxumaq mümkün deyil.	Восстановление в пустую базу: python tools/restore_backup.py <файл> <URL базы>. Храните ключ вне хостинг-провайдера: без него резервную копию прочитать нельзя.
+Daily off-site copy	Gündəlik kənar nüsxə	Ежедневная внешняя копия
+Uploads one encrypted backup a day to any S3-compatible bucket: Backblaze B2 and Cloudflare R2 include 10 GB free. Set a lifecycle rule in the bucket to delete old copies.	Hər gün bir şifrələnmiş ehtiyat nüsxəni istənilən S3 uyğun bucket-ə yükləyir: Backblaze B2 və Cloudflare R2 10 GB pulsuz verir. Köhnə nüsxələri silmək üçün bucket-də lifecycle qaydası qurun.	Ежедневно загружает одну зашифрованную копию в любой S3-совместимый bucket: Backblaze B2 и Cloudflare R2 дают 10 ГБ бесплатно. Настройте в bucket правило жизненного цикла для удаления старых копий.
+Endpoint	Endpoint	Endpoint
+Region	Region	Регион
+Bucket	Bucket	Bucket
+Access key ID	Access key ID	Access key ID
+Secret access key	Secret access key	Secret access key
+Saved. Leave empty to keep it.	Yadda saxlanılıb. Saxlamaq üçün boş buraxın.	Сохранено. Оставьте пустым, чтобы не менять.
+Save storage settings	Yaddaş ayarlarını saxla	Сохранить настройки хранилища
+Upload a backup now	İndi ehtiyat nüsxə yüklə	Загрузить резервную копию сейчас
+Last off-site backup	Son kənar ehtiyat nüsxə	Последняя внешняя копия
+Backup uploaded to off-site storage.	Ehtiyat nüsxə kənar yaddaşa yükləndi.	Резервная копия загружена во внешнее хранилище.
+Bot protection (Cloudflare Turnstile)	Bot qoruması (Cloudflare Turnstile)	Защита от ботов (Cloudflare Turnstile)
+Adds a free Cloudflare Turnstile check to registration and password reset, so bots cannot create workspaces or send emails. Create a widget for your site in Cloudflare and paste both keys.	Qeydiyyata və şifrə bərpasına pulsuz Cloudflare Turnstile yoxlaması əlavə edir ki, botlar iş sahəsi yarada və ya email göndərə bilməsin. Cloudflare-də saytınız üçün vidjet yaradın və hər iki açarı yapışdırın.	Добавляет бесплатную проверку Cloudflare Turnstile к регистрации и сбросу пароля, чтобы боты не могли создавать рабочие пространства или отправлять письма. Создайте виджет для сайта в Cloudflare и вставьте оба ключа.
+Site key	Sayt açarı	Ключ сайта
+Secret key	Gizli açar	Секретный ключ
+The secret key verifies each check on the server.	Gizli açar hər yoxlamanı serverdə təsdiqləyir.	Секретный ключ проверяет каждую проверку на сервере.
+Failing checks	Uğursuz yoxlamalar	Сбойные проверки
+{count} failures in a row	ardıcıl {count} uğursuz cəhd	{count} сбоев подряд
+The installed Telethon is too old for global post search; rebuild the worker image (Telethon 1.46 or newer).	Quraşdırılmış Telethon qlobal post axtarışı üçün köhnədir; worker image-ini yenidən qurun (Telethon 1.46 və ya daha yeni).	Установленный Telethon слишком старый для глобального поиска публикаций; пересоберите образ worker (Telethon 1.46 или новее).
+Telegram requires a Premium account for global post search; EXILENS does not pay for it. Catalog channels are still read every 10 minutes. Checked again weekly.	Telegram qlobal post axtarışı üçün Premium hesab tələb edir; EXILENS bunun üçün ödəniş etmir. Kataloq kanalları yenə hər 10 dəqiqədən bir oxunur. Həftədə bir yenidən yoxlanılır.	Telegram требует Premium-аккаунт для глобального поиска публикаций; EXILENS за это не платит. Каналы каталога по-прежнему читаются каждые 10 минут. Повторная проверка — раз в неделю.
+A ransomware group or a dark-web page can be wrong or lying. Every finding stays unverified until your team reviews it; confidence (how sure the match is) is shown separately from the risk score.	Ransomware qrupu və ya dark web səhifəsi yanıla və ya yalan deyə bilər. Hər tapıntı komandanız yoxlayana qədər təsdiqlənməmiş qalır; etibarlılıq (uyğunluğun nə qədər dəqiq olduğu) risk balından ayrı göstərilir.	Группа вымогателей или страница в даркнете может ошибаться или лгать. Каждая находка остаётся неподтверждённой, пока ваша команда её не проверит; уверенность (насколько точно совпадение) показывается отдельно от оценки риска.
+A second ransomware leak-site tracker. Its terms forbid use in a commercial product without the owner's prior written approval, so it stays off until you record that approval.	İkinci ransomware sızıntı saytı izləyicisi. Onun şərtləri sahibinin əvvəlcədən yazılı icazəsi olmadan kommersiya məhsulunda istifadəni qadağan edir, ona görə həmin icazəni qeyd edənə qədər söndürülü qalır.	Второй трекер сайтов утечек вымогателей. Его условия запрещают использование в коммерческом продукте без предварительного письменного разрешения владельца, поэтому он выключен, пока вы не отметите это разрешение.
+API key (optional, PRO)	API açarı (istəyə bağlı, PRO)	API-ключ (необязательно, PRO)
+Address	Ünvan	Адрес
+All	Hamısı	Все
+Allowlist (one onion address per line)	İcazə siyahısı (hər sətirdə bir onion ünvanı)	Список разрешённых (один onion-адрес в строке)
+Also reported by {sources}	Həmçinin bildirən: {sources}	Также сообщает: {sources}
+Claims are not confirmed breaches	İddialar təsdiqlənmiş sızıntı deyil	Заявления — не подтверждённые утечки
+Collect now	İndi topla	Собрать сейчас
+Collection finished: {count} new findings.	Toplama bitdi: {count} yeni tapıntı.	Сбор завершён: новых находок — {count}.
+Collection interval	Toplama intervalı	Интервал сбора
+Collectors	Kolleksiyaçılar	Сборщики
+Confidence	Etibarlılıq	Уверенность
+Dark web	Dark web	Даркнет
+Dark-web collection is switched off on this server	Bu serverdə dark web toplanması söndürülüb	Сбор из даркнета на этом сервере выключен
+Dark-web findings	Dark web tapıntıları	Находки в даркнете
+Dark-web findings by source.	Mənbəyə görə dark web tapıntıları.	Находки в даркнете по источникам.
+Details	Təfərrüatlar	Подробности
+Discovered	Aşkarlanıb	Обнаружено
+Find candidate pages manually (for example with the Ahmia search engine), review them in a safe environment, then add the exact address. v3 addresses only.	Uyğun səhifələri əl ilə tapın (məsələn, Ahmia axtarış sistemi ilə), təhlükəsiz mühitdə yoxlayın, sonra dəqiq ünvanı əlavə edin. Yalnız v3 ünvanları.	Найдите подходящие страницы вручную (например, через поисковик Ahmia), проверьте их в безопасной среде, затем добавьте точный адрес. Только адреса v3.
+First / last seen	İlk / son görülmə	Впервые / последний раз
+Last read	Son oxunma	Последнее чтение
+Last run {date}	Son işləmə {date}	Последний запуск {date}
+Last successful collection	Son uğurlu toplama	Последний успешный сбор
+Matched	Uyğun gələn	Совпадение
+Monitored onion pages	İzlənilən onion səhifələri	Отслеживаемые onion-страницы
+New in the last 7 days	Son 7 gündə yeni	Новые за 7 дней
+No dark-web findings yet.	Hələ dark web tapıntısı yoxdur.	Находок в даркнете пока нет.
+No detections match these filters.	Bu filtrlərə uyğun aşkarlama yoxdur.	Нет обнаружений по этим фильтрам.
+Not read yet	Hələ oxunmayıb	Ещё не прочитано
+Only these exact pages are read, through Tor, at most once per interval. Links are never followed and nothing is downloaded except the page text.	Yalnız bu dəqiq səhifələr Tor vasitəsilə, hər intervalda ən çox bir dəfə oxunur. Linklərə heç vaxt keçilmir və səhifə mətnindən başqa heç nə yüklənmir.	Читаются только эти точные страницы, через Tor, не чаще раза за интервал. Ссылки никогда не открываются, и ничего, кроме текста страницы, не загружается.
+Open a row to review it, record your decision or start an investigation.	Yoxlamaq, qərarınızı qeyd etmək və ya araşdırma başlatmaq üçün sətri açın.	Откройте строку, чтобы проверить её, записать решение или начать расследование.
+Organization	Təşkilat	Организация
+Ransomware claims	Ransomware iddiaları	Заявления вымогателей
+Ransomware leak-site claims and mentions on reviewed dark-web pages that name your verified domains or company. EXILENS never downloads leaked data and never opens these pages from your browser.	Təsdiqlənmiş domenlərinizi və ya şirkətinizi adlandıran ransomware sızıntı saytı iddiaları və yoxlanılmış dark web səhifələrindəki qeydlər. EXILENS heç vaxt sızmış məlumatı yükləmir və bu səhifələri brauzerinizdən açmır.	Заявления на сайтах утечек вымогателей и упоминания на проверенных страницах даркнета, где названы ваши подтверждённые домены или компания. EXILENS никогда не загружает утёкшие данные и не открывает эти страницы из вашего браузера.
+Read	Oxundu	Прочитано
+Read pages now	Səhifələri indi oxu	Прочитать страницы сейчас
+Recent dark-web detections	Son dark web aşkarlamaları	Последние обнаружения в даркнете
+Reviewed onion pages	Yoxlanılmış onion səhifələri	Проверенные onion-страницы
+Save allowlist	İcazə siyahısını saxla	Сохранить список
+Set DARKWEB_ENABLED=true on the worker and web services to use the sources below. RansomLook keeps running either way.	Aşağıdakı mənbələrdən istifadə üçün worker və web servislərində DARKWEB_ENABLED=true təyin edin. RansomLook hər halda işləməyə davam edir.	Чтобы использовать источники ниже, задайте DARKWEB_ENABLED=true для сервисов worker и web. RansomLook работает в любом случае.
+Source address	Mənbə ünvanı	Адрес источника
+Tor is switched off. Set DARKWEB_TOR_ENABLED=true on the worker: it then starts Tor inside its own container (SOCKS on 127.0.0.1 only).	Tor söndürülüb. Worker-də DARKWEB_TOR_ENABLED=true təyin edin: o zaman Tor-u öz konteynerinin içində işə salır (SOCKS yalnız 127.0.0.1-də).	Tor выключен. Задайте DARKWEB_TOR_ENABLED=true для worker: он запустит Tor внутри своего контейнера (SOCKS только на 127.0.0.1).
+Tor proxy	Tor proksi	Прокси Tor
+Verification	Təsdiq vəziyyəti	Проверка
+Verified domains are checked against ransomware leak sites every hour.	Təsdiqlənmiş domenlər hər saat ransomware sızıntı saytları ilə yoxlanılır.	Подтверждённые домены сверяются с сайтами утечек вымогателей каждый час.
+We have the owner's written approval to use Ransomware.live data in EXILENS	Ransomware.live məlumatlarını EXILENS-də istifadə etmək üçün sahibinin yazılı icazəsi bizdə var	У нас есть письменное разрешение владельца на использование данных Ransomware.live в EXILENS
+Which dark-web sources run for your workspace.	İş sahəniz üçün hansı dark web mənbələri işləyir.	Какие источники даркнета работают для вашего пространства.
+{minutes} minutes	{minutes} dəqiqə	{minutes} мин
+Dark web sources	Dark web mənbələri	Источники даркнета
+Ransomware.live (only with the owner's written approval) and reviewed onion pages read through Tor.	Ransomware.live (yalnız sahibinin yazılı icazəsi ilə) və Tor vasitəsilə oxunan yoxlanılmış onion səhifələri.	Ransomware.live (только с письменного разрешения владельца) и проверенные onion-страницы, читаемые через Tor.
+Ransomware leak sites · Ransomware.live (approved feed) · hourly	Ransomware sızıntı saytları · Ransomware.live (icazəli lent) · saatlıq	Сайты утечек вымогателей · Ransomware.live (одобренный поток) · ежечасно
+Reviewed onion pages · read through Tor · hourly	Yoxlanılmış onion səhifələri · Tor vasitəsilə · saatlıq	Проверенные onion-страницы · через Tor · ежечасно
+Your company on ransomware leak sites (second tracker)	Şirkətiniz ransomware sızıntı saytlarında (ikinci izləyici)	Ваша компания на сайтах утечек вымогателей (второй трекер)
+Your domain on reviewed dark-web pages	Domeniniz yoxlanılmış dark web səhifələrində	Ваш домен на проверенных страницах даркнета
+High confidence	Yüksək etibarlılıq	Высокая уверенность
+Medium confidence	Orta etibarlılıq	Средняя уверенность
+Low confidence	Aşağı etibarlılıq	Низкая уверенность
+Unverified claim	Təsdiqlənməmiş iddia	Неподтверждённое заявление
+Unverified mention	Təsdiqlənməmiş qeyd	Неподтверждённое упоминание
+Dark web mention	Dark web qeydi	Упоминание в даркнете
+Read the snippet and decide whether the page really concerns your organisation; do not open the onion page yourself.	Parçanı oxuyun və səhifənin həqiqətən təşkilatınıza aid olub-olmadığına qərar verin; onion səhifəsini özünüz açmayın.	Прочитайте фрагмент и решите, действительно ли страница касается вашей организации; не открывайте onion-страницу сами.
+If it does, check the named systems or data with your IT team and preserve evidence.	Aiddirsə, adı çəkilən sistemləri və ya məlumatları IT komandanızla yoxlayın və sübutları qoruyun.	Если да, проверьте названные системы или данные с ИТ-командой и сохраните доказательства.
+Record your decision in the attribution review and start incident response if your data is offered.	Qərarınızı aidiyyət yoxlamasında qeyd edin və məlumatlarınız təklif olunursa, insidentə cavab prosesini başladın.	Запишите решение в проверке принадлежности и начните реагирование на инцидент, если ваши данные предлагаются.
+Changed dark-web sources	Dark web mənbələrini dəyişdi	Изменил источники даркнета
+Requested a dark-web collection	Dark web toplanmasını başlatdı	Запросил сбор данных из даркнета
+Allowlist saved.	İcazə siyahısı saxlanıldı.	Список сохранён.
+Address is too long.	Ünvan çox uzundur.	Адрес слишком длинный.
+Not a valid address.	Düzgün ünvan deyil.	Недопустимый адрес.
+Use an http:// or https:// onion address.	http:// və ya https:// onion ünvanı istifadə edin.	Используйте onion-адрес с http:// или https://.
+Addresses with a user name or password are not allowed.	İstifadəçi adı və ya şifrə olan ünvanlara icazə verilmir.	Адреса с именем пользователя или паролем не допускаются.
+Only v3 .onion addresses (56 characters) can be added.	Yalnız v3 .onion ünvanları (56 simvol) əlavə oluna bilər.	Можно добавлять только адреса .onion v3 (56 символов).
+Only the standard web ports (80 and 443) are allowed.	Yalnız standart veb portlarına (80 və 443) icazə verilir.	Разрешены только стандартные веб-порты (80 и 443).
+Remove the # part of the address.	Ünvanın # hissəsini silin.	Удалите часть адреса после #.
+At most 50 pages.	Ən çox 50 səhifə.	Не более 50 страниц.
+The page is not on the allowlist.	Səhifə icazə siyahısında deyil.	Страницы нет в списке разрешённых.
+A redirect away from the onion allowlist was refused.	Onion icazə siyahısından kənara yönləndirmə rədd edildi.	Перенаправление за пределы списка onion-адресов отклонено.
+Not a text page; nothing was downloaded.	Mətn səhifəsi deyil; heç nə yüklənmədi.	Это не текстовая страница; ничего не загружено.
+The page is larger than the size limit.	Səhifə ölçü limitindən böyükdür.	Страница превышает ограничение размера.
+Too many redirects.	Həddindən çox yönləndirmə.	Слишком много перенаправлений.
+This source is switched off. Enable it first.	Bu mənbə söndürülüb. Əvvəlcə onu aktiv edin.	Этот источник выключен. Сначала включите его.
+A collection from this source is already running or backing off after a failure.	Bu mənbədən toplama artıq gedir və ya xətadan sonra gözləmə rejimindədir.	Сбор из этого источника уже идёт или приостановлен после сбоя.
+The worker has read the pages. The table shows each page's status.	Worker səhifələri oxudu. Hər səhifənin vəziyyəti cədvəldədir.	Воркер прочитал страницы. Статус каждой страницы показан в таблице.
+Sent to the worker, which runs Tor: it reads the pages within about a minute.	Tor-u işlədən worker-ə göndərildi: səhifələri təxminən bir dəqiqə ərzində oxuyacaq.	Отправлено воркеру, на котором работает Tor: он прочитает страницы примерно за минуту.
+Waiting for the worker…	Worker gözlənilir…	Ожидание воркера…
+The worker has not read the pages yet. Check that it is running; the table updates once it has.	Worker səhifələri hələ oxumayıb. Onun işlədiyini yoxlayın; oxuyan kimi cədvəl yenilənəcək.	Воркер ещё не прочитал страницы. Проверьте, что он работает; таблица обновится, когда он это сделает.
+Monitor	Monitorinq	Мониторинг
+Respond	Cavab	Реагирование
+Report	Hesabat	Отчёты
+Review	Bax	Просмотреть
+Open	Aç	Открыть
+High-risk findings in the current filters	Cari filtrlərdə yüksək riskli tapıntılar	Находки высокого риска в текущих фильтрах
+Sources whose last check failed	Son yoxlaması uğursuz olan mənbələr	Источники, последняя проверка которых завершилась ошибкой
+Domains awaiting DNS verification	DNS təsdiqi gözləyən domenlər	Домены, ожидающие проверки DNS
+Alerts waiting to be delivered	Göndərilməyi gözləyən alertlər	Оповещения, ожидающие доставки
+Monitoring active	Monitorinq aktivdir	Мониторинг активен
+Monitoring paused	Monitorinq dayandırılıb	Мониторинг приостановлен
+No monitoring sources	Monitorinq mənbəyi yoxdur	Нет источников мониторинга
+{active} of {total} sources running	{total} mənbədən {active} işləyir	Работают {active} из {total} источников
+Last check {time}	Son yoxlama: {time}	Последняя проверка: {time}
+{count} new in 7 days	7 gündə {count} yeni	{count} новых за 7 дней
+{count} awaiting review	{count} yoxlama gözləyir	{count} ожидают проверки
+Trend in the selected range	Seçilmiş aralıqda trend	Динамика за выбранный период
+Nothing needs attention right now.	Hazırda diqqət tələb edən heç nə yoxdur.	Сейчас ничто не требует внимания.
+{count} in range	Aralıqda {count}	{count} за период
+Current time, UTC	Cari vaxt, UTC	Текущее время, UTC
+With findings in the current filters	Cari filtrlərdə tapıntısı olan	С находками в текущих фильтрах
+Search	Axtar	Поиск
+Example detections	Nümunə aşkarlamalar	Примеры обнаружений
+Masking…	Maskalanır…	Маскирование…
+Stored masked	Maskalanmış saxlanıb	Сохранено в маске
+Public GitHub gists · new gists every 10 minutes	Public GitHub gist-ləri · hər 10 dəqiqədən bir yeni gist-lər	Публичные GitHub Gist · новые gist каждые 10 минут
+Your domain in new public GitHub gists	Yeni public GitHub gist-lərində domeniniz	Ваш домен в новых публичных GitHub Gist
+Choose a text file	Mətn faylı seçin	Выберите текстовый файл
+Choose a text file of up to 2 MB.	2 MB-a qədər mətn faylı seçin.	Выберите текстовый файл размером до 2 МБ.
+Document name	Sənədin adı	Название документа
+Document registered with {count} fingerprints.	Sənəd {count} barmaq izi ilə qeydə alındı.	Документ зарегистрирован с {count} отпечатками.
+Document text	Sənədin mətni	Текст документа
+Its text is cut into five-word passages and fingerprinted on this device; only the fingerprints are sent and the server stores them keyed with a secret of its own. A finding is raised when a monitored source copies the document in whole or in part, also with changed spacing, small edits or reordered paragraphs.	Mətn beş sözlük hissələrə bölünür və barmaq izləri bu cihazda hesablanır; yalnız barmaq izləri göndərilir və server onları öz gizli açarı ilə saxlayır. İzlənən mənbə sənədi tam və ya qismən köçürdükdə, hətta boşluqlar, kiçik düzəlişlər və ya abzasların sırası dəyişdirilsə belə, tapıntı yaranır.	Текст делится на фрагменты по пять слов, и отпечатки вычисляются на этом устройстве; отправляются только отпечатки, а сервер хранит их с собственным секретным ключом. Находка создаётся, когда отслеживаемый источник копирует документ целиком или частично, в том числе с изменёнными пробелами, небольшими правками или переставленными абзацами.
+Paste the document text, or choose a text file.	Sənədin mətnini yapışdırın və ya mətn faylı seçin.	Вставьте текст документа или выберите текстовый файл.
+Register a confidential document	Məxfi sənədi qeydə alın	Зарегистрировать конфиденциальный документ
+Register a document	Sənəd qeydə al	Зарегистрировать документ
+Register document	Sənədi qeydə al	Зарегистрировать документ
+The document never leaves your browser	Sənəd brauzerinizdən çıxmır	Документ не покидает ваш браузер
+The document is too short to fingerprint: use at least about 40 words of text.	Sənəd barmaq izi üçün çox qısadır: ən azı təxminən 40 sözlük mətn istifadə edin.	Документ слишком короткий для отпечатков: используйте не менее 40 слов текста.
+The document is too long: register at most about 20,000 words at a time.	Sənəd çox uzundur: bir dəfəyə ən çox təxminən 20 000 söz qeydə alın.	Документ слишком длинный: регистрируйте не более 20 000 слов за раз.
+A document with this name is already registered.	Bu adda sənəd artıq qeydə alınıb.	Документ с таким названием уже зарегистрирован.
+Document fingerprints need a fingerprint key on this server.	Sənəd barmaq izləri üçün bu serverdə barmaq izi açarı lazımdır.	Для отпечатков документов на этом сервере нужен ключ отпечатков.
+Enter a document name of up to 120 characters.	120 simvola qədər sənəd adı daxil edin.	Введите название документа длиной до 120 символов.
+Name variants are generated for brand and project names only.	Ad variantları yalnız brend və layihə adları üçün yaradılır.	Варианты названия создаются только для брендов и проектов.
+Document fingerprint	Sənəd barmaq izi	Отпечаток документа
+Brand variants (other script, spacing or look-alike letters)	Brend variantları (başqa əlifba, boşluq və ya oxşar hərflər)	Варианты бренда (другая письменность, пробелы или похожие буквы)
+Similar copies of registered documents	Qeydə alınmış sənədlərin oxşar nüsxələri	Похожие копии зарегистрированных документов
+Passages of registered documents	Qeydə alınmış sənədlərdən hissələr	Фрагменты зарегистрированных документов
+Secret	Secret	Секрет
+Registered document	Qeydə alınmış sənəd	Зарегистрированный документ
+Look-alike host	Oxşar host	Похожий хост
+Reopen	Yenidən aç	Открыть снова
+address	ünvan	адрес
+username	istifadəçi adı	имя пользователя
+secret (compared by SHA-256 digest)	secret (SHA-256 həşi ilə müqayisə edilir)	секрет (сравнивается по хешу SHA-256)
+registered document	qeydə alınmış sənəd	зарегистрированный документ
+look-alike host	oxşar host	похожий хост
+Exposure clusters	Sızma klasterləri	Кластеры утечек
+A cluster appears when the same account, secret, document or look-alike host is found at two or more locations. Domain mentions and IP addresses alone are never grouped.	Eyni hesab, secret, sənəd və ya oxşar host iki və ya daha çox yerdə tapıldıqda klaster yaranır. Yalnız domen qeydləri və IP ünvanları heç vaxt qruplaşdırılmır.	Кластер появляется, когда одна и та же учётная запись, секрет, документ или похожий хост найдены в двух и более местах. Одни лишь упоминания домена и IP-адреса никогда не группируются.
+All locations are in one source type, so they may be reposts of one leak.	Bütün yerlər bir mənbə növündədir, ona görə bunlar bir sızmanın təkrar paylaşımları ola bilər.	Все места относятся к одному типу источника, поэтому это могут быть репосты одной утечки.
+At least one observation is exact proof (credential pair, registered secret or document, or canary address).	Ən azı bir müşahidə dəqiq sübutdur (giriş məlumatı cütü, qeydə alınmış secret və ya sənəd, ya da canary ünvanı).	Как минимум одно наблюдение является точным доказательством (пара учётных данных, зарегистрированный секрет или документ либо канареечный адрес).
+Cluster confirmed; {count} findings without a decision were confirmed.	Klaster təsdiqləndi; qərarı olmayan {count} tapıntı təsdiqləndi.	Кластер подтверждён; подтверждено {count} находок без решения.
+Cluster updated.	Klaster yeniləndi.	Кластер обновлён.
+Confirming records a Confirmed review on each finding of the cluster that has no decision yet. Rejecting only marks the grouping as wrong; every finding keeps its own decision.	Təsdiq klasterin hələ qərarı olmayan hər tapıntısına "Confirmed" rəyi yazır. Rədd etmək yalnız qruplaşdırmanı səhv kimi qeyd edir; hər tapıntının öz qərarı qalır.	Подтверждение записывает решение «Confirmed» для каждой находки кластера, по которой ещё нет решения. Отклонение лишь помечает группировку как ошибочную; у каждой находки остаётся своё решение.
+Decide	Qərar ver	Решить
+Decide on {id}	{id} üzrə qərar	Решение по {id}
+Independent sources	Müstəqil mənbələr	Независимые источники
+Latest observation	Son müşahidə	Последнее наблюдение
+No exposure clusters yet.	Hələ sızma klasteri yoxdur.	Кластеров утечек пока нет.
+Related findings	Əlaqəli tapıntılar	Связанные находки
+The same exposed account, secret or document found in several sources, grouped with the reasons and confidence.	Bir neçə mənbədə tapılmış eyni hesab, secret və ya sənəd, səbəbləri və etibarlılıq səviyyəsi ilə qruplaşdırılıb.	Одна и та же раскрытая учётная запись, секрет или документ из нескольких источников, сгруппированные с причинами и уровнем уверенности.
+The same {what} appears at {locations} locations in {count} independent source types: {sources}.	Eyni {what} {count} müstəqil mənbə növündə {locations} yerdə görünür: {sources}.	Один и тот же {what} встречается в {locations} местах в {count} независимых типах источников: {sources}.
+A source counts as healthy only when its scheduled checks complete on time. Failing: three or more failures in a row. Overdue: no success for more than twice its interval. Degraded: a failure or a provider rate limit in the last 24 hours.	Mənbə yalnız planlı yoxlamaları vaxtında tamamlandıqda sağlam sayılır. Failing: ardıcıl üç və ya daha çox uğursuzluq. Overdue: intervalının iki qatından çox müddətdə uğurlu yoxlama yoxdur. Degraded: son 24 saatda uğursuzluq və ya provayder limiti.	Источник считается исправным, только если его плановые проверки завершаются вовремя. Failing: три и более сбоя подряд. Overdue: нет успешной проверки дольше двух интервалов. Degraded: сбой или лимит провайдера за последние 24 часа.
+Alerts waiting for delivery	Çatdırılmanı gözləyən alertlər	Оповещения, ожидающие доставки
+Check	Yoxlama	Проверка
+Checks	Yoxlamalar	Проверки
+Checks needing attention	Diqqət tələb edən yoxlamalar	Проверки, требующие внимания
+Dead-letter alerts	Çatdırılmayan alertlər (dead-letter)	Недоставленные оповещения (dead-letter)
+Eight or more failed delivery attempts	Səkkiz və ya daha çox uğursuz çatdırılma cəhdi	Восемь и более неудачных попыток доставки
+Every scheduled check completed on time.	Bütün planlı yoxlamalar vaxtında tamamlandı.	Все плановые проверки завершены вовремя.
+Failed (24 h)	Uğursuz (24 saat)	Сбои (24 ч)
+Failing, overdue or long-running	Uğursuz, gecikmiş və ya uzun sürən	Сбои, просрочка или долгое выполнение
+Failures in a row	Ardıcıl uğursuzluqlar	Сбоев подряд
+Last activity {time}	Son fəaliyyət {time}	Последняя активность {time}
+Last error	Son xəta	Последняя ошибка
+Last success	Son uğur	Последний успех
+Next retry	Növbəti cəhd	Следующая попытка
+No activity for 30 minutes	30 dəqiqədir fəaliyyət yoxdur	Нет активности 30 минут
+Rate limited (24 h)	Limitə düşüb (24 saat)	Лимит запросов (24 ч)
+Runs (24 h)	İcralar (24 saat)	Запуски (24 ч)
+Slowest run (p95)	Ən yavaş icra (p95)	Самый медленный запуск (p95)
+Source health	Mənbə sağlamlığı	Состояние источников
+Sources needing attention	Diqqət tələb edən mənbələr	Источники, требующие внимания
+State	Vəziyyət	Состояние
+Stopped	Dayanıb	Остановлен
+Worker	Worker	Воркер
+Failing	Uğursuz	Сбой
+Overdue	Gecikir	Просрочено
+Long-running	Uzun sürür	Долгое выполнение
+Degraded	Zəifləyib	Ухудшено
+Waiting	Gözləyir	Ожидание
+Healthy	Sağlam	Исправно
+Platform catalog (Telegram, forums)	Platforma kataloqu (Telegram, forumlar)	Каталог платформы (Telegram, форумы)
+Ransomware leak sites (RansomLook)	Ransomware sızma saytları (RansomLook)	Сайты утечек вымогателей (RansomLook)
+Subdomain inventory	Subdomen inventarı	Инвентаризация поддоменов
+Public GitHub gists	Public GitHub gist-ləri	Публичные GitHub Gist
+Brave site search	Brave sayt axtarışı	Поиск по сайтам Brave
+Telegram discovery	Telegram kəşfi	Поиск каналов Telegram
+Telegram global search	Telegram qlobal axtarışı	Глобальный поиск Telegram
+Ransomware.live	Ransomware.live	Ransomware.live
+Off-site backup	Kənar backup	Резервная копия вне площадки
+Exposure correlation	Sızma korrelyasiyası	Корреляция утечек
+Whether every scheduled source completes on time, with failures, rate limits and the alert backlog.	Hər planlı mənbənin vaxtında tamamlanıb-tamamlanmadığı, uğursuzluqlar, limitlər və alert növbəsi.	Завершается ли каждый плановый источник вовремя, со сбоями, лимитами и очередью оповещений.
+Choose a file (text, .gz, PDF or image)	Fayl seçin (mətn, .gz, PDF və ya şəkil)	Выберите файл (текст, .gz, PDF или изображение)
+Low confidence: review the findings, some characters may be misread.	Etibarlılıq aşağıdır: tapıntıları yoxlayın, bəzi simvollar səhv oxuna bilər.	Низкая уверенность: проверьте находки, некоторые символы могли быть распознаны неверно.
+Recognising text on this device… {percent}%	Mətn bu cihazda tanınır… {percent}%	Распознавание текста на этом устройстве… {percent}%
+Recognition confidence: {percent}%.	Tanınma etibarlılığı: {percent}%.	Уверенность распознавания: {percent}%.
+Text read from {pages} page(s); {ocr} recognised from images.	{pages} səhifədən mətn oxundu; {ocr} şəkildən tanındı.	Текст прочитан со страниц: {pages}; из изображений распознано: {ocr}.
+{count} page(s) were over the limits and were not read.	{count} səhifə limitləri aşdı və oxunmadı.	Страниц сверх лимита, не прочитано: {count}.
+PDF files up to 25 MB can be read.	25 MB-a qədər PDF faylları oxuna bilər.	Можно прочитать PDF-файлы размером до 25 МБ.
+Images up to 10 MB can be read.	10 MB-a qədər şəkillər oxuna bilər.	Можно прочитать изображения размером до 10 МБ.
+This PDF could not be read. It may be damaged or password-protected.	Bu PDF oxuna bilmədi. Fayl zədələnmiş və ya parolla qorunmuş ola bilər.	Не удалось прочитать этот PDF. Возможно, файл повреждён или защищён паролем.
+Reading the image took too long. Try a smaller image or fewer pages.	Şəklin oxunması çox uzun çəkdi. Daha kiçik şəkil və ya daha az səhifə sınayın.	Чтение изображения заняло слишком много времени. Попробуйте изображение меньше или меньше страниц.
+The text recognition engine could not start in this browser.	Mətn tanıma mühərriki bu brauzerdə başlaya bilmədi.	Модуль распознавания текста не удалось запустить в этом браузере.
+This image could not be read.	Bu şəkil oxuna bilmədi.	Не удалось прочитать это изображение.
+({count} findings)	({count} tapıntı)	(находок: {count})
+Coverage: {domains} verified domains, {assets} assets, findings from {sources} source types.	Əhatə: {domains} təsdiqlənmiş domen, {assets} aktiv, {sources} mənbə növündən tapıntılar.	Охват: подтверждённых доменов — {domains}, активов — {assets}, находки из типов источников: {sources}.
+Executive PDF	Rəhbərlik PDF-i	PDF для руководства
+Executive summary	Rəhbərlik üçün xülasə	Сводка для руководства
+Executive summary downloaded.	Rəhbərlik xülasəsi yükləndi.	Сводка для руководства загружена.
+For management: the last {n} days compared with the {n} days before. Rejected findings and false positives are not counted as risk.	Rəhbərlik üçün: son {n} gün əvvəlki {n} günlə müqayisədə. Rədd edilmiş tapıntılar və yanlış həyəcanlar risk sayılmır.	Для руководства: последние {n} дн. в сравнении с предыдущими {n} дн. Отклонённые находки и ложные срабатывания не считаются риском.
+Highest-priority findings of the period	Dövrün ən yüksək prioritetli tapıntıları	Находки периода с наивысшим приоритетом
+Includes synthetic demo data.	Sintetik demo məlumatları daxildir.	Включает синтетические демо-данные.
+New findings per day	Gündəlik yeni tapıntılar	Новые находки по дням
+No findings in this period.	Bu dövrdə tapıntı yoxdur.	За этот период находок нет.
+No open incidents.	Açıq insident yoxdur.	Открытых инцидентов нет.
+Nothing to act on in this period.	Bu dövrdə görüləsi iş yoxdur.	За этот период действий не требуется.
+Open incidents seen in several places	Bir neçə yerdə görünən açıq insidentlər	Открытые инциденты, замеченные в нескольких местах
+Period	Dövr	Период
+Previous period: {count} ({change})	Əvvəlki dövr: {count} ({change})	Предыдущий период: {count} ({change})
+Previous period: {value}	Əvvəlki dövr: {value}	Предыдущий период: {value}
+Recommended actions	Tövsiyə olunan addımlar	Рекомендуемые действия
+What this means	Bu nə deməkdir	Что это значит
+{count} sources	{count} mənbə	Источников: {count}
+{level} confidence	Etibarlılıq: {level}	Уверенность: {level}
+Exposed credentials and secrets	Sızmış hesab məlumatları və sirlər	Раскрытые учётные данные и секреты
+Escalations	Eskalasiyalar	Эскалации
+Rejected or false positive	Rədd edilmiş və ya yanlış həyəcan	Отклонено или ложное срабатывание
+Elevated	Yüksəlmiş	Повышенный
+Guarded	Ehtiyatlı	Настороженный
+Worsening	Pisləşir	Ухудшается
+Stable	Sabit	Стабильно
+Improving	Yaxşılaşır	Улучшается
+Confirmed or likely exposures of high business priority need a response now.	Yüksək biznes prioritetli təsdiqlənmiş və ya ehtimal olunan sızmalar dərhal cavab tələb edir.	Подтверждённые или вероятные утечки высокого бизнес-приоритета требуют немедленной реакции.
+Confirmed exposures, exposed secrets or incidents seen in several sources are open.	Təsdiqlənmiş sızmalar, sızmış sirlər və ya bir neçə mənbədə görünən insidentlər açıqdır.	Открыты подтверждённые утечки, раскрытые секреты или инциденты из нескольких источников.
+High-risk findings are waiting for review.	Yüksək riskli tapıntılar baxılmağı gözləyir.	Находки высокого риска ожидают проверки.
+Only lower-risk findings were recorded.	Yalnız aşağı riskli tapıntılar qeydə alınıb.	Зафиксированы только находки низкого риска.
+No new findings in this period.	Bu dövrdə yeni tapıntı yoxdur.	За этот период новых находок нет.
+Weighted exposure is about the same as in the previous period.	Çəkili risk əvvəlki dövrlə təxminən eynidir.	Взвешенный риск примерно такой же, как в предыдущем периоде.
+Weighted exposure is higher than in the previous period.	Çəkili risk əvvəlki dövrdən yüksəkdir.	Взвешенный риск выше, чем в предыдущем периоде.
+Weighted exposure is lower than in the previous period.	Çəkili risk əvvəlki dövrdən aşağıdır.	Взвешенный риск ниже, чем в предыдущем периоде.
+New findings: {current} (previous period: {previous}).	Yeni tapıntılar: {current} (əvvəlki dövr: {previous}).	Новые находки: {current} (предыдущий период: {previous}).
+High-risk findings: {current} (previous period: {previous}).	Yüksək riskli tapıntılar: {current} (əvvəlki dövr: {previous}).	Находки высокого риска: {current} (предыдущий период: {previous}).
+{count} exposures are confirmed and need a response.	{count} sızma təsdiqlənib və cavab tələb edir.	Подтверждённых утечек, требующих реакции: {count}.
+{count} credentials or secrets were exposed; reset or rotate them first.	{count} hesab məlumatı və ya sirr sızıb; əvvəlcə onları dəyişin.	Раскрыто учётных данных или секретов: {count}; сначала смените их.
+{count} incidents were seen in several places and are still open.	{count} insident bir neçə yerdə görünüb və hələ açıqdır.	Инцидентов, замеченных в нескольких местах и ещё открытых: {count}.
+{count} high-risk findings still wait for an attribution decision.	{count} yüksək riskli tapıntı hələ aidiyyət qərarı gözləyir.	Находок высокого риска без решения об атрибуции: {count}.
+{count} findings were rejected or marked as false positives.	{count} tapıntı rədd edilib və ya yanlış həyəcan kimi qeyd olunub.	Отклонено или отмечено как ложные срабатывания: {count}.
+Synthetic demo data only	Yalnız sintetik demo məlumatları	Только синтетические демо-данные
+Every finding in this summary is synthetic training data, not a real exposure of your organisation.	Bu xülasədəki bütün tapıntılar sintetik təlim məlumatlarıdır, təşkilatınızın real sızması deyil.	Все находки в этой сводке — синтетические учебные данные, а не реальная утечка вашей организации.
+Includes {count} synthetic demo findings. Turn off synthetic demo data in the report filters to see real results only.	{count} sintetik demo tapıntısı daxildir. Yalnız real nəticələri görmək üçün hesabat filtrlərində sintetik demo məlumatlarını söndürün.	Включает синтетические демо-находки: {count}. Отключите синтетические демо-данные в фильтрах отчёта, чтобы видеть только реальные результаты.
+No domain is verified yet, so automatic monitoring is not running.	Hələ heç bir domen təsdiqlənməyib, ona görə avtomatik monitorinq işləmir.	Ни один домен ещё не подтверждён, поэтому автоматический мониторинг не работает.
+Verify a domain	Domeni təsdiqləyin	Подтвердите домен
+API key (read access)	API açarı (oxuma icazəsi)	Ключ API (доступ на чтение)
+Access token	Giriş tokeni	Токен доступа
+Add product	Məhsul əlavə et	Добавить продукт
+Add the products you run, for example your VPN gateway, mail server or firewall, to be told when one has a vulnerability that attackers exploit.	İstifadə etdiyiniz məhsulları (məsələn, VPN şlüzü, poçt serveri və ya firewall) əlavə edin ki, onlardan birində hücumçuların istifadə etdiyi zəiflik olanda xəbərdar olasınız.	Добавьте продукты, которые вы используете (например, VPN-шлюз, почтовый сервер или межсетевой экран), чтобы узнавать, когда в одном из них есть уязвимость, которую эксплуатируют злоумышленники.
+Added to the CISA catalog on {date}.	CISA kataloquna {date} tarixində əlavə edilib.	Добавлена в каталог CISA {date}.
+App password	Tətbiq şifrəsi	Пароль приложения
+Asset ownership graph	Aktiv sahibliyi qrafı	Граф владения активами
+Assets, the relationships you recorded and those derived from the values (dashed), owner teams and open findings.	Aktivlər, qeyd etdiyiniz və dəyərlərdən çıxarılan (qırıq xətt) əlaqələr, sahib komandalar və açıq aşkarlamalar.	Активы, записанные вами связи и связи, выведенные из значений (пунктир), команды-владельцы и открытые находки.
+Bot token	Bot tokeni	Токен бота
+CISA due date: {date}.	CISA son tarixi: {date}.	Срок CISA: {date}.
+Channel IDs (up to 20, one per line)	Kanal ID-ləri (20-yə qədər, hər sətirdə bir)	ID каналов (до 20, по одному в строке)
+Channels	Kanallar	Каналы
+Check the Common Crawl index	Common Crawl indeksini yoxla	Проверять индекс Common Crawl
+Check whether your version is affected.	Versiyanızın təsirə məruz qalıb-qalmadığını yoxlayın.	Проверьте, затронута ли ваша версия.
+Common Crawl index	Common Crawl indeksi	Индекс Common Crawl
+Connect	Qoş	Подключить
+Contact email (optional)	Əlaqə e-poçtu (istəyə bağlı)	Контактный email (необязательно)
+Create an application in the Discord Developer Portal, add a bot, turn on its Message Content intent and invite it with only the View Channels and Read Message History permissions. Then enter its token and the IDs of the channels to watch.	Discord Developer Portal-da tətbiq yaradın, bot əlavə edin, onun Message Content intent-ini aktiv edin və botu yalnız View Channels və Read Message History icazələri ilə dəvət edin. Sonra onun tokenini və izləniləcək kanalların ID-lərini daxil edin.	Создайте приложение в Discord Developer Portal, добавьте бота, включите для него Message Content intent и пригласите его только с правами View Channels и Read Message History. Затем введите его токен и ID отслеживаемых каналов.
+Detected within an hour of publication.	Dərcdən sonrakı bir saat ərzində aşkarlanıb.	Обнаружено в течение часа после публикации.
+Detected {n} days after publication.	Dərcdən {n} gün sonra aşkarlanıb.	Обнаружено через {n} дн. после публикации.
+Detected {n} hours after publication.	Dərcdən {n} saat sonra aşkarlanıb.	Обнаружено через {n} ч после публикации.
+Disconnect	Ayır	Отключить
+Discord connected. The worker reads the channels every 15 minutes.	Discord qoşuldu. Worker kanalları hər 15 dəqiqədən bir oxuyur.	Discord подключён. Обработчик читает каналы каждые 15 минут.
+Done when	Tamamlanma meyarı	Готово, когда
+EPSS {value}	EPSS {value}	EPSS {value}
+Evidence to keep	Saxlanılmalı sübutlar	Какие доказательства сохранить
+Exposure timeline	İfşa xronologiyası	Хронология утечки
+Full-text search covers only posts whose authors opted in to search, on the instance you choose. Create an application on that instance with the read:search scope.	Tam mətn axtarışı seçdiyiniz instansiyada yalnız müəllifləri axtarışa razılıq vermiş paylaşımları əhatə edir. Həmin instansiyada read:search icazəsi ilə tətbiq yaradın.	Полнотекстовый поиск охватывает только посты, авторы которых разрешили поиск, на выбранном вами сервере. Создайте на нём приложение с правом read:search.
+GitLab public snippets	GitLab ictimai snippet-ləri	Публичные сниппеты GitLab
+Handle	Hesab adı (handle)	Хэндл
+Homeserver	Homeserver	Домашний сервер
+Indicators shared on your own MISP server that name your verified domains become findings. Only addresses, host names, URLs and IP addresses are read; the API key is stored encrypted.	Öz MISP serverinizdə paylaşılan və təsdiqlənmiş domenlərinizi adlandıran indikatorlar aşkarlamaya çevrilir. Yalnız ünvanlar, host adları, URL-lər və IP ünvanlar oxunur; API açarı şifrələnmiş saxlanılır.	Индикаторы на вашем собственном сервере MISP, в которых упоминаются ваши подтверждённые домены, становятся находками. Читаются только адреса, имена хостов, URL и IP-адреса; ключ API хранится в зашифрованном виде.
+Instance	İnstansiya	Сервер
+Listed phishing addresses that contain a workspace domain name or brand become findings. Addresses are recorded defanged and never opened.	İş sahəsinin domen adını və ya brendini ehtiva edən siyahıdakı fişinq ünvanları aşkarlamaya çevrilir. Ünvanlar zərərsizləşdirilmiş formada qeyd edilir və heç vaxt açılmır.	Фишинговые адреса из списков, содержащие имя домена или бренд рабочего пространства, становятся находками. Адреса записываются в обезвреженном виде и никогда не открываются.
+MISP address	MISP ünvanı	Адрес MISP
+MISP connected. The worker reads it every 6 hours.	MISP qoşuldu. Worker onu hər 6 saatdan bir oxuyur.	MISP подключён. Обработчик читает его каждые 6 часов.
+New public snippets on gitlab.com, every 15 minutes. GitLab answers the list only with a token: create a personal access token with the read_api scope.	gitlab.com-dakı yeni ictimai snippet-lər, hər 15 dəqiqədən bir. GitLab siyahını yalnız tokenlə qaytarır: read_api icazəli şəxsi giriş tokeni yaradın.	Новые публичные сниппеты на gitlab.com каждые 15 минут. GitLab отдаёт список только с токеном: создайте персональный токен доступа с правом read_api.
+No known exploited vulnerability	Məlum istismar olunan zəiflik yoxdur	Нет известных эксплуатируемых уязвимостей
+No products in the inventory.	İnventarda məhsul yoxdur.	В инвентаре нет продуктов.
+No recorded events yet.	Hələ qeydə alınmış hadisə yoxdur.	Записанных событий пока нет.
+Not assigned	Təyin edilməyib	Не назначено
+Not specified	Göstərilməyib	Не указано
+Once a week per verified domain, sensitive-looking file addresses (.env, database dumps, backups, keys) archived by the public Common Crawl. Only the index is read, one query at a time; files are never downloaded.	Hər təsdiqlənmiş domen üçün həftədə bir dəfə ictimai Common Crawl-un arxivlədiyi həssas görünən fayl ünvanları (.env, verilənlər bazası dampları, ehtiyat nüsxələr, açarlar). Yalnız indeks oxunur, hər dəfə bir sorğu; fayllar heç vaxt yüklənmir.	Раз в неделю для каждого подтверждённого домена — адреса подозрительных файлов (.env, дампы баз данных, резервные копии, ключи), заархивированные публичным Common Crawl. Читается только индекс, по одному запросу; файлы никогда не скачиваются.
+Only the public rooms listed here, read with your account token. EXILENS never joins a room: a room that is not world-readable is reported as refused.	Yalnız burada sadalanan ictimai otaqlar hesabınızın tokeni ilə oxunur. EXILENS heç vaxt otağa qoşulmur: hamı üçün oxunaqlı olmayan otaq rədd edilmiş kimi göstərilir.	Читаются только перечисленные здесь публичные комнаты с токеном вашей учётной записи. EXILENS никогда не вступает в комнаты: комната, недоступная для чтения всем, отмечается как отклонившая доступ.
+Only your own server, through a bot you create and invite. EXILENS never reads servers it was not invited to.	Yalnız öz serveriniz, yaratdığınız və dəvət etdiyiniz bot vasitəsilə. EXILENS dəvət olunmadığı serverləri heç vaxt oxumur.	Только ваш собственный сервер, через бота, которого вы создаёте и приглашаете. EXILENS никогда не читает серверы, куда его не приглашали.
+Open findings	Açıq aşkarlamalar	Открытые находки
+OpenPhish community feed, every 12 hours.	OpenPhish icma lenti, hər 12 saatdan bir.	Общедоступная лента OpenPhish, каждые 12 часов.
+OpenPhish's terms allow its free feed for personal or academic use only; commercial use needs OpenPhish's prior written consent. Leave this off unless you have it.	OpenPhish-in şərtləri pulsuz lentdən yalnız şəxsi və ya akademik istifadəyə icazə verir; kommersiya istifadəsi üçün OpenPhish-in əvvəlcədən yazılı razılığı lazımdır. Belə razılığınız yoxdursa, bunu söndürülmüş saxlayın.	Условия OpenPhish разрешают бесплатную ленту только для личного или академического использования; для коммерческого использования нужно предварительное письменное согласие OpenPhish. Не включайте, если его нет.
+Owner team	Sahib komanda	Команда-владелец
+Owner team saved.	Sahib komanda yadda saxlanıldı.	Команда-владелец сохранена.
+Owner teams	Sahib komandalar	Команды-владельцы
+Owner: {team}	Sahib: {team}	Владелец: {team}
+Phishing feeds	Fişinq lentləri	Фишинговые ленты
+Phishing.Database (MIT licence): new phishing links, every 6 hours.	Phishing.Database (MIT lisenziyası): yeni fişinq keçidləri, hər 6 saatdan bir.	Phishing.Database (лицензия MIT): новые фишинговые ссылки каждые 6 часов.
+Post search needs a signed-in account. Create an app password for a dedicated account (Settings → App passwords); never use the account password.	Paylaşım axtarışı daxil olmuş hesab tələb edir. Ayrıca hesab üçün tətbiq şifrəsi yaradın (Settings → App passwords); heç vaxt hesabın öz şifrəsindən istifadə etməyin.	Для поиска постов нужна учётная запись с входом. Создайте пароль приложения для отдельной учётной записи (Settings → App passwords); никогда не используйте пароль самой учётной записи.
+Product	Məhsul	Продукт
+Product added to the software inventory.	Məhsul proqram inventarına əlavə edildi.	Продукт добавлен в инвентарь ПО.
+Products you run, checked every day against the CISA Known Exploited Vulnerabilities catalog. EXILENS does not scan your systems.	İstifadə etdiyiniz məhsullar hər gün CISA-nın Məlum İstismar Olunan Zəifliklər kataloqu ilə yoxlanılır. EXILENS sistemlərinizi skan etmir.	Используемые вами продукты ежедневно сверяются с каталогом известных эксплуатируемых уязвимостей CISA. EXILENS не сканирует ваши системы.
+Remove {name}	{name} sil	Удалить {name}
+Reviewed public rooms (one per line)	Yoxlanılmış ictimai otaqlar (hər sətirdə bir)	Проверенные публичные комнаты (по одной в строке)
+Runs on (optional)	Harada işləyir (istəyə bağlı)	Где работает (необязательно)
+Save owner	Sahibi yadda saxla	Сохранить владельца
+Set EXILENS_PLATFORM_ENCRYPTION_KEY before saving keys; they are stored encrypted.	Açarları yadda saxlamazdan əvvəl EXILENS_PLATFORM_ENCRYPTION_KEY təyin edin; onlar şifrələnmiş saxlanılır.	Перед сохранением ключей задайте EXILENS_PLATFORM_ENCRYPTION_KEY; ключи хранятся в зашифрованном виде.
+Set in the server environment. Saving here overrides it.	Server mühitində təyin edilib. Burada yadda saxlamaq onu əvəz edir.	Задано в окружении сервера. Сохранение здесь его переопределяет.
+Software inventory	Proqram inventarı	Инвентарь ПО
+Solid lines: recorded relationships. Dashed lines: derived from the address or host name. Red: high-risk open findings; amber: other open findings.	Bütöv xətlər: qeyd edilmiş əlaqələr. Qırıq xətlər: ünvandan və ya host adından çıxarılıb. Qırmızı: yüksək riskli açıq aşkarlamalar; kəhrəba: digər açıq aşkarlamalar.	Сплошные линии: записанные связи. Пунктир: выведены из адреса или имени хоста. Красный: открытые находки высокого риска; янтарный: прочие открытые находки.
+The CISA catalog is read by the worker once a day; matches appear after its next run.	CISA kataloqu worker tərəfindən gündə bir dəfə oxunur; uyğunluqlar növbəti işləmədən sonra görünür.	Каталог CISA читается обработчиком раз в день; совпадения появятся после следующего запуска.
+Time not recorded	Vaxt qeyd edilməyib	Время не записано
+Used in ransomware campaigns	Fidyə proqramı kampaniyalarında istifadə olunub	Используется в кампаниях вымогателей
+Vendor	İstehsalçı	Производитель
+Version	Versiya	Версия
+We have OpenPhish's written consent to use its feed in EXILENS	OpenPhish lentindən EXILENS-də istifadə üçün onların yazılı razılığı bizdə var	У нас есть письменное согласие OpenPhish на использование его ленты в EXILENS
+Your Discord server	Discord serveriniz	Ваш сервер Discord
+Your MISP instance	MISP instansiyanız	Ваш сервер MISP
+{count} assets with open findings have no owner team. Select an asset to record who acts on it.	Açıq aşkarlamaları olan {count} aktivin sahib komandası yoxdur. Kimin cavabdeh olduğunu qeyd etmək üçün aktivi seçin.	У {count} активов с открытыми находками нет команды-владельца. Выберите актив, чтобы указать, кто за него отвечает.
+Events: {count} ({first} – {last}).	Hadisələr: {count} ({first} – {last}).	События: {count} ({first} – {last}).
+{count} known exploited	{count} məlum istismar	{count} известных эксплуатируемых
+{count} open findings	{count} açıq aşkarlama	{count} открытых находок
+{count} with known exploited vulnerabilities	{count} məhsulda məlum istismar olunan zəiflik	{count} с известными эксплуатируемыми уязвимостями
+Act within 1 hour	1 saat ərzində reaksiya verin	Действовать в течение 1 часа
+Act within 24 hours	24 saat ərzində reaksiya verin	Действовать в течение 24 часов
+Act within 7 days	7 gün ərzində reaksiya verin	Действовать в течение 7 дней
+Affected systems and installed versions	Təsirə məruz qalan sistemlər və quraşdırılmış versiyalar	Затронутые системы и установленные версии
+Apply the vendor's update or the mitigation named in the CISA catalog by its due date.	İstehsalçının yeniləməsini və ya CISA kataloqunda göstərilən təsiri azaltma tədbirini son tarixədək tətbiq edin.	Установите обновление производителя или примените меру из каталога CISA до указанного срока.
+Check the reported page and confirm it imitates your organisation; do not enter any data.	Bildirilmiş səhifəni yoxlayın və onun təşkilatınızı təqlid etdiyini təsdiqləyin; heç bir məlumat daxil etməyin.	Проверьте указанную страницу и подтвердите, что она имитирует вашу организацию; не вводите никаких данных.
+Confirm the affected product and version are installed where the inventory says.	Təsirə məruz qalan məhsulun və versiyanın inventarda göstərilən yerdə quraşdırıldığını təsdiqləyin.	Убедитесь, что затронутый продукт и версия установлены там, где указано в инвентаре.
+DNS administrators	DNS administratorları	Администраторы DNS
+Email and DNS administrators	E-poçt və DNS administratorları	Администраторы почты и DNS
+Engineering and security team	Mühəndislik və təhlükəsizlik komandası	Команда разработки и безопасности
+Every affected system is patched or mitigated before the CISA due date.	Bütün təsirə məruz qalan sistemlər CISA son tarixindən əvvəl yenilənib və ya qorunub.	Все затронутые системы обновлены или защищены до срока CISA.
+Every subdomain points to a service you run; unused records are deleted.	Hər subdomen idarə etdiyiniz xidmətə yönəlir; istifadə olunmayan qeydlər silinib.	Каждый поддомен указывает на ваш сервис; неиспользуемые записи удалены.
+Identity and IT team	İdentifikasiya və İT komandası	Команда управления доступом и ИТ
+If you cannot patch, isolate the system or switch off the affected feature.	Yeniləmək mümkün deyilsə, sistemi təcrid edin və ya təsirə məruz qalan funksiyanı söndürün.	Если обновить нельзя, изолируйте систему или отключите затронутую функцию.
+Incident response team	İnsidentlərə cavab komandası	Команда реагирования на инциденты
+Infrastructure and application owners	İnfrastruktur və tətbiq sahibləri	Владельцы инфраструктуры и приложений
+Infrastructure team	İnfrastruktur komandası	Команда инфраструктуры
+Legal, data protection and security	Hüquq, məlumatların qorunması və təhlükəsizlik	Юристы, защита данных и безопасность
+Look for signs of exploitation in the system's logs since the vulnerability was published.	Zəiflik dərc olunandan bəri sistemin jurnallarında istismar əlamətlərini axtarın.	Ищите признаки эксплуатации в журналах системы с момента публикации уязвимости.
+Only services that must be public remain reachable and they are patched.	Yalnız ictimai olmalı xidmətlər əlçatan qalıb və onlar yenilənib.	Доступны только сервисы, которые должны быть публичными, и они обновлены.
+Patch or mitigation record	Yeniləmə və ya qoruma tədbiri qeydi	Запись об обновлении или мере защиты
+Provider audit log for the key	Açar üçün provayderin audit jurnalı	Журнал аудита провайдера по ключу
+Read the shared indicator's context in your threat-intelligence platform.	Paylaşılan indikatorun kontekstini təhdid kəşfiyyatı platformanızda oxuyun.	Изучите контекст индикатора в вашей платформе анализа угроз.
+Registrar and host	Registrator və hostinq	Регистратор и хостинг
+Report it to the hosting provider and the registrar's abuse contact.	Bunu hostinq provayderinə və registratorun sui-istifadə əlaqəsinə bildirin.	Сообщите о нём хостинг-провайдеру и в abuse-контакт регистратора.
+SPF, DKIM and DMARC are published and DMARC is at quarantine or reject.	SPF, DKIM və DMARC dərc edilib və DMARC quarantine və ya reject səviyyəsindədir.	SPF, DKIM и DMARC опубликованы, DMARC в режиме quarantine или reject.
+Screenshot or record of the look-alike site	Bənzər saytın ekran görüntüsü və ya qeydi	Снимок экрана или запись похожего сайта
+Search your own logs for the indicator and decide whether it affects you.	İndikatoru öz jurnallarınızda axtarın və sizə təsir edib-etmədiyinə qərar verin.	Найдите индикатор в своих журналах и решите, касается ли он вас.
+Security analyst	Təhlükəsizlik analitiki	Аналитик безопасности
+Security and brand teams	Təhlükəsizlik və brend komandaları	Команды безопасности и бренда
+Security awareness team	Təhlükəsizlik maarifləndirmə komandası	Команда повышения осведомлённости о безопасности
+Sign-in log extract for the account since the leak	Sızmadan bəri hesab üzrə giriş jurnalından çıxarış	Выписка из журнала входов учётной записи с момента утечки
+Source address and time of the leak	Sızmanın mənbə ünvanı və vaxtı	Адрес источника и время утечки
+Source address of the mention	İstinadın mənbə ünvanı	Адрес источника упоминания
+System and backup logs, preserved before changes	Dəyişikliklərdən əvvəl qorunmuş sistem və ehtiyat nüsxə jurnalları	Журналы систем и резервного копирования, сохранённые до изменений
+The DNS record and the service it points to	DNS qeydi və onun yönəldiyi xidmət	Запись DNS и сервис, на который она указывает
+The DNS record before and after the change	Dəyişiklikdən əvvəl və sonra DNS qeydi	Запись DNS до и после изменения
+The claim is verified or ruled out and incident response, legal and regulators are informed as required.	İddia təsdiqlənib və ya təkzib edilib, insidentlərə cavab, hüquq komandası və tənzimləyicilər tələbə uyğun məlumatlandırılıb.	Заявление подтверждено или опровергнуто, команда реагирования, юристы и регуляторы уведомлены, как требуется.
+The decision is recorded in the attribution review.	Qərar aidiyyət yoxlamasında qeyd edilib.	Решение записано в проверке атрибуции.
+The document is removed or reported, legal duties are assessed and access to the original is restricted.	Sənəd silinib və ya bildirilib, hüquqi öhdəliklər qiymətləndirilib və orijinala giriş məhdudlaşdırılıb.	Документ удалён или о нём сообщено, юридические обязанности оценены, доступ к оригиналу ограничен.
+The domain is reported or taken down and staff are warned.	Domen bildirilib və ya bağlanıb, işçilər xəbərdar edilib.	О домене сообщено или он заблокирован, сотрудники предупреждены.
+The employee is warned and no password leak was found for the address.	İşçi xəbərdar edilib və bu ünvan üçün şifrə sızması tapılmayıb.	Сотрудник предупреждён, утечки пароля для адреса не найдено.
+The indicator is checked in your logs and the decision is recorded.	İndikator jurnallarınızda yoxlanılıb və qərar qeyd edilib.	Индикатор проверен в ваших журналах, решение записано.
+The key is revoked, its replacement is in a secrets manager and no misuse was found.	Açar ləğv edilib, əvəzedicisi gizli məlumat menecerindədir və sui-istifadə tapılmayıb.	Ключ отозван, замена хранится в менеджере секретов, злоупотреблений не найдено.
+The leak-site entry and its publication time	Sızma saytındakı qeyd və onun dərc vaxtı	Запись на сайте утечек и время её публикации
+The page is attributed or rejected in the attribution review.	Səhifə aidiyyət yoxlamasında aid edilib və ya rədd edilib.	Страница атрибутирована или отклонена в проверке атрибуции.
+The page is reported, blocked on your filters and staff are warned.	Səhifə bildirilib, filtrlərinizdə bloklanıb və işçilər xəbərdar edilib.	О странице сообщено, она заблокирована в ваших фильтрах, сотрудники предупреждены.
+The party confirmed or ruled out a breach in writing and a new canary is in place.	Tərəf pozuntunu yazılı şəkildə təsdiqləyib və ya təkzib edib, yeni canary ünvanı tətbiq edilib.	Сторона письменно подтвердила или опровергла утечку, новый canary-адрес установлен.
+The party's written answer	Tərəfin yazılı cavabı	Письменный ответ стороны
+The password is changed, sessions are revoked and no unknown sign-ins were found.	Şifrə dəyişdirilib, sessiyalar ləğv edilib və naməlum girişlər tapılmayıb.	Пароль изменён, сеансы отозваны, неизвестных входов не найдено.
+The reported address and when it was listed	Bildirilmiş ünvan və onun siyahıya düşdüyü vaxt	Указанный адрес и время его внесения в список
+The shared event and attribute identifiers	Paylaşılan hadisə və atribut identifikatorları	Идентификаторы события и атрибута
+The snippet and when the page was read	Parça və səhifənin oxunduğu vaxt	Фрагмент и время чтения страницы
+Vendor management and legal	Təchizatçıların idarə edilməsi və hüquq	Управление поставщиками и юристы
+Warn staff and customers and block the address on your mail and web filters.	İşçiləri və müştəriləri xəbərdar edin, ünvanı poçt və veb filtrlərinizdə bloklayın.	Предупредите сотрудников и клиентов и заблокируйте адрес в почтовых и веб-фильтрах.
+Where the secret was exposed and since when	Gizli məlumatın harada və nə vaxtdan ifşa olunduğu	Где и с какого момента был раскрыт секрет
+Which document and which version leaked	Hansı sənədin və hansı versiyanın sızdığı	Какой документ и какая версия утекли
+Which party received the canary address and when	Canary ünvanını hansı tərəfin və nə vaxt aldığı	Какая сторона и когда получила canary-адрес
+Which service is exposed on the address	Ünvanda hansı xidmətin açıq olduğu	Какой сервис открыт по адресу
+Detected in {source} ({name}).	{source} mənbəsində aşkarlanıb ({name}).	Обнаружено в {source} ({name}).
+Published at the source ({source}).	Mənbədə dərc edilib ({source}).	Опубликовано в источнике ({source}).
+Seen again in {source}.	{source} mənbəsində yenidən görülüb.	Снова замечено в {source}.
+The same indicator was also found in {source}.	Eyni indikator {source} mənbəsində də tapılıb.	Тот же индикатор найден также в {source}.
+Attribution decision: {decision}.	Aidiyyət qərarı: {decision}.	Решение об атрибуции: {decision}.
+Grouped into exposure cluster {cluster}.	{cluster} ifşa klasterinə qruplaşdırılıb.	Объединено в кластер утечки {cluster}.
+Cluster {cluster} marked {status}.	{cluster} klasteri {status} kimi qeyd edilib.	Кластер {cluster} отмечен как {status}.
+Investigation “{title}”: {status}.	“{title}” araşdırması: {status}.	Расследование «{title}»: {status}.
+Vulnerability	Zəiflik	Уязвимость
+Threat intelligence	Təhdid kəşfiyyatı	Анализ угроз
+Software	Proqram təminatı	Программное обеспечение
+runs on	üzərində işləyir	работает на
+Changed an asset's owner team	Aktivin sahib komandası dəyişdirildi	Изменена команда-владелец актива
+Added a product to the software inventory	Proqram inventarına məhsul əlavə edildi	Добавлен продукт в инвентарь ПО
+Removed a product from the software inventory	Proqram inventarından məhsul silindi	Удалён продукт из инвентаря ПО
+Connected a MISP feed	MISP qoşuldu	Подключён MISP
+Disconnected the MISP feed	MISP ayrıldı	Отключён MISP
+Connected a Discord server	Discord serveri qoşuldu	Подключён сервер Discord
+Disconnected the Discord server	Discord serveri ayrıldı	Отключён сервер Discord
+Changed intelligence sources	Kəşfiyyat mənbələri dəyişdirildi	Изменены источники разведданных
+Known exploited vulnerabilities: CISA KEV catalog. Exploit probability: EPSS scores from FIRST.org.	Məlum istismar olunan zəifliklər: CISA KEV kataloqu. İstismar ehtimalı: FIRST.org-un EPSS balları.	Известные эксплуатируемые уязвимости: каталог CISA KEV. Вероятность эксплуатации: оценки EPSS от FIRST.org.
+Phishing addresses that use your name (Phishing.Database)	Adınızdan istifadə edən fişinq ünvanları (Phishing.Database)	Фишинговые адреса с вашим названием (Phishing.Database)
+Phishing addresses that use your name (OpenPhish)	Adınızdan istifadə edən fişinq ünvanları (OpenPhish)	Фишинговые адреса с вашим названием (OpenPhish)
+Known exploited vulnerabilities in your software inventory	Proqram inventarınızdakı məlum istismar olunan zəifliklər	Известные эксплуатируемые уязвимости в вашем инвентаре ПО
+Sensitive file addresses archived by the public web crawl	İctimai veb-indeksləmənin arxivlədiyi həssas fayl ünvanları	Адреса чувствительных файлов в архиве публичного веб-обхода
+Bluesky posts that mention your domain	Domeninizi qeyd edən Bluesky paylaşımları	Посты Bluesky с упоминанием вашего домена
+Your domain in new public GitLab snippets	Yeni ictimai GitLab snippet-lərində domeniniz	Ваш домен в новых публичных сниппетах GitLab
+Mastodon posts that mention your domain	Domeninizi qeyd edən Mastodon paylaşımları	Посты Mastodon с упоминанием вашего домена
+Your domain in reviewed public Matrix rooms	Yoxlanılmış ictimai Matrix otaqlarında domeniniz	Ваш домен в проверенных публичных комнатах Matrix
+Indicators on your own MISP instance	Öz MISP instansiyanızdakı indikatorlar	Индикаторы на вашем собственном сервере MISP
+Your own Discord server	Öz Discord serveriniz	Ваш собственный сервер Discord
+Phishing.Database (MIT) · every 6 hours	Phishing.Database (MIT) · hər 6 saatdan bir	Phishing.Database (MIT) · каждые 6 часов
+OpenPhish community feed (written consent) · every 12 hours	OpenPhish icma lenti (yazılı razılıq) · hər 12 saatdan bir	Лента OpenPhish (письменное согласие) · каждые 12 часов
+CISA KEV catalog and FIRST EPSS · daily	CISA KEV kataloqu və FIRST EPSS · gündəlik	Каталог CISA KEV и FIRST EPSS · ежедневно
+Common Crawl index · weekly	Common Crawl indeksi · həftəlik	Индекс Common Crawl · еженедельно
+Bluesky post search · hourly	Bluesky paylaşım axtarışı · saatlıq	Поиск постов Bluesky · ежечасно
+GitLab public snippets · every 15 minutes	GitLab ictimai snippet-ləri · hər 15 dəqiqədən bir	Публичные сниппеты GitLab · каждые 15 минут
+Mastodon search (opted-in posts) · every 3 hours	Mastodon axtarışı (razılıq verilmiş paylaşımlar) · hər 3 saatdan bir	Поиск Mastodon (посты с разрешённым поиском) · каждые 3 часа
+Reviewed public Matrix rooms · hourly	Yoxlanılmış ictimai Matrix otaqları · saatlıq	Проверенные публичные комнаты Matrix · ежечасно
+Your MISP instance · every 6 hours	MISP instansiyanız · hər 6 saatdan bir	Ваш сервер MISP · каждые 6 часов
+Your Discord server (your own bot) · every 15 minutes	Discord serveriniz (öz botunuz) · hər 15 dəqiqədən bir	Ваш сервер Discord (ваш собственный бот) · каждые 15 минут
+Intelligence sources	Kəşfiyyat mənbələri	Источники разведданных
+Phishing feeds, the Common Crawl index and social sources that need an operator account.	Fişinq lentləri, Common Crawl indeksi və operator hesabı tələb edən sosial mənbələr.	Фишинговые ленты, индекс Common Crawl и социальные источники, требующие учётной записи оператора.
+Enter a team name of up to 80 characters and, optionally, a contact email address.	80 simvola qədər komanda adı və istəyə bağlı əlaqə e-poçt ünvanı daxil edin.	Введите название команды (до 80 символов) и, при желании, контактный email.
+Enter a vendor (up to 80 characters), a product (up to 120) and optionally a version (up to 40).	İstehsalçı (80 simvola qədər), məhsul (120-yə qədər) və istəyə bağlı versiya (40-a qədər) daxil edin.	Введите производителя (до 80 символов), продукт (до 120) и при желании версию (до 40).
+Vendor and product names need at least two letters or digits.	İstehsalçı və məhsul adlarında ən azı iki hərf və ya rəqəm olmalıdır.	В названиях производителя и продукта должно быть хотя бы две буквы или цифры.
+This product is already in the inventory.	Bu məhsul artıq inventardadır.	Этот продукт уже есть в инвентаре.
+Software item unavailable.	Proqram elementi əlçatan deyil.	Элемент ПО недоступен.
+The inventory holds at most 500 products.	İnventarda ən çox 500 məhsul ola bilər.	В инвентаре может быть не более 500 продуктов.
+Use a public HTTPS address on port 443. All destination addresses must be public.	443-cü portda ictimai HTTPS ünvanından istifadə edin. Bütün təyinat ünvanları ictimai olmalıdır.	Используйте публичный HTTPS-адрес на порту 443. Все адреса назначения должны быть публичными.
+Could not resolve the address to a public destination.	Ünvanı ictimai təyinata həll etmək mümkün olmadı.	Не удалось сопоставить адрес с публичным назначением.
+Paste the MISP API key exactly as MISP shows it (20 to 200 characters).	MISP API açarını MISP-in göstərdiyi kimi yapışdırın (20–200 simvol).	Вставьте ключ API MISP в точности как его показывает MISP (от 20 до 200 символов).
+Paste the bot token exactly as the Discord Developer Portal shows it.	Bot tokenini Discord Developer Portal-ın göstərdiyi kimi yapışdırın.	Вставьте токен бота в точности как его показывает Discord Developer Portal.
+Enter 1 to 20 Discord channel IDs (17 to 20 digits each).	1-dən 20-yə qədər Discord kanal ID-si daxil edin (hər biri 17–20 rəqəm).	Введите от 1 до 20 ID каналов Discord (по 17–20 цифр).
+Enter the Bluesky handle such as exilens.bsky.social.	Bluesky hesab adını daxil edin, məsələn exilens.bsky.social.	Введите хэндл Bluesky, например exilens.bsky.social.
+Use a Bluesky app password (xxxx-xxxx-xxxx-xxxx), never the account password.	Bluesky tətbiq şifrəsindən (xxxx-xxxx-xxxx-xxxx) istifadə edin, heç vaxt hesabın öz şifrəsindən yox.	Используйте пароль приложения Bluesky (xxxx-xxxx-xxxx-xxxx), а не пароль учётной записи.
+Enter the server's host name, such as mastodon.social or matrix.org.	Serverin host adını daxil edin, məsələn mastodon.social və ya matrix.org.	Введите имя хоста сервера, например mastodon.social или matrix.org.
+Enter room IDs (!id:server) or public aliases (#name:server), one per line.	Otaq ID-lərini (!id:server) və ya ictimai ləqəbləri (#name:server) hər sətirdə bir daxil edin.	Введите ID комнат (!id:server) или публичные псевдонимы (#name:server), по одному в строке.
+team	Sahib komanda	Команда-владелец
+Alerts for this asset are also emailed to this address (masked indicators only).	Bu aktiv üzrə xəbərdarlıqlar bu ünvana da email ilə göndərilir (yalnız maskalanmış göstəricilər).	Оповещения по этому активу также отправляются на этот адрес (только замаскированные индикаторы).
+Delete	Sil	Удалить
+Delete asset	Aktivi sil	Удалить актив
+Asset deleted.	Aktiv silindi.	Актив удалён.
+{value} and its {count} findings will be permanently deleted, with their evidence, reviews and alerts. A domain must be verified again before it is monitored. This cannot be undone.	{value} və onun {count} tapıntısı sübutları, rəyləri və bildirişləri ilə birlikdə həmişəlik silinəcək. Domen yenidən izlənmək üçün təkrar təsdiqlənməlidir. Bu əməliyyat geri qaytarıla bilməz.	{value} и его находки ({count}) будут удалены навсегда вместе с доказательствами, решениями и оповещениями. Чтобы снова отслеживать домен, его нужно подтвердить заново. Это действие нельзя отменить.
+Delete workspace	İş sahəsini sil	Удалить рабочее пространство
+Delete workspace {name}	{name} iş sahəsini sil	Удалить рабочее пространство {name}
+Workspace deleted.	İş sahəsi silindi.	Рабочее пространство удалено.
+Type {name} to confirm	Təsdiq etmək üçün {name} yazın	Введите {name} для подтверждения
+{name} will be permanently deleted: {members} accounts, {domains} verified domains and {findings} findings, with investigations, integrations and its audit log. Its members are signed out at once. This cannot be undone.	{name} həmişəlik silinəcək: {members} hesab, {domains} təsdiqlənmiş domen və {findings} tapıntı, araşdırmalar, inteqrasiyalar və audit jurnalı ilə birlikdə. Üzvlərin sessiyaları dərhal bağlanır. Bu əməliyyat geri qaytarıla bilməz.	{name} будет удалено навсегда: учётные записи ({members}), подтверждённые домены ({domains}) и находки ({findings}), а также расследования, интеграции и журнал аудита. Участники будут сразу отключены. Это действие нельзя отменить.
+You cannot delete the workspace your own account belongs to.	Öz hesabınızın aid olduğu iş sahəsini silə bilməzsiniz.	Нельзя удалить рабочее пространство, к которому относится ваша учётная запись.
+A platform administrator belongs to this workspace. Remove the administrator first.	Bu iş sahəsində platforma admini var. Əvvəlcə admini silin.	В этом рабочем пространстве есть администратор платформы. Сначала удалите администратора.
+Type the workspace name exactly to confirm.	Təsdiq üçün iş sahəsinin adını dəqiq yazın.	Для подтверждения введите точное название рабочего пространства.

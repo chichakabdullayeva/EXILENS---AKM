@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="214" viewBox="0 0 214 214" role="img" aria-label="EXILENS">
+  <defs>
+    <linearGradient id="frame" x1="20" y1="190" x2="187" y2="23" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8E1B2E"/>
+      <stop offset=".55" stop-color="#E0344B"/>
+      <stop offset="1" stop-color="#F3F1F4"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="45" y1="178" x2="163" y2="25" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#141217"/>
+      <stop offset="1" stop-color="#2A1219"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="77" y1="147" x2="195" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E0344B"/>
+      <stop offset=".55" stop-color="#F08A5D"/>
+      <stop offset="1" stop-color="#F3F1F4"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <path d="M107 12 191 59v96l-84 47-84-47V59Z" fill="url(#plate)" stroke="#3A2A31" stroke-width="2"/>
+    <path d="m107 23 72 41v86l-72 41-72-41V64Z" fill="none" stroke="#4A2A33" stroke-width="1.25"/>
+    <path d="M151 59a63 63 0 1 0 15 76" fill="none" stroke="url(#frame)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M136 74a44 44 0 1 0 7 63" fill="none" stroke="#8A8491" stroke-opacity=".65" stroke-width="2" stroke-dasharray="2 5"/>
+    <path d="M114 78 143 104l-18 36-41-4-12-37Z" fill="#E0344B" fill-opacity=".08" stroke="#8A8491" stroke-width="1.2"/>
+    <path d="m76 144 25-25 23 3 25-25 13 2 33-33" fill="none" stroke="#0B0A0D" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m76 144 25-25 23 3 25-25 13 2 33-33" fill="none" stroke="url(#signal)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="76" cy="144" r="5" fill="#E0344B"/>
+    <circle cx="124" cy="122" r="4" fill="#F08A5D"/>
+    <path d="m195 53 13 13-13 13-13-13Z" fill="#141217" stroke="#F3F1F4" stroke-width="3"/>
+    <path d="m160 37 7-7 7 7-7 7Z" fill="#F08A5D"/>
+    <circle cx="184" cy="29" r="4" fill="#F3F1F4"/>
+  </g>
+</svg>
