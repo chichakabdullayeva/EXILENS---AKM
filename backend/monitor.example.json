@@ -1,0 +1,20 @@
+{
+  "monitors": [
+    {"company": 1, "asset": 1, "source": "telegram", "location": "example_channel"},
+    {"company": 1, "asset": 1, "source": "paste", "location": "https://pastebin.com/raw/Test0001"},
+    {"company": 1, "asset": 1, "source": "forum", "location": "https://forum.example/feed"},
+    {"company": 1, "asset": 1, "source": "github", "location": "example-org/example-repo", "token_env": "COMPANY_ONE_GITHUB_TOKEN", "files": ["docs/sample.txt"]}
+  ],
+  "discovery": {
+    "companies": [],
+    "forum_hosts": ["forum.example"],
+    "telegram": true
+  },
+  "notifications": {
+    "1": {
+      "webhook": {"url_env": "COMPANY_ONE_WEBHOOK"},
+      "telegram": {"token_env": "COMPANY_ONE_BOT_TOKEN", "chat": "REPLACE_WITH_CHAT_ID"},
+      "email": {"host": "smtp.example", "port": 465, "from": "alerts@example.test", "to": "security@example.test", "user": "alerts@example.test", "password_env": "COMPANY_ONE_SMTP_PASSWORD"}
+    }
+  }
+}

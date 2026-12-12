@@ -1,0 +1,528 @@
+Overview	İcmal	Обзор
+Findings	Tapıntılar	Находки
+Assets	Aktivlər	Активы
+Sources	Mənbələr	Источники
+Investigations	Araşdırmalar	Расследования
+Alerts	Bildirişlər	Уведомления
+Analysis	Təhlil	Анализ
+Reports	Hesabatlar	Отчёты
+Settings	Ayarlar	Настройки
+Sign out	Çıxış	Выйти
+Expand navigation	Menyunu genişləndir	Развернуть меню
+Collapse navigation	Menyunu yığ	Свернуть меню
+Report filters	Hesabat filtrləri	Фильтры отчёта
+Risk	Risk	Риск
+Detection dates (UTC)	Aşkarlanma tarixləri (UTC)	Даты обнаружения (UTC)
+Attribution	Aidiyyət	Принадлежность
+**Latest source check** · No checks	**Son mənbə yoxlaması** · Yoxlama yoxdur	**Последняя проверка источника** · Проверок нет
+/ Search · J Next · K Previous · Esc Close review	/ Axtar · J Növbəti · K Əvvəlki · Esc Bağla	/ Поиск · J Далее · K Назад · Esc Закрыть
+AI requests per UTC day (0 disables external analysis)	UTC günü üzrə AI sorğuları (0 xarici təhlili söndürür)	Запросы к ИИ за сутки UTC (0 отключает внешний анализ)
+Add an analyst	Analitik əlavə et	Добавить аналитика
+Add an asset	Aktiv əlavə et	Добавить актив
+Add evidence	Sübut əlavə et	Добавить доказательство
+Add your domain in Assets to start live monitoring.	Canlı monitorinqə başlamaq üçün domeninizi Aktivlər bölməsinə əlavə edin.	Для начала мониторинга добавьте свой домен в разделе «Активы».
+Adjust the report filters or check an approved source to populate these charts.	Qrafiklər üçün hesabat filtrlərini dəyişin və ya təsdiqlənmiş mənbəni yoxlayın.	Измените фильтры отчёта или проверьте разрешённый источник, чтобы заполнить графики.
+Alert channels	Bildiriş kanalları	Каналы уведомлений
+Alert delivery	Bildirişlərin çatdırılması	Доставка уведомлений
+Analyst added.	Analitik əlavə edildi.	Аналитик добавлен.
+Analyst email	Analitikin e-poçtu	Почта аналитика
+Analyst password (12+ characters)	Analitikin parolu (ən azı 12 simvol)	Пароль аналитика (от 12 символов)
+Approved raw URL or public channel username	Təsdiqlənmiş xam mətn URL-i və ya açıq kanalın istifadəçi adı	Разрешённый URL исходного текста или имя открытого канала
+Asset registry	Aktiv reyestri	Реестр активов
+Asset type	Aktivin növü	Тип актива
+Assigned to	Məsul şəxs	Ответственный
+Attribution decision	Aidiyyət qərarı	Решение о принадлежности
+BPS follows the affected asset or workspace policy. Exposure and credential validity are evaluated separately.	BPS təsirlənən aktivə və ya iş sahəsinin siyasətinə əsaslanır. Sızma və giriş məlumatlarının etibarlılığı ayrı qiymətləndirilir.	BPS зависит от затронутого актива или политики рабочего пространства. Утечка и действительность учётных данных оцениваются отдельно.
+Business priority	Biznes prioriteti	Бизнес-приоритет
+Category priority	Kateqoriya prioriteti	Приоритет категории
+Check a public paste	Açıq mətn paylaşımını yoxla	Проверить открытую публикацию
+Check paste	Paylaşımı yoxla	Проверить публикацию
+Checking the approved source…	Təsdiqlənmiş mənbə yoxlanılır…	Проверяется разрешённый источник…
+Complete the pending TXT checks in Assets.	Aktivlər bölməsində gözləyən TXT yoxlamalarını tamamlayın.	Завершите ожидающие проверки TXT в разделе «Активы».
+Confirmed exposures	Təsdiqlənmiş sızmalar	Подтверждённые утечки
+Create analyst	Analitik hesabı yarat	Создать учётную запись аналитика
+Create private Telegram link	Məxfi Telegram keçidi yarat	Создать приватную ссылку Telegram
+Data sources	Məlumat mənbələri	Источники данных
+Decision reason	Qərarın səbəbi	Причина решения
+Delivery status	Çatdırılma vəziyyəti	Статус доставки
+Disconnect Telegram	Telegram bağlantısını ayır	Отключить Telegram
+Domain coverage	Domen əhatəsi	Покрытие доменов
+Domain for scheduled monitoring	Planlı monitorinq üçün domen	Домен для планового мониторинга
+EXILENS  /  WORKSPACE	EXILENS  /  İŞ SAHƏSİ	EXILENS  /  РАБОЧЕЕ ПРОСТРАНСТВО
+Evidence reference (no secrets)	Sübut istinadı (məxfi məlumat yazmayın)	Ссылка на доказательство (без секретов)
+Exposure analysis	Sızmaların təhlili	Анализ утечек
+Exposure overview	Sızmaların icmalı	Обзор утечек
+Exposure policies and asset relationships	Sızma siyasətləri və aktiv əlaqələri	Политики утечек и связи активов
+Finding ID, masked indicator, asset or source	Tapıntı ID-si, maskalanmış indikator, aktiv və ya mənbə	ID находки, скрытый индикатор, актив или источник
+Finding to review	Baxılacaq tapıntı	Находка для проверки
+Findings by category	Kateqoriyaya görə tapıntılar	Находки по категориям
+Findings by source	Mənbəyə görə tapıntılar	Находки по источникам
+Findings over time	Zaman üzrə tapıntılar	Динамика находок
+From asset	Başlanğıc aktiv	Исходный актив
+High risk	Yüksək risk	Высокий риск
+Incident	İnsident	Инцидент
+Incident status	İnsidentin vəziyyəti	Статус инцидента
+Incident title	İnsidentin adı	Название инцидента
+Incidents and investigation	İnsidentlər və araşdırma	Инциденты и расследование
+Information category	Məlumat kateqoriyası	Категория информации
+Investigation note	Araşdırma qeydi	Заметка расследования
+Last 14 days · UTC · by risk level	Son 14 gün · UTC · risk səviyyəsinə görə	Последние 14 дней · UTC · по уровню риска
+Latest 100 checks and matching content versions for this workspace.	Bu iş sahəsinin son 100 yoxlaması və uyğun məzmun versiyaları.	Последние 100 проверок и соответствующие версии содержимого в этом пространстве.
+Latest 100 matching delivery records	Filtrlərə uyğun son 100 çatdırılma qeydi	Последние 100 подходящих записей о доставке
+Linked evidence	Əlaqələndirilmiş sübutlar	Связанные доказательства
+Matching indicators	Uyğun indikatorlar	Совпавшие индикаторы
+Monitoring & delivery	Monitorinq və çatdırılma	Мониторинг и доставка
+Next finding	Növbəti tapıntı	Следующая находка
+No alert deliveries match this view.	Bu seçimə uyğun bildiriş göndərişi yoxdur.	По выбранным условиям доставок нет.
+No assets registered in this workspace.	Bu iş sahəsində aktiv qeydiyyatdan keçirilməyib.	В этом рабочем пространстве нет зарегистрированных активов.
+No detections match the current filters.	Cari filtrlərə uyğun aşkarlama yoxdur.	Нет обнаружений по текущим фильтрам.
+No findings awaiting review in the current selection.	Cari seçimdə baxış gözləyən tapıntı yoxdur.	По текущей выборке нет находок, ожидающих проверки.
+No findings match your search and workspace filters.	Axtarışa və iş sahəsinin filtrlərinə uyğun tapıntı yoxdur.	Нет находок по запросу и текущим фильтрам.
+No findings to summarize.	Xülasə üçün tapıntı yoxdur.	Нет находок для сводки.
+No matching detections in the last 14 days.	Son 14 gündə uyğun aşkarlama yoxdur.	За последние 14 дней совпадений нет.
+No matching indicators across distinct sources.	Fərqli mənbələrdə ortaq indikator yoxdur.	В разных источниках нет совпавших индикаторов.
+No source checks yet.	Hələ mənbə yoxlanılmayıb.	Проверок источников пока нет.
+No sources have been saved for scheduled monitoring.	Planlı monitorinq üçün mənbə saxlanılmayıb.	Для планового мониторинга сохранённых источников нет.
+No versioned evidence for this legacy or demo finding.	Bu əvvəlki və ya nümunə tapıntının versiyalanmış sübutu yoxdur.	Для этой старой или демонстрационной находки нет версий доказательств.
+No workspace chat paired.	İş sahəsinə Telegram söhbəti bağlanmayıb.	Чат рабочего пространства не подключён.
+Open Alerts to review pending alerts.	Gözləyən bildirişlərə Bildirişlər bölməsində baxın.	Откройте «Уведомления», чтобы проверить очередь.
+Open Findings to review the evidence and record an attribution decision.	Sübuta baxmaq və aidiyyət qərarını yazmaq üçün Tapıntılar bölməsini açın.	Откройте «Находки», чтобы проверить доказательства и зафиксировать решение.
+Open Sources to check an approved raw paste.	Təsdiqlənmiş xam mətn paylaşımını yoxlamaq üçün Mənbələri açın.	Откройте «Источники», чтобы проверить разрешённую публикацию.
+Open Sources to see why the latest check failed.	Son yoxlamanın xəta səbəbini Mənbələr bölməsində görün.	Откройте «Источники», чтобы узнать причину ошибки последней проверки.
+Open Telegram and press Start	Telegram-ı aç və Start düyməsini bas	Открыть Telegram и нажать Start
+Pause	Dayandır	Приостановить
+Pending	Gözləyir	Ожидает
+Prepare PDF report	PDF hesabatı hazırla	Подготовить PDF-отчёт
+Previous finding	Əvvəlki tapıntı	Предыдущая находка
+Priority	Prioritet	Приоритет
+Publish the TXT record in Assets and select Verify DNS.	Aktivlərdəki TXT qeydini dərc edin və DNS-i təsdiqlə düyməsini seçin.	Опубликуйте TXT-запись из раздела «Активы» и выберите «Проверить DNS».
+Publish this DNS TXT record, then verify.	Bu DNS TXT qeydini dərc edin, sonra təsdiqləyin.	Опубликуйте эту TXT-запись в DNS, затем запустите проверку.
+Raw paste URL	Xam mətn paylaşımının URL-i	URL исходного текста публикации
+Recurrence rule saved.	Təkrarlanma qaydası saxlanıldı.	Правило повторного обнаружения сохранено.
+Refresh Telegram status	Telegram vəziyyətini yenilə	Обновить статус Telegram
+Register a domain and verify its DNS ownership before checking live sources.	Canlı mənbələri yoxlamazdan əvvəl domen əlavə edin və sahibliyi DNS ilə təsdiqləyin.	Добавьте домен и подтвердите владение через DNS перед проверкой источников.
+Register a domain in Assets to start verification.	Təsdiqə başlamaq üçün Aktivlər bölməsində domen əlavə edin.	Добавьте домен в разделе «Активы», чтобы начать проверку.
+Related findings across sources	Mənbələr arasında əlaqəli tapıntılar	Связанные находки из разных источников
+Relationship	Əlaqə	Связь
+Request advisory analysis	Köməkçi təhlil istə	Запросить вспомогательный анализ
+Resume	Davam etdir	Возобновить
+Review finding attribution	Tapıntının aidiyyətini yoxla	Проверить принадлежность находки
+Risk distribution	Risklərin bölgüsü	Распределение рисков
+Save AI allowance	AI sorğu limitini saxla	Сохранить лимит запросов к ИИ
+Save asset	Aktivi saxla	Сохранить актив
+Save category policy	Kateqoriya siyasətini saxla	Сохранить политику категории
+Save decision	Qərarı saxla	Сохранить решение
+Save incident	İnsidenti saxla	Сохранить инцидент
+Save relationship	Əlaqəni saxla	Сохранить связь
+Save scheduled source	Planlı mənbəni saxla	Сохранить плановый источник
+Scheduled source type	Planlı mənbənin növü	Тип планового источника
+Scheduled sources	Planlı mənbələr	Плановые источники
+Search findings	Tapıntıları axtar	Поиск находок
+Sent	Göndərilib	Отправлено
+Source URL	Mənbənin URL-i	URL источника
+Source ingestion	Mənbələrdən məlumat qəbulu	Сбор данных из источников
+Sources and collection	Mənbələr və məlumat toplama	Источники и сбор данных
+Suppress repeated weak matches for this asset and source for 30 days.	Bu aktiv və mənbə üzrə təkrarlanan zəif uyğunluqları 30 günlük gizlədin.	Подавить повторные слабые совпадения по этому активу и источнику на 30 дней.
+Suppressed	Gizlədilib	Подавлено
+Telegram notification destination	Telegram bildirişlərinin ünvanı	Получатель уведомлений в Telegram
+Send Telegram test	Telegram sınaq bildirişi göndər	Отправить тест в Telegram
+Telegram test status: {status}	Telegram sınağının vəziyyəti: {status}	Статус теста Telegram: {status}
+Pair a Telegram chat before sending a test.	Sınaq bildirişi göndərmək üçün əvvəlcə Telegram çatını qoşun.	Перед отправкой теста подключите чат Telegram.
+A recent Telegram test is queued or still within its cooldown.	Sınaq növbədədir və ya son sorğudan bir dəqiqə keçməyib.	Тест уже в очереди или с последнего запроса прошло меньше минуты.
+The link expires after 15 minutes. Refresh the status after starting the bot.	Keçidin müddəti 15 dəqiqədir. Botu başladandan sonra vəziyyəti yeniləyin.	Ссылка действует 15 минут. После запуска бота обновите статус.
+To asset	Hədəf aktiv	Целевой актив
+Triage queue	Baxış növbəsi	Очередь проверки
+Update priority	Prioriteti yenilə	Обновить приоритет
+Valid for days	Qüvvədə olduğu gün sayı	Срок действия в днях
+Value (use only a label for key identifiers)	Dəyər (açar identifikatoru üçün yalnız etiket yazın)	Значение (для идентификатора ключа укажите только метку)
+Verified domain	Təsdiqlənmiş domen	Подтверждённый домен
+Verified share of registered domains	Qeydiyyatdakı domenlərin təsdiqlənmiş payı	Доля подтверждённых доменов среди зарегистрированных
+Verify DNS	DNS-i təsdiqlə	Проверить DNS
+Verify a domain in Assets to check a public paste.	Açıq paylaşımı yoxlamaq üçün Aktivlər bölməsində domeni təsdiqləyin.	Подтвердите домен в разделе «Активы», чтобы проверить открытую публикацию.
+Verify a domain in Assets to schedule a source.	Mənbəni planlaşdırmaq üçün Aktivlər bölməsində domeni təsdiqləyin.	Подтвердите домен в разделе «Активы», чтобы запланировать проверку источника.
+Workspace chat paired.	İş sahəsinə Telegram söhbəti bağlanıb.	Чат рабочего пространства подключён.
+Workspace findings	İş sahəsinin tapıntıları	Находки рабочего пространства
+Workspace reports	İş sahəsinin hesabatları	Отчёты рабочего пространства
+Verified	Təsdiqlənib	Подтверждено
+Awaiting DNS verification	DNS təsdiqi gözlənilir	Ожидается подтверждение DNS
+Asset ID {id}	Aktiv ID-si {id}	ID актива {id}
+Workspace role · {role} · Company ID {id}	İş sahəsində rol · {role} · Şirkət ID-si {id}	Роль в пространстве · {role} · ID компании {id}
+Check complete. New findings: {count}.	Yoxlama tamamlandı. Yeni tapıntı sayı: {count}.	Проверка завершена. Новых находок: {count}.
+{count} matching findings	{count} uyğun tapıntı	Найдено по фильтрам: {count}
+{count} findings in the current filter selection	Cari filtrlərə uyğun {count} tapıntı	Находок по текущим фильтрам: {count}
+{count} awaiting review · highest priority first	{count} tapıntı baxış gözləyir · yüksək prioritet birinci	Ожидают проверки: {count} · сначала высокий приоритет
+Asset: {asset} · Business priority: {priority} · BPS: {bps}	Aktiv: {asset} · Biznes prioriteti: {priority} · BPS: {bps}	Актив: {asset} · Бизнес-приоритет: {priority} · BPS: {bps}
+**Verified domains** · {verified} of {total}	**Təsdiqlənmiş domenlər** · {verified}/{total}	**Подтверждённые домены** · {verified} из {total}
+**Latest source check** · {status}	**Son mənbə yoxlaması** · {status}	**Последняя проверка источника** · {status}
+**Telegram** · {sent} sent · {queued} pending	**Telegram** · {sent} göndərilib · {queued} gözləyir	**Telegram** · отправлено {sent} · ожидает {queued}
+{verified} of {total} verified	{verified}/{total} təsdiqlənib	Подтверждено {verified} из {total}
+Domain verification coverage	Domen təsdiqinin əhatəsi	Покрытие проверки доменов
+Succeeded	Uğurlu	Успешно
+Failed	Alınmadı	Ошибка
+Enabled	Aktiv	Включено
+Paused	Dayandırılıb	Приостановлено
+Unavailable domain	Domen əlçatan deyil	Домен недоступен
+Download redacted CSV	Məxfi hissələri gizlədilmiş CSV-ni endir	Скачать CSV со скрытыми данными
+Download PDF	PDF-ni endir	Скачать PDF
+Top exposure categories	Əsas sızma kateqoriyaları	Основные категории утечек
+Source distribution	Mənbələrin bölgüsü	Распределение по источникам
+Suppress future matches	Gələcək uyğunluqları gizlət	Подавлять будущие совпадения
+Allow future matches	Gələcək uyğunluqlara icazə ver	Разрешить будущие совпадения
+New incident	Yeni insident	Новый инцидент
+Create Jira ticket	Jira bileti yarat	Создать задачу в Jira
+Jira Cloud integration	Jira Cloud inteqrasiyası	Интеграция с Jira Cloud
+Telegram bot token	Telegram bot tokeni	Токен бота Telegram
+Telegram group ID or private message link	Telegram qrup ID-si və ya şəxsi qrup mesajının linki	ID группы Telegram или ссылка на сообщение закрытой группы
+Save Telegram group	Telegram qrupunu saxla	Сохранить группу Telegram
+Enter a Telegram group ID or a private t.me/c message link.	Telegram qrup ID-sini və ya şəxsi qrup mesajının t.me/c linkini daxil edin.	Введите ID группы Telegram или ссылку t.me/c на сообщение закрытой группы.
+Telegram bot could not be verified. Check the BotFather token.	Telegram botu təsdiqlənmədi. BotFather tokenini yoxlayın.	Не удалось подтвердить бота Telegram. Проверьте токен BotFather.
+Telegram group could not be verified. Add your bot to the group and allow it to send messages.	Telegram qrupu təsdiqlənmədi. Botu qrupa əlavə edin və mesaj göndərməyə icazə verin.	Не удалось подтвердить группу Telegram. Добавьте бота и разрешите ему отправлять сообщения.
+Add your bot to the Telegram group and allow it to send messages.	Botu Telegram qrupuna əlavə edin və mesaj göndərməyə icazə verin.	Добавьте бота в группу Telegram и разрешите ему отправлять сообщения.
+Telegram credential encryption is unavailable. Contact your EXILENS operator.	Telegram giriş məlumatlarını şifrələmək mümkün deyil. EXILENS operatoruna müraciət edin.	Шифрование данных доступа Telegram недоступно. Обратитесь к оператору EXILENS.
+Disconnect your Telegram group before pairing a private chat.	Şəxsi söhbəti qoşmazdan əvvəl Telegram qrupunu ayırın.	Перед привязкой личного чата отключите группу Telegram.
+Jira is configured by the EXILENS operator. Save your own connection to replace it.	Jira bağlantısını EXILENS operatoru qurub. Əvəz etmək üçün öz bağlantınızı saxlayın.	Подключение настроено оператором EXILENS. Сохраните своё подключение, чтобы заменить его.
+Jira Cloud site URL	Jira Cloud saytının ünvanı	Адрес сайта Jira Cloud
+Jira project key	Jira layihəsinin açarı	Ключ проекта Jira
+Atlassian email	Atlassian e-poçtu	Электронная почта Atlassian
+Jira API token	Jira API tokeni	API-токен Jira
+API token has scopes	API tokeni icazə dairəsi ilə yaradılıb	API-токен с областями доступа
+Save Jira connection	Jira bağlantısını saxla	Сохранить подключение Jira
+Create Jira test ticket	Jira sınaq bileti yarat	Создать тестовую задачу Jira
+Open Jira test ticket	Jira sınaq biletini aç	Открыть тестовую задачу Jira
+Disconnect Jira	Jira bağlantısını kəs	Отключить Jira
+Jira credential encryption is unavailable. Contact your EXILENS operator.	Jira giriş məlumatlarını şifrələmək mümkün deyil. EXILENS operatoruna müraciət edin.	Шифрование данных доступа Jira недоступно. Обратитесь к оператору EXILENS.
+Jira Cloud ID could not be read from the site.	Jira saytının Cloud ID-si oxuna bilmədi.	Не удалось получить Cloud ID сайта Jira.
+Enter a Jira Cloud site URL, project key, Atlassian email and API token.	Jira Cloud ünvanını, layihə açarını, Atlassian e-poçtunu və API tokenini daxil edin.	Введите адрес Jira Cloud, ключ проекта, почту Atlassian и API-токен.
+Jira project access was denied. Check the project, token and permissions.	Jira layihəsinə giriş rədd edildi. Layihəni, tokeni və icazələri yoxlayın.	Доступ к проекту Jira отклонён. Проверьте проект, токен и разрешения.
+Jira issue types could not be read.	Jira bilet növləri oxuna bilmədi.	Не удалось получить типы задач Jira.
+The Jira project has no standard issue type available for creation.	Jira layihəsində yaratmaq üçün standart bilet növü tapılmadı.	В проекте Jira нет доступного стандартного типа задач для создания.
+The Jira connection changed. Refresh the workspace.	Jira bağlantısı dəyişib. İş sahəsini yeniləyin.	Подключение Jira изменилось. Обновите рабочую область.
+Jira test ticket could not be verified.	Jira sınaq bileti təsdiqlənmədi.	Не удалось подтвердить тестовую задачу Jira.
+Search Jira for this label to verify the ticket.	Bileti yoxlamaq üçün Jira-da bu etiketi axtarın.	Чтобы проверить задачу, найдите эту метку в Jira.
+Jira ticket key	Jira biletinin açarı	Ключ задачи Jira
+Link Jira ticket	Jira biletini bağla	Привязать задачу Jira
+Jira is unavailable for this workspace.	Bu iş sahəsi üçün Jira əlçatan deyil.	Jira недоступна для этого рабочего пространства.
+Jira ticket needs verification. Search for its reference before trying again.	Jira bileti yoxlanmalıdır. Yenidən sınamazdan əvvəl onun etiketini axtarın.	Задачу Jira нужно проверить. Перед повторной попыткой найдите её по метке.
+Jira rejected the ticket. Check the project, permissions and required fields.	Jira bileti qəbul etmədi. Layihəni, icazələri və məcburi sahələri yoxlayın.	Jira отклонила задачу. Проверьте проект, разрешения и обязательные поля.
+Jira ticket could not be verified for this incident.	Jira biletinin bu insidentə aid olduğu təsdiqlənmədi.	Не удалось подтвердить, что задача Jira относится к этому инциденту.
+Owner	Sahib	Владелец
+Analyst	Analitik	Аналитик
+Open	Açıq	Открыт
+Investigating	Araşdırılır	Расследуется
+Resolved	Həll edilib	Решён
+Closed	Bağlanıb	Закрыт
+LOW	Aşağı	Низкий
+MEDIUM	Orta	Средний
+HIGH	Yüksək	Высокий
+Low	Aşağı	Низкий
+Medium	Orta	Средний
+High	Yüksək	Высокий
+Critical	Kritik	Критический
+Confirmed	Təsdiqlənib	Подтверждено
+Rejected	Rədd edilib	Отклонено
+Needs evidence	Sübut tələb olunur	Нужны доказательства
+Confirmed exposure	Təsdiqlənmiş sızma	Подтверждённая утечка
+Likely exposure	Ehtimal olunan sızma	Вероятная утечка
+Unverified finding	Təsdiqlənməmiş tapıntı	Неподтверждённая находка
+False positive	Yanlış pozitiv	Ложное срабатывание
+Domain	Domen	Домен
+Email	E-poçt	Электронная почта
+email	E-poçt	Электронная почта
+telegram	Telegram	Telegram
+webhook	Webhook	Webhook
+pastebin	Pastebin	Pastebin
+rentry	Rentry	Rentry
+Key identifier	Açar identifikatoru	Идентификатор ключа
+Secret SHA-256	Məxfi məlumatın SHA-256-i	SHA-256 секрета
+Document SHA-256	Sənədin SHA-256-i	SHA-256 документа
+Repository	Repozitoriya	Репозиторий
+Project reference	Layihəyə istinad	Упоминание проекта
+Brand	Brend	Бренд
+Cloud tenant	Bulud hesabı	Облачный клиент
+Public mention	Açıq mənbədə qeyd	Публичное упоминание
+Infrastructure	İnfrastruktur	Инфраструктура
+Employee email	Əməkdaş e-poçtu	Почта сотрудника
+Username	İstifadəçi adı	Имя пользователя
+Credential	Giriş məlumatları	Учётные данные
+Customer identifier	Müştəri identifikatoru	Идентификатор клиента
+Source or document	Mənbə və ya sənəd	Источник или документ
+Brand impersonation	Brendin təqlidi	Имитация бренда
+Other	Digər	Другое
+Remaining	Qalanlar	Остальные
+operates	idarə edir	управляет
+hosts	yerləşdirir	размещает
+depends on	asılıdır	зависит от
+belongs to	məxsusdur	принадлежит
+Raw paste	Xam mətn paylaşımı	Исходный текст публикации
+Public Telegram channel	Açıq Telegram kanalı	Открытый канал Telegram
+Sending	Göndərilir	Отправляется
+Source	Mənbə	Источник
+Location	Ünvan	Адрес
+Asset	Aktiv	Актив
+Started UTC	Başlama vaxtı UTC	Начало UTC
+Finished UTC	Bitmə vaxtı UTC	Завершение UTC
+Status	Vəziyyət	Статус
+New findings	Yeni tapıntılar	Новые находки
+Error	Xəta	Ошибка
+Observation ID	Müşahidə ID-si	ID наблюдения
+URL	URL	URL
+Received UTC	Qəbul vaxtı UTC	Получено UTC
+Published/edited UTC	Dərc/düzəliş vaxtı UTC	Публикация/правка UTC
+Content SHA-256	Məzmunun SHA-256-i	SHA-256 содержимого
+Finding ID	Tapıntı ID-si	ID находки
+Indicator (masked)	İndikator (maskalanmış)	Индикатор (скрытый)
+Exposure	Sızma vəziyyəti	Статус утечки
+Reviewer	Baxan şəxs	Проверяющий
+Decision	Qərar	Решение
+Reason	Səbəb	Причина
+Category	Kateqoriya	Категория
+Revision	Versiya	Редакция
+From	Başlanğıc	От
+To	Hədəf	К
+Reference	İstinad	Ссылка
+Expires UTC	Bitmə vaxtı UTC	Истекает UTC
+Indicator	İndikator	Индикатор
+Type	Növ	Тип
+Finding IDs	Tapıntı ID-ləri	ID находок
+Author	Müəllif	Автор
+Assignee	Məsul şəxs	Ответственный
+Note	Qeyd	Заметка
+Finding	Tapıntı	Находка
+Channel	Kanal	Канал
+Attempts	Cəhdlər	Попытки
+Evidence ID	Sübut ID-si	ID доказательства
+Observation	Müşahidə	Наблюдение
+Recorded UTC	Qeyd vaxtı UTC	Записано UTC
+Visibility	Görünürlük	Видимость
+Validity	Etibarlılıq	Действительность
+Environment	Mühit	Среда
+Origin	Mənşə	Происхождение
+public	Açıq	Публичное
+unknown	Naməlum	Неизвестно
+active	Aktiv	Активно
+inactive	Qeyri-aktiv	Неактивно
+test	Test	Тест
+production	İstehsalat	Рабочая среда
+Date	Tarix	Дата
+Enter a valid email address.	Düzgün e-poçt ünvanı daxil edin.	Введите действительный адрес электронной почты.
+Use a password of 12 to 256 characters.	Parol 12–256 simvol olmalıdır.	Пароль должен содержать от 12 до 256 символов.
+Unable to add this account.	Bu hesabı əlavə etmək mümkün olmadı.	Не удалось добавить эту учётную запись.
+Enter the 64-character SHA-256 digest.	64 simvolluq SHA-256 heşini daxil edin.	Введите 64-символьный SHA-256.
+Enter an IPv4 or IPv6 address.	IPv4 və ya IPv6 ünvanını daxil edin.	Введите адрес IPv4 или IPv6.
+Invalid domain.	Domen düzgün deyil.	Некорректный домен.
+Enter a DNS hostname with a valid TXT challenge name.	TXT təsdiqinə uyğun DNS host adı daxil edin.	Введите имя DNS, подходящее для проверки TXT.
+Use an asset label of up to 80 characters for a key identifier.	Açar identifikatoru üçün ən çox 80 simvolluq etiket istifadə edin.	Используйте метку длиной до 80 символов для идентификатора ключа.
+Invalid priority.	Prioritet düzgün deyil.	Некорректный приоритет.
+This asset is already registered in your workspace.	Bu aktiv artıq iş sahənizdə qeydiyyatdadır.	Этот актив уже зарегистрирован в вашем пространстве.
+Asset is unavailable.	Aktiv əlçatan deyil.	Актив недоступен.
+TXT record unavailable. Check DNS and retry.	TXT qeydi tapılmadı. DNS-i yoxlayıb yenidən cəhd edin.	TXT-запись недоступна. Проверьте DNS и повторите попытку.
+TXT challenge does not match.	TXT təsdiq dəyəri uyğun gəlmir.	Значение TXT для проверки не совпадает.
+Choose a domain asset.	Domen aktivi seçin.	Выберите актив типа «Домен».
+This domain already has a verified claim. Refresh the workspace.	Bu domen artıq təsdiqlənib. İş sahəsini yeniləyin.	Домен уже подтверждён. Обновите рабочее пространство.
+Choose a verified domain.	Təsdiqlənmiş domen seçin.	Выберите подтверждённый домен.
+Source address is too long.	Mənbə ünvanı çox uzundur.	Адрес источника слишком длинный.
+Unsupported workspace source.	Bu mənbə iş sahəsində dəstəklənmir.	Этот источник не поддерживается.
+This source is unavailable.	Bu mənbə əlçatan deyil.	Этот источник недоступен.
+Workspace Telegram pairing is not configured.	İş sahəsi üçün Telegram bağlantısı konfiqurasiya edilməyib.	Подключение Telegram для рабочего пространства не настроено.
+Choose a verified domain before checking a paste.	Paylaşımı yoxlamazdan əvvəl təsdiqlənmiş domen seçin.	Перед проверкой публикации выберите подтверждённый домен.
+Could not check this raw paste. Confirm that it opens without a password.	Paylaşımı yoxlamaq mümkün olmadı. Parolsuz açıldığını yoxlayın.	Не удалось проверить публикацию. Убедитесь, что она открывается без пароля.
+Only HTTPS raw-paste links on supported hosts are permitted	Yalnız dəstəklənən hostların HTTPS xam mətn keçidlərinə icazə verilir.	Разрешены только HTTPS-ссылки на исходный текст с поддерживаемых сайтов.
+Paste URL must be an allowed raw-paste path	Paylaşımın URL-i icazə verilən xam mətn yolu olmalıdır.	URL должен указывать на разрешённый путь исходного текста.
+Invalid category or priority.	Kateqoriya və ya prioritet düzgün deyil.	Некорректная категория или приоритет.
+Policy changed concurrently. Refresh and retry.	Siyasət paralel olaraq dəyişdi. Yeniləyib təkrar cəhd edin.	Политика была изменена одновременно. Обновите страницу и повторите попытку.
+Choose distinct assets, a reference and a validity period (1–365 days).	Fərqli aktivlər, istinad və etibarlılıq müddəti (1–365 gün) seçin.	Выберите разные активы, ссылку и срок действия (1–365 дней).
+Select a decision and enter a reason (1 to 1000 characters).	Qərarı seçin və səbəbini yazın (1–1000 simvol).	Выберите решение и укажите причину (1–1000 символов).
+Finding unavailable.	Tapıntı əlçatan deyil.	Находка недоступна.
+Enter a title, an investigation note, a status and at least one evidence item.	Başlıq, araşdırma qeydi və vəziyyət daxil edin, ən azı bir sübut seçin.	Укажите название, заметку расследования и статус, добавьте хотя бы одно доказательство.
+Assignee unavailable.	Məsul şəxs əlçatan deyil.	Ответственный недоступен.
+Evidence unavailable.	Sübut əlçatan deyil.	Доказательство недоступно.
+Case changed or unavailable. Refresh.	İnsident dəyişib və ya əlçatan deyil. Səhifəni yeniləyin.	Инцидент изменён или недоступен. Обновите страницу.
+No versioned evidence for this finding.	Bu tapıntı üçün versiyalanmış sübut yoxdur.	Для этой находки нет версий доказательств.
+Select risk levels	Risk səviyyələrini seç	Выберите уровни риска
+Select sources	Mənbələri seç	Выберите источники
+Select attribution states	Aidiyyət vəziyyətlərini seç	Выберите статусы принадлежности
+No sources yet	Hələ mənbə yoxdur	Источников пока нет
+Owner reference	Sahibin istinadı	Ссылка владельца
+Evidence source	Sübutun mənbəyi	Источник доказательства
+This review changed. Refresh and read the latest decision before submitting.	Baxış dəyişib. Göndərməzdən əvvəl yeniləyin və son qərarı oxuyun.	Проверка изменилась. Обновите страницу и прочитайте последнее решение перед отправкой.
+Workspace AI is disabled or evidence is unavailable.	İş sahəsində AI söndürülüb və ya sübut əlçatan deyil.	ИИ отключён в рабочем пространстве или доказательство недоступно.
+Only current ambiguous evidence of medium or higher priority is eligible.	Yalnız orta və ya daha yüksək prioritetli, qeyri-müəyyən cari sübutlar təhlil edilə bilər.	Доступны только актуальные неоднозначные доказательства среднего и более высокого приоритета.
+Configure an approved HTTPS chat-completions endpoint and model.	Təsdiqlənmiş HTTPS AI ünvanını və modeli quraşdırın.	Настройте разрешённый HTTPS-адрес API и модель.
+Daily AI budget reached.	Gündəlik AI sorğu limiti dolub.	Достигнут дневной лимит запросов к ИИ.
+A request is already running or the budget changed. Refresh.	Sorğu davam edir və ya limit dəyişib. Səhifəni yeniləyin.	Запрос уже выполняется или лимит изменился. Обновите страницу.
+AI gateway unavailable.	AI keçidi əlçatan deyil.	Шлюз ИИ недоступен.
+Invalid AI evidence reference or response.	AI sübut istinadı və ya cavabı yanlışdır.	Некорректная ссылка на доказательство или ответ ИИ.
+AI advice unavailable; manual review remains available.	AI tövsiyəsi əlçatan deyil. Tapıntıya əl ilə baxa bilərsiniz.	Рекомендация ИИ недоступна. Можно проверить находку вручную.
+30: registered project reference	30: qeydiyyatlı layihəyə istinad	30: упоминание зарегистрированного проекта
+10: registered brand mention	10: qeydiyyatlı brend adı	10: упоминание зарегистрированного бренда
+35: registered tenant reference	35: qeydiyyatlı bulud hesabına istinad	35: упоминание зарегистрированного облачного клиента
+30: credential assignment near a scoped domain	30: izlənilən domenin yanında giriş məlumatı təyinatı	30: присваивание учётных данных рядом с отслеживаемым доменом
+95: registered secret fingerprint match	95: qeydiyyatlı məxfi heşlə uyğunluq	95: совпадение с хешем зарегистрированного секрета
+85: registered document fragment match	85: qeydiyyatlı sənəd fraqmenti ilə uyğunluq	85: совпадение с зарегистрированным фрагментом документа
+85: provider-reported repository alert	85: provayderin repozitoriya bildirişi	85: уведомление о репозитории от провайдера
+25: similar hostname in source text	25: mənbə mətnində oxşar host adı	25: похожее имя хоста в источнике
+40: registered IP address	40: qeydiyyatlı IP ünvanı	40: зарегистрированный IP-адрес
+40: address on the monitored domain	40: izlənilən domendə ünvan	40: адрес на отслеживаемом домене
+10: monitored domain mentioned	10: izlənilən domen xatırlanıb	10: упоминание отслеживаемого домена
++20: document marker	+20: sənəd əlaməti	+20: признак документа
++15: credential-related wording	+15: giriş məlumatı ilə bağlı ifadə	+15: формулировка, связанная с учётными данными
++10: multiple indicator types	+10: bir neçə indikator növü	+10: несколько типов индикаторов
+Exact customer-side match	Müştəri tərəfində dəqiq uyğunluq	Точное совпадение на стороне клиента
+public visibility unproven	Açıq görünürlük sübut olunmayıb	Публичная доступность не доказана
+test context	Test mühiti	Тестовая среда
+Analyst rejected association	Analitik aidiyyəti rədd edib	Аналитик отклонил связь
+forum	Forum	Форум
+github	GitHub	GitHub
+github_public	GitHub (açıq repo)	GitHub (публичный)
+reddit	Reddit	Reddit
+paste	Paste	Paste
+ID	ID	ID
+Value	Dəyər	Значение
+Role	Rol	Роль
+Current	Hazırkı	Текущий
+New	Yeni	Новый
+Forum RSS/Atom feed	Forum RSS/Atom lenti	Лента форума RSS/Atom
+Public GitHub repository	Açıq GitHub repozitoriyası	Публичный репозиторий GitHub
+Reddit	Reddit	Reddit
+Check now	İndi yoxla	Проверить сейчас
+Source check failed: {reason}	Mənbə yoxlanışı alınmadı: {reason}	Проверка источника не удалась: {reason}
+Paste: raw URL · Telegram: channel username · Forum: HTTPS RSS/Atom feed · GitHub: owner/repository · Reddit: subreddit or *	Paste: raw URL · Telegram: kanal adı · Forum: HTTPS RSS/Atom lenti · GitHub: sahib/repozitoriya · Reddit: subreddit və ya *	Paste: raw URL · Telegram: имя канала · Форум: лента HTTPS RSS/Atom · GitHub: владелец/репозиторий · Reddit: сабреддит или *
+Enter a source address of up to 300 characters.	300 simvola qədər mənbə ünvanı daxil edin.	Введите адрес источника длиной до 300 символов.
+Expected an operator-configured HTTPS URL.	HTTPS ünvanı tələb olunur.	Требуется адрес HTTPS.
+Enter a public github.com repository as owner/repository.	Açıq github.com repozitoriyasını sahib/repozitoriya formatında daxil edin.	Введите публичный репозиторий github.com в формате владелец/репозиторий.
+GitHub rate limit reached. Configure GITHUB_TOKEN or retry later.	GitHub sorğu limiti doldu. GITHUB_TOKEN təyin edin və ya sonra yenidən cəhd edin.	Достигнут лимит запросов GitHub. Задайте GITHUB_TOKEN или повторите позже.
+Repository is not public or does not exist.	Repozitoriya açıq deyil və ya mövcud deyil.	Репозиторий не публичный или не существует.
+Enter a subreddit name such as netsec, or * for all of Reddit.	netsec kimi subreddit adı, bütün Reddit üçün isə * daxil edin.	Введите имя сабреддита, например netsec, или * для всего Reddit.
+Reddit monitoring is not configured on this server.	Bu serverdə Reddit monitorinqi qurulmayıb.	Мониторинг Reddit на этом сервере не настроен.
+Subreddit is not public.	Subreddit açıq deyil.	Сабреддит не публичный.
+Upload a CSV file of up to 64 KB.	64 KB-a qədər CSV faylı yükləyin.	Загрузите CSV-файл размером до 64 КБ.
+The first CSV row must be: asset_id,priority	CSV-nin ilk sətri belə olmalıdır: asset_id,priority	Первая строка CSV должна быть: asset_id,priority
+The file is not a valid UTF-8 CSV.	Fayl düzgün UTF-8 CSV deyil.	Файл не является корректным CSV в UTF-8.
+The policy contains no asset priorities.	Siyasətdə aktiv prioriteti yoxdur.	В политике нет приоритетов активов.
+A policy can change up to 500 assets.	Bir siyasət ən çox 500 aktivi dəyişə bilər.	Политика может изменить не более 500 активов.
+Upload a text-based PDF of up to 1 MB.	1 MB-a qədər mətn əsaslı PDF yükləyin.	Загрузите текстовый PDF размером до 1 МБ.
+The PDF must be unencrypted and have 1 to 20 pages.	PDF şifrəsiz olmalı və 1–20 səhifədən ibarət olmalıdır.	PDF должен быть незашифрованным и содержать от 1 до 20 страниц.
+The PDF repeats an asset ID or exceeds 500 rules.	PDF-də aktiv ID təkrarlanır və ya 500 qaydadan çoxdur.	В PDF повторяется ID актива или более 500 правил.
+The PDF could not be read.	PDF oxuna bilmədi.	Не удалось прочитать PDF.
+No 'asset ID: priority' lines were found in the PDF.	PDF-də 'aktiv ID: prioritet' sətirləri tapılmadı.	В PDF не найдены строки «ID актива: приоритет».
+:material/science: Synthetic demo findings are shown. Hide them in Settings.	:material/science: Sintetik demo tapıntıları göstərilir. Onları Ayarlarda gizlədə bilərsiniz.	:material/science: Показаны синтетические демо-находки. Скрыть их можно в Настройках.
+Upload a CSV with the header asset_id,priority, or a text PDF with lines such as 'Asset ID 12: Critical'. Review the preview before applying.	asset_id,priority başlıqlı CSV və ya 'Asset ID 12: Critical' kimi sətirləri olan mətn PDF yükləyin. Tətbiq etməzdən əvvəl önizləməni yoxlayın.	Загрузите CSV с заголовком asset_id,priority или текстовый PDF со строками вида «Asset ID 12: Critical». Проверьте предпросмотр перед применением.
+Policy file	Siyasət faylı	Файл политики
+{count} asset priorities updated.	{count} aktivin prioriteti yeniləndi.	Обновлено приоритетов активов: {count}.
+Team members	Komanda üzvləri	Участники команды
+Synthetic demo data	Sintetik demo məlumatları	Синтетические демо-данные
+Fictional findings on training.example for training and presentations. They never trigger alerts and are excluded unless shown here.	Təlim və təqdimatlar üçün training.example üzrə uydurma tapıntılar. Heç vaxt alert yaratmır və burada aktiv edilmədikcə göstərilmir.	Вымышленные находки для training.example для обучения и презентаций. Они никогда не вызывают оповещений и не отображаются, пока не включены здесь.
+Show synthetic demo findings	Sintetik demo tapıntılarını göstər	Показывать синтетические демо-находки
+Load synthetic demo data	Sintetik demo məlumatlarını yüklə	Загрузить синтетические демо-данные
+**Welcome to EXILENS.** Register and verify your domain in Assets, then add approved sources in Sources to start monitoring.	**EXILENS-ə xoş gəlmisiniz.** Monitorinqə başlamaq üçün Aktivlər bölməsində domeninizi qeydiyyatdan keçirib təsdiqləyin, sonra Mənbələr bölməsində təsdiqlənmiş mənbələr əlavə edin.	**Добро пожаловать в EXILENS.** Зарегистрируйте и подтвердите домен в разделе «Активы», затем добавьте разрешённые источники в разделе «Источники», чтобы начать мониторинг.
+Want to explore first? Load fictional findings to see every view in action.	Əvvəlcə tanış olmaq istəyirsiniz? Bütün bölmələri işdə görmək üçün uydurma tapıntıları yükləyin.	Хотите сначала осмотреться? Загрузите вымышленные находки, чтобы увидеть все разделы в действии.
+Bulk priority update	Prioritetlərin toplu yenilənməsi	Массовое изменение приоритетов
+Paste priority CSV	Prioritet siyahısını CSV formatında daxil edin	Вставьте список приоритетов в формате CSV
+Apply priority changes	Prioritet dəyişikliklərini tətbiq et	Применить изменения приоритетов
+Priorities are up to date.	Prioritetlər artıq uyğundur.	Приоритеты уже актуальны.
+Asset not found in this workspace.	Aktiv bu iş sahəsində tapılmadı.	Актив не найден в этом пространстве.
+Current priority	Mövcud prioritet	Текущий приоритет
+Asset ID	Aktiv ID-si	ID актива
+Paste CSV	CSV yapışdır	Вставить CSV
+Upload file	Fayl yüklə	Загрузить файл
+Monitor	Monitorinq	Мониторинг
+Coverage	Əhatə	Охват
+Insights	Analitika	Аналитика
+Workspace	İş sahəsi	Рабочее пространство
+No domains registered	Domen qeydə alınmayıb	Домены не зарегистрированы
+Verified domains	Təsdiqlənmiş domenlər	Подтверждённые домены
+Telegram deliveries	Telegram çatdırılmaları	Доставки в Telegram
+{sent} sent · {queued} pending	{sent} göndərilib · {queued} gözləyir	{sent} отправлено · {queued} в очереди
+Monitoring source health	Monitorinq mənbələrinin vəziyyəti	Состояние источников мониторинга
+Integration status	İnteqrasiya statusu	Статус интеграций
+Recent findings	Son tapıntılar	Недавние находки
+Latest source check	Son mənbə yoxlaması	Последняя проверка источника
+No checks	Yoxlama yoxdur	Проверок нет
+No scheduled sources	Planlaşdırılmış mənbə yoxdur	Нет запланированных источников
+Owners can save approved sources in Sources to monitor a verified domain.	Sahiblər təsdiqlənmiş domeni izləmək üçün Mənbələr bölməsində təsdiqlənmiş mənbələri saxlaya bilər.	Владельцы могут сохранять разрешённые источники в разделе «Источники», чтобы отслеживать подтверждённый домен.
+Integration settings are managed by the workspace Owner.	İnteqrasiya ayarlarını iş sahəsinin sahibi idarə edir.	Настройками интеграций управляет владелец рабочего пространства.
+Configured means a connection is saved. Only a delivered test confirms delivery.	«Konfiqurasiya edilib» bağlantının saxlanıldığını bildirir. Çatdırılmanı yalnız çatdırılmış test təsdiqləyir.	«Настроено» означает, что подключение сохранено. Доставку подтверждает только успешно доставленный тест.
+Nothing awaiting review	Baxış gözləyən tapıntı yoxdur	Нет находок, ожидающих проверки
+No findings yet	Hələ tapıntı yoxdur	Находок пока нет
+Findings appear here after an approved source check matches your assets.	Təsdiqlənmiş mənbə yoxlaması aktivlərinizlə uyğun gələndən sonra tapıntılar burada görünür.	Находки появятся здесь после того, как проверка разрешённого источника найдёт совпадения с вашими активами.
+Error: {reason}	Xəta: {reason}	Ошибка: {reason}
+BPS	BPS	BPS
+TCS	TCS	TCS
+Your Analyst role can review this page. Changes to configuration require a workspace Owner.	Analitik rolunuz bu səhifəni nəzərdən keçirməyə imkan verir. Konfiqurasiya dəyişiklikləri iş sahəsinin sahibini tələb edir.	Роль аналитика позволяет просматривать эту страницу. Изменение настроек доступно владельцу рабочего пространства.
+Read-only for Analysts	Analitiklər üçün yalnız oxumaq	Только чтение для аналитиков
+{count} findings detected in this period	Bu dövrdə {count} tapıntı aşkarlanıb	За этот период обнаружено находок: {count}
+Severity distribution	Ciddilik üzrə bölgü	Распределение по серьёзности
+Nothing to analyze yet	Təhlil üçün hələ məlumat yoxdur	Пока нечего анализировать
+No detections to chart	Qrafik üçün aşkarlama yoxdur	Нет обнаружений для графика
+Severity appears after the first finding is detected.	Ciddilik ilk tapıntı aşkarlandıqdan sonra görünəcək.	Серьёзность появится после обнаружения первой находки.
+Distribution appears after the first finding is detected.	Bölgü ilk tapıntı aşkarlandıqdan sonra görünəcək.	Распределение появится после обнаружения первой находки.
+No incidents yet	Hələ insident yoxdur	Инцидентов пока нет
+Open an incident and link findings as evidence to track an investigation.	Araşdırmanı izləmək üçün insident açın və tapıntıları sübut kimi əlavə edin.	Откройте инцидент и привяжите находки как доказательства, чтобы вести расследование.
+Jira ticket linked	Jira bileti bağlanıb	Задача Jira привязана
+Awaiting Jira verification	Jira təsdiqi gözlənilir	Ожидается проверка Jira
+{count} incidents in total	Cəmi {count} insident	Всего инцидентов: {count}
+No Jira ticket yet	Hələ Jira bileti yoxdur	Задачи Jira пока нет
+{count} open incidents	{count} açıq insident	Открытых инцидентов: {count}
+linked findings	bağlı tapıntı	связанных находок
+Review the source address, or pause the source until the problem is fixed.	Mənbə ünvanını yoxlayın və ya problem həll olunanadək mənbəni dayandırın.	Проверьте адрес источника или приостановите источник, пока проблема не будет устранена.
+Synthetic demo findings are shown alongside real monitoring results. Hide them in Settings.	Sintetik demo tapıntılar real monitorinq nəticələri ilə birlikdə göstərilir. Onları Ayarlarda gizlədin.	Синтетические демо-находки показаны вместе с реальными результатами мониторинга. Скройте их в настройках.
+Workspace members, integrations, exposure policies and demo data.	İş sahəsinin üzvləri, inteqrasiyalar, sızma siyasətləri və demo məlumatlar.	Участники рабочего пространства, интеграции, политики экспозиции и демо-данные.
+Approved sources checked for your verified domains.	Təsdiqlənmiş domenləriniz üçün yoxlanılan təsdiqlənmiş mənbələr.	Разрешённые источники, проверяемые для ваших подтверждённых доменов.
+Real workspace data for the current report filters.	Cari hesabat filtrləri üçün iş sahəsinin real məlumatları.	Реальные данные рабочего пространства для текущих фильтров отчёта.
+Awaiting review	Baxış gözləyir	Ожидают проверки
+New in 7 days	Son 7 gündə yeni	Новые за 7 дней
+Active monitoring sources	Aktiv monitorinq mənbələri	Активные источники мониторинга
+Open incidents	Açıq insidentlər	Открытые инциденты
+Awaiting review and New in 7 days follow the report filters. Sources and incidents cover the whole workspace.	«Baxış gözləyir» və «Son 7 gündə yeni» hesabat filtrlərinə tabedir. Mənbələr və insidentlər bütün iş sahəsini əhatə edir.	«Ожидают проверки» и «Новые за 7 дней» зависят от фильтров отчёта. Источники и инциденты относятся ко всему рабочему пространству.
+Indicators are masked. Review evidence and record an attribution decision.	Göstəricilər maskalanıb. Sübutlara baxın və aidiyyət qərarı qeyd edin.	Индикаторы замаскированы. Изучите доказательства и запишите решение о принадлежности.
+Track incidents, related findings and linked tickets.	İnsidentləri, əlaqəli tapıntıları və bağlı biletləri izləyin.	Отслеживайте инциденты, связанные находки и привязанные задачи.
+Notification destinations and delivery history.	Bildiriş təyinatları və çatdırılma tarixçəsi.	Адреса уведомлений и история доставки.
+Exports contain masked indicators only. Raw secrets are never included.	İxraclar yalnız maskalanmış göstəriciləri ehtiva edir. Xam məxfi məlumatlar heç vaxt daxil edilmir.	Экспорт содержит только замаскированные индикаторы. Исходные секреты никогда не включаются.
+Owners can add a domain above, publish the DNS TXT record and verify it to unlock live sources.	Sahiblər yuxarıda domen əlavə edə, DNS TXT qeydini dərc edə və canlı mənbələri açmaq üçün onu təsdiqləyə bilər.	Владельцы могут добавить домен выше, опубликовать TXT-запись DNS и подтвердить её, чтобы открыть живые источники.
+Team	Komanda	Команда
+Integrations	İnteqrasiyalar	Интеграции
+Policies	Siyasətlər	Политики
+Demo data	Demo məlumatlar	Демо-данные
+Enabled scheduled sources in this workspace: {paused} paused.	Bu iş sahəsində aktiv planlaşdırılmış mənbələr. Dayandırılmış: {paused}.	Включённые запланированные источники в этом рабочем пространстве. Приостановлено: {paused}.
+Clear the search or widen the filters. New findings appear after an approved source check.	Axtarışı təmizləyin və ya filtrləri genişləndirin. Yeni tapıntılar təsdiqlənmiş mənbə yoxlamasından sonra görünür.	Очистите поиск или расширьте фильтры. Новые находки появятся после проверки разрешённого источника.
+Owners manage assets, sources, integrations, analysts and policies. Analysts triage findings, record attribution decisions and investigation notes, open incidents and export reports.	Sahiblər aktivləri, mənbələri, inteqrasiyaları, analitikləri və siyasətləri idarə edir. Analitiklər tapıntıları nəzərdən keçirir, aidiyyət qərarlarını və araşdırma qeydlərini yazır, insident açır və hesabatları ixrac edir.	Владельцы управляют активами, источниками, интеграциями, аналитиками и политиками. Аналитики разбирают находки, фиксируют решения о принадлежности и заметки расследований, открывают инциденты и экспортируют отчёты.
+Check a paste or save a scheduled source to record the first check.	İlk yoxlamanı qeyd etmək üçün mətn paylaşımını yoxlayın və ya planlaşdırılmış mənbəni saxlayın.	Проверьте публикацию или сохраните запланированный источник, чтобы записать первую проверку.
+Synthetic demo	Sintetik demo	Синтетическая демонстрация
+Monitoring result	Monitorinq nəticəsi	Результат мониторинга
+{count} assets	{count} aktiv	Активов: {count}
+No synthetic demo data has been loaded.	Sintetik demo məlumat yüklənməyib.	Синтетические демо-данные не загружены.
+{count} high-risk findings affect Critical-priority assets	{count} yüksək risk tapıntısı Kritik prioritetli aktivlərə təsir edir	Находок высокого риска, затрагивающих активы критического приоритета: {count}
+members	üzv	участников
+Severity	Ciddilik	Серьёзность
+Awaiting first check	İlk yoxlama gözlənilir	Ожидается первая проверка
+Interrupted	Kəsilib	Прервано
+Running	İcra olunur	Выполняется
+Not configured	Konfiqurasiya edilməyib	Не настроено
+Encryption key unavailable	Şifrələmə açarı əlçatan deyil	Ключ шифрования недоступен
+Last test delivered	Son test çatdırıldı	Последний тест доставлен
+Test pending	Test gözləyir	Тест в очереди
+Last test failed	Son test uğursuz oldu	Последний тест не удался
+Configured	Konfiqurasiya edilib	Настроено
+Operator-configured	Operator tərəfindən konfiqurasiya edilib	Настроено оператором
+Test ticket linked	Test bileti bağlanıb	Тестовая задача привязана
+Workspace chat paired	İş sahəsi çatı qoşulub	Чат рабочего пространства подключён
+Filters applied	Filtrlər tətbiq olunub	Фильтры применены
+Global search	Qlobal axtarış	Глобальный поиск
+Search workspace	İş sahəsində axtar	Поиск по рабочему пространству
+Finding, indicator, domain, source, incident or page	Tapıntı, indikator, domen, mənbə, insident və ya səhifə	Находка, индикатор, домен, источник, инцидент или страница
+↑ ↓ Move · Enter Open · Esc Close	↑ ↓ Hərəkət · Enter Aç · Esc Bağla	↑ ↓ Перемещение · Enter Открыть · Esc Закрыть
+Type at least 2 characters, or # and a finding number.	Ən azı 2 simvol və ya # ilə tapıntı nömrəsi yazın.	Введите не менее 2 символов или # и номер находки.
+No results in this workspace	Bu iş sahəsində nəticə yoxdur	В этом рабочем пространстве ничего не найдено
+Try a finding ID, a masked indicator, a domain, a source or an incident title. Results are limited to this workspace.	Tapıntı ID-si, maskalanmış indikator, domen, mənbə və ya insident adı yazın. Nəticələr yalnız bu iş sahəsi ilə məhdudlaşır.	Попробуйте ID находки, маскированный индикатор, домен, источник или название инцидента. Результаты ограничены этим рабочим пространством.
+More matches exist. Narrow your search.	Başqa uyğunluqlar da var. Axtarışı daraldın.	Есть и другие совпадения. Уточните запрос.
+Ctrl+K or Cmd+K	Ctrl+K və ya Cmd+K	Ctrl+K или Cmd+K
+Pages	Səhifələr	Страницы
+Indicators	İndikatorlar	Индикаторы
+Finding #{id} is hidden by the current report filters. Widen the filters to see it.	Tapıntı #{id} cari hesabat filtrləri ilə gizlədilib. Görmək üçün filtrləri genişləndirin.	Находка #{id} скрыта текущими фильтрами отчёта. Расширьте фильтры, чтобы увидеть её.
+{active} active · {paused} paused monitoring sources	{active} aktiv · {paused} dayandırılmış monitorinq mənbəyi	{active} активных · {paused} приостановленных источников мониторинга
+Findings per source in the current filters	Cari filtrlərdə mənbələr üzrə tapıntılar	Находки по источникам в текущих фильтрах
+{count} findings	{count} tapıntı	Находок: {count}
+Detected UTC	Aşkarlanma (UTC)	Обнаружено (UTC)
+findings	tapıntı	находок
+Exposure monitoring and data leak detection	Ekspozisiya monitorinqi və məlumat sızmalarının aşkarlanması	Мониторинг экспозиции и обнаружение утечек данных
+Active	Aktiv	Активен

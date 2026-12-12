@@ -1,0 +1,12 @@
+# Ruff lint settings for the backend. Run: .venv/Scripts/ruff check .  (or .venv/bin/ruff on Linux/macOS)
+target-version = "py311"
+line-length = 120
+extend-exclude = ["var"]
+
+[lint]
+# Syntax errors, undefined names, unused imports and variables, and other pyflakes checks.
+select = ["E9", "F"]
+
+[lint.per-file-ignores]
+# Tests import pytest fixtures and receive them as parameters, which pyflakes reports as a redefinition.
+"tests/**" = ["F811"]
