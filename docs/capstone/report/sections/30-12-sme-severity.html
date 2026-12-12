@@ -1,0 +1,32 @@
+<!-- Section: 3 SME Technical Report — 3.12 Risk severity analysis
+     Owner: Banu (@dreadpiraterobertsss). Edit only your own files; see docs/capstone/README.md. -->
+<section>
+  <h2><span class="n">3.12</span>Risk severity analysis of observed finding classes</h2>
+  <table class="t compact">
+    <tr><th style="width:20%">Finding class</th><th style="width:15%">Level</th><th style="width:18%">ATT&amp;CK relevance</th><th>Technical justification</th></tr>
+    <tr><td>Credential pair</td><td><span class="pill high">HIGH</span></td><td>T1078 Valid Accounts</td><td>Gives direct access if still valid; password reuse extends it to other services. Pwned Passwords range check separates recycled from new passwords.</td></tr>
+    <tr><td>Canary address seen</td><td><span class="pill high">HIGH</span></td><td>T1589.002 Email Addresses</td><td>Proves that the one party holding it leaked data; confirmed exposure without analyst review.</td></tr>
+    <tr><td>API token / registered secret</td><td><span class="pill high">HIGH</span></td><td>T1552 Unsecured Credentials</td><td>Machine credentials often bypass two-factor sign-in; exposure in public code is quickly harvested.</td></tr>
+    <tr><td>KEV software in inventory</td><td><span class="pill high">HIGH</span></td><td>T1190 Exploit Public-Facing Application</td><td>Listed vulnerabilities are being exploited in the wild; EPSS gives the near-term probability.</td></tr>
+    <tr><td>Document fragment</td><td><span class="pill high">HIGH</span></td><td>T1593 Search Open Websites</td><td>Internal content in public shows a breach of confidentiality; may contain further personal data.</td></tr>
+    <tr><td>Look-alike domain with MX</td><td style="white-space:nowrap"><span class="pill medium">MEDIUM</span> <span class="pill high">HIGH</span></td><td>T1583.001 Domains</td><td>A registered look-alike able to receive email is typical phishing infrastructure.</td></tr>
+    <tr><td>Missing SPF / DMARC</td><td><span class="pill medium">MEDIUM</span></td><td>T1566 Phishing</td><td>Lets attackers send email that appears to come from the company.</td></tr>
+    <tr><td>Employee email listed</td><td><span class="pill medium">MEDIUM</span></td><td>T1589.002</td><td>Targeting list for phishing and password spraying.</td></tr>
+    <tr><td>Username</td><td style="white-space:nowrap"><span class="pill low">LOW</span> <span class="pill medium">MEDIUM</span></td><td>T1589.003 Employee Names</td><td>Half of a credential; risk rises when seen with credential wording.</td></tr>
+    <tr><td>Domain mention</td><td><span class="pill low">LOW</span></td><td>T1593</td><td>Context only; useful for trend and correlation, not for action alone.</td></tr>
+  </table>
+
+  <h3>Findings register: assessment of qa.exilens.site</h3>
+  <p>F-01 to F-03 are observations of our own domain. F-04 to F-07 are controlled exposures created for the
+  verification cases in section 3.10.</p>
+  <table class="t compact" style="break-inside:avoid">
+    <tr><th style="width:7%">ID</th><th>Finding</th><th style="width:12%">Severity</th><th style="width:11%">Evidence</th><th style="width:30%">Remediation (3.13)</th></tr>
+    <tr><td>F-01</td><td>No SPF record published for the domain</td><td>MEDIUM</td><td>V4</td><td>Publish an SPF record ending in <code>-all</code></td></tr>
+    <tr><td>F-02</td><td>No DMARC record published for the domain</td><td>MEDIUM</td><td>V4</td><td>Publish DMARC at <code>p=none</code> with reporting, then tighten</td></tr>
+    <tr><td>F-03</td><td>Ten registered look-alike domains; those with MX records can receive email</td><td>MEDIUM–HIGH</td><td>V6</td><td>Block at the mail gateway, warn staff, request takedown</td></tr>
+    <tr><td>F-04</td><td>19 CISA KEV vulnerabilities for software in the inventory (Microsoft Exchange Server, added for the test)</td><td>HIGH</td><td>V5</td><td>Patch by the CISA due date; hunt for indicators of compromise</td></tr>
+    <tr><td>F-05</td><td>Credential pairs on the domain in a leak dump (synthetic file)</td><td>HIGH</td><td>V2</td><td>Reset passwords, revoke sessions, enforce two-factor sign-in</td></tr>
+    <tr><td>F-06</td><td>Employee addresses posted in a public Telegram channel (controlled post)</td><td>MEDIUM</td><td>V1</td><td>Targeted phishing awareness; check two-factor sign-in</td></tr>
+    <tr><td>F-07</td><td>Canary address seen in a public source (controlled)</td><td>HIGH</td><td>V3</td><td>Identify the receiving party; open an incident</td></tr>
+  </table>
+</section>

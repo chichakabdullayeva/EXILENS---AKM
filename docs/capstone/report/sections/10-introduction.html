@@ -1,0 +1,84 @@
+<!-- Section: 1 Project Introduction
+     Owner: Cavid (@cavidsafi). Edit only your own files; see docs/capstone/README.md. -->
+<section class="chapter">
+  <p class="num">01</p>
+  <h1>Project Introduction</h1>
+
+  <h2><span class="n">1.1</span>The cybersecurity problem</h2>
+  <p>Most organisations learn that their data has leaked long after it happened, and often from a third party. Leaked
+  employee email addresses, passwords, internal documents and look-alike domains do not stay hidden: they are posted,
+  traded and re-shared in public Telegram channels, on paste sites, in forums, in public code repositories and in
+  so-called "combo lists" and leak dumps. Attackers search these places first, because a valid password or a fresh list
+  of staff addresses is the cheapest way into a company.</p>
+  <p>The scale of the problem is well documented. IBM's <em>Cost of a Data Breach Report 2026</em> puts the global
+  average cost of a breach at a record USD 4.99 million [1]. Verizon's <em>Data Breach Investigations Report</em> found
+  that stolen credentials were the initial access vector in 22% of breaches in its 2025 edition [3], and in 2026 still
+  13% after phishing and pretexting were counted separately [4]. Kaspersky's Digital Footprint Intelligence team
+  measured a 53% rise in cybercriminal posts on Telegram in the first half of 2024 compared with the year before [5],
+  and later reported that as channels are blocked the underground is moving back to forums [6]. In other words, the
+  places where leaked company data appears are many, they change quickly, and they are not watched by the affected
+  company.</p>
+  <p>This is a <strong>post-breach external exposure</strong> problem: the breach may have happened at a supplier, in
+  an employee's personal account or through an infostealer on an unmanaged device, so the company's own firewalls and
+  logs never see it. The only place it becomes visible is outside, in open sources.</p>
+
+  <h2><span class="n">1.2</span>Rationale for selecting the topic</h2>
+  <ul>
+    <li><strong>It is a real problem that can be solved with a working system.</strong> The capstone theme
+      "Organizational Data Leak Monitoring and Early-Warning System" asks for a working system, not a study, and every
+      part of it (collection, extraction, ownership, scoring, alerting, reporting) can be built and tested with public
+      sources and synthetic targets.</li>
+    <li><strong>Regional relevance.</strong> In Azerbaijan and the wider region, Telegram is the main channel where
+      leaked databases and credentials are announced, much of it in Russian and Azerbaijani. Commercial digital-risk
+      services are priced for large enterprises and focus on English-language sources.</li>
+    <li><strong>Early warning has measurable value.</strong> Every day a leaked password stays valid is a day an
+      attacker can use it. Finding it in minutes instead of months changes the outcome.</li>
+    <li><strong>It exercises the full skill set of the programme:</strong> threat intelligence, secure software
+      engineering, data protection, incident response and governance.</li>
+  </ul>
+
+  <h2><span class="n">1.3</span>Objectives and intended outcomes</h2>
+  <table class="t">
+    <tr><th style="width:9%">#</th><th style="width:46%">Objective</th><th>Intended outcome</th></tr>
+    <tr><td>O1</td><td>Collect continuously from multiple open sources: Telegram, paste sites, forums and leak dumps.</td><td>Scheduled, deduplicated collection without manual source lists.</td></tr>
+    <tr><td>O2</td><td>Extract entities automatically: email addresses, usernames, domains, credentials and document fragments.</td><td>Structured findings with masked indicators.</td></tr>
+    <tr><td>O3</td><td>Confirm ownership: only data that belongs to a verified customer domain becomes that customer's finding.</td><td>DNS-verified assets, analyst attribution decisions, no cross-tenant leakage.</td></tr>
+    <tr><td>O4</td><td>Score risk in an explainable way.</td><td>A risk level, a confidence score and a written reason for every finding.</td></tr>
+    <tr><td>O5</td><td>Warn early through notifications and webhooks.</td><td>Alerts within minutes of collection, with retries.</td></tr>
+    <tr><td>O6</td><td>Provide a monitoring dashboard and periodic exposure reports.</td><td>Overview, analysis, weekly and executive reports, exports.</td></tr>
+    <tr><td>O7</td><td>Run as a real product.</td><td>Public deployment, multiple workspaces, tests in CI, documentation for hand-over.</td></tr>
+  </table>
+
+  <h2><span class="n">1.4</span>Target users and stakeholders</h2>
+  <table class="t">
+    <tr><th style="width:28%">Stakeholder</th><th>What they need from EXILENS</th></tr>
+    <tr><td>Security analysts (SOC)</td><td>A queue of masked, scored findings with evidence, a decision workflow and investigations.</td></tr>
+    <tr><td>IT and security managers, CISO</td><td>Early warning, a clear picture of exposure and trends, weekly and executive reports.</td></tr>
+    <tr><td>Data protection officer, compliance</td><td>Evidence of when a leak was detected and what was done, for breach-notification decisions.</td></tr>
+    <tr><td>Small and medium companies without a SOC</td><td>Zero-configuration monitoring: verify the domain once and receive alerts.</td></tr>
+    <tr><td>Managed security service providers</td><td>Separate workspaces per customer, webhooks into their own tooling.</td></tr>
+    <tr><td>Platform operator</td><td>An admin console for sources, providers, source health, dark-web settings, backups and audit.</td></tr>
+  </table>
+
+  <h2><span class="n">1.5</span>Operational and strategic value</h2>
+  <p><strong>Operationally</strong>, EXILENS replaces manual searching in dozens of channels and sites with continuous,
+  automatic coverage, and turns each hit into a decision-ready item: what leaked, how serious it is, what to do first.
+  <strong>Strategically</strong>, it gives management a measurable view of external exposure, shortens the time
+  between a leak and the response, and produces dated evidence for regulators and insurers.</p>
+
+  <h2><span class="n">1.6</span>Scope, boundaries and ethics</h2>
+  <p>EXILENS observes; it never takes part. The following rules were fixed at the start and are enforced in code and in
+  the operating procedures:</p>
+  <ul>
+    <li>Only approved public sources are read. EXILENS never signs in to forums or markets, never buys, downloads or
+      redistributes leaked data, and never interacts with threat actors.</li>
+    <li>Dark-web pages are read only from an administrator-reviewed allowlist, through Tor, as text. Arbitrary onion
+      links are never crawled automatically.</li>
+    <li>Indicators are masked when stored and shown (for example <code>j.d***@example.com</code>). Secrets are reduced to
+      fingerprints; a registered secret is hashed in the customer's browser before it reaches the server.</li>
+    <li>A company can only monitor domains it has proved it controls (DNS TXT verification), so the tool cannot be used
+      to spy on others.</li>
+    <li>Sources whose terms forbid commercial use (for example Reddit's Data API, Ransomware.live without approval)
+      stay switched off.</li>
+  </ul>
+</section>

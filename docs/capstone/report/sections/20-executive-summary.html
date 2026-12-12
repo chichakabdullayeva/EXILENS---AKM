@@ -1,0 +1,80 @@
+<!-- Section: 2 Executive Summary
+     Owner: Chichak (@chichakabdullayeva). Edit only your own files; see docs/capstone/README.md. -->
+<section class="chapter">
+  <p class="num">02</p>
+  <h1>Executive Summary</h1>
+  <p class="muted">For senior managers and decision-makers. No technical background is assumed.</p>
+
+  <h2>The problem and why it matters</h2>
+  <p>When a company's data leaks, it rarely stays private. Staff email addresses, passwords and internal files are
+  shared in public chat channels, websites and forums, where criminals pick them up to break in, to impersonate the
+  company or to blackmail it. The company usually finds out months later, after the damage is done. A single breach now
+  costs organisations close to five million US dollars on average [1], and stolen passwords remain one of the most
+  common ways attackers get in [3][4].</p>
+
+  <h2>What we built</h2>
+  <p>We built <strong>EXILENS</strong>, an early-warning service that watches the places where leaked company data
+  appears and tells the company as soon as something of theirs shows up. A company registers, proves that it owns its
+  web domain, and EXILENS starts watching automatically. There is nothing to install and no list of sources to
+  maintain.</p>
+  <p>For every discovery, EXILENS shows what was found (with the sensitive part hidden), how serious it is, why it was
+  rated that way, and the first steps to take. Serious discoveries are sent at once to the team's chat, email or
+  ticketing tools. Managers receive a weekly summary and a one-page executive report.</p>
+
+  <div class="kpis">
+    <div><b>25+</b><span>kinds of public sources watched or connectable</span></div>
+    <div><b>6&nbsp;min</b><span>typical time from a public post to its detection (live median)</span></div>
+    <div><b>24/7</b><span>automatic checks, about 600 a day on the live system</span></div>
+    <div><b>3</b><span>languages: English, Azerbaijani, Russian</span></div>
+  </div>
+
+  <h2>What we found</h2>
+  <p><strong>The system works end to end on the live service.</strong> It has been publicly available at exilens.site
+  since 26 November 2026. A leak planted in a watched public channel was detected and the team was alerted within
+  minutes; the typical time from a public post to detection is about six minutes.</p>
+  <p>Monitoring our own test domain produced the following discoveries. Each one is shown with why it matters and what
+  should be done.</p>
+  <table class="t compact" style="break-inside:avoid">
+    <tr><th style="width:30%">What we discovered</th><th style="width:35%">Why it matters</th><th>What to do</th></tr>
+    <tr><td>Leaked data appeared in seven different kinds of place in a single week: leak files, public chat channels,
+      paste sites, public code, look-alike web addresses, email checks and a government list of exploited flaws.</td>
+      <td>Watching one place, or checking now and then, misses most exposures.</td>
+      <td>Monitor continuously and across all kinds of source.</td></tr>
+    <tr><td>The domain had no email protection records.</td>
+      <td>Criminals can send email that appears to come from the company.</td>
+      <td>Publish the two records EXILENS shows; the change takes minutes.</td></tr>
+    <tr><td>Ten registered web addresses that look like ours were reported; some can receive email.</td>
+      <td>Look-alike addresses are ready-made tools for phishing staff and customers.</td>
+      <td>Block them at the email gateway, warn staff and request their takedown.</td></tr>
+    <tr><td>Software listed in the company's inventory had flaws that criminals are actively exploiting.</td>
+      <td>These flaws are used in real attacks now, not in theory.</td>
+      <td>Patch them by the deadline the government list gives.</td></tr>
+    <tr><td>Every discovery still needs a person to confirm that it belongs to the company.</td>
+      <td>Warnings that nobody reviews give no protection.</td>
+      <td>Name a reviewer in each team and read the weekly report.</td></tr>
+  </table>
+
+  <h2>Strategic value</h2>
+  <ul>
+    <li><strong>Earlier response, lower loss:</strong> a leaked password can be reset before it is used.</li>
+    <li><strong>Evidence for regulators and insurers:</strong> every discovery is dated and every decision is recorded.</li>
+    <li><strong>Affordable for smaller companies:</strong> no installation and no security team required to start.</li>
+    <li><strong>Safe by design:</strong> EXILENS hides sensitive values, keeps every customer's data separate and never
+      buys or downloads stolen data.</li>
+  </ul>
+
+  <h2>Conclusions and recommendations</h2>
+  <div class="callout">
+    <h4>What should be done next</h4>
+    <ol>
+      <li><strong>Pilot with two or three local companies</strong> for one month, measuring how many real exposures are
+        found and how quickly they are closed.</li>
+      <li><strong>Assign a named reviewer</strong> in each customer team and switch on the weekly report, so that
+        discoveries are decided, not just collected.</li>
+      <li><strong>Widen coverage through licensed sources</strong> such as commercial search providers and
+        threat-intelligence feeds.</li>
+      <li><strong>Before commercial launch,</strong> commission an independent security test and move to a hosting
+        plan with a service-level agreement.</li>
+    </ol>
+  </div>
+</section>

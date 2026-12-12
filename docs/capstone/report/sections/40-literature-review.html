@@ -1,0 +1,109 @@
+<!-- Section: 4 Literature Review and Referenced Sources
+     Owner: Khayala (@khayalamammadovaa). Edit only your own files; see docs/capstone/README.md. -->
+<section class="chapter">
+  <p class="num">04</p>
+  <h1>Literature Review and Referenced Sources</h1>
+
+  <h2><span class="n">4.1</span>Existing technologies and methodologies</h2>
+  <p><strong>Commercial digital risk protection and cyber threat intelligence platforms</strong> (for example Recorded
+  Future, SpyCloud, Flare, KELA and ZeroFox) monitor open, deep and dark-web sources, infostealer logs and Telegram for
+  their customers. They offer broad coverage and analyst services, but are priced for large enterprises and their
+  scoring is largely proprietary.</p>
+  <p><strong>Free breach-notification services</strong>, most notably Have I Been Pwned, tell an individual or domain
+  owner when their addresses appear in a known breach. Its Pwned Passwords service introduced a k-anonymity range query
+  so that a password can be checked without revealing it [14][15], a technique EXILENS reuses.</p>
+  <p><strong>Open-source reconnaissance tools</strong> such as SpiderFoot, theHarvester and dnstwist automate parts of the
+  attacker's reconnaissance (emails, subdomains, look-alike domains), and the public Certificate Transparency logs,
+  defined in RFC 6962 [12], expose newly issued certificates, including those for phishing domains. These tools are
+  run on demand by an analyst; they do not monitor continuously, attribute ownership or alert.</p>
+  <p><strong>Threat-intelligence sharing platforms</strong> such as MISP and OpenCTI store and exchange indicators in
+  standard formats like STIX 2.1 [13]; they are consumers of the kind of findings EXILENS produces, which is why EXILENS
+  exports to both.</p>
+
+  <h2><span class="n">4.2</span>Industry standards and best practices</h2>
+  <ul>
+    <li><strong>NIST Cybersecurity Framework 2.0</strong> [7] places continuous monitoring of external sources under the
+      Detect function (DE.CM) and threat intelligence under Identify (ID.RA); EXILENS implements both for the
+      external-exposure scope.</li>
+    <li><strong>NIST SP 800-61 Rev. 3</strong> [8] frames incident response as part of risk management; EXILENS's
+      escalation to investigations and its dated evidence support the detection and analysis phase.</li>
+    <li><strong>NIST SP 800-150</strong> [9] describes how to consume and share threat information; EXILENS consumes open
+      sources and shares through STIX/MISP and webhooks.</li>
+    <li><strong>ISO/IEC 27001:2022</strong>, control 5.7 "Threat intelligence" [10], requires collecting and analysing
+      information about threats relevant to the organisation.</li>
+    <li><strong>MITRE ATT&amp;CK</strong> [11] documents the reconnaissance techniques that leaked data feeds:
+      Gather Victim Identity Information (T1589), Search Open Websites/Domains (T1593) and the use of Valid Accounts
+      (T1078). We used it to justify severity (section 3.12).</li>
+    <li><strong>Email authentication standards</strong> SPF (RFC 7208), DMARC (RFC 7489) and MTA-STS (RFC 8461) [16]
+      define the checks in the attack-surface module.</li>
+    <li><strong>OWASP API Security Top 10 (2023)</strong> [17], in particular Broken Object Level Authorization, shaped
+      the tenancy design and its negative tests.</li>
+    <li><strong>GDPR Articles 33 and 34</strong> [18] (72-hour breach notification) explain why the date a leak was
+      detected and the evidence behind it matter to the customer; the same principle of data minimisation shaped
+      masking.</li>
+    <li><strong>Course materials:</strong> the programme's GRC modules on governance, risk and compliance [19] and on
+      incident response, business continuity and disaster recovery [20] informed the risk model (business priority
+      versus technical confidence) and the response playbooks.</li>
+  </ul>
+
+  <h2><span class="n">4.3</span>What is already known about the topic</h2>
+  <ul>
+    <li>Breaches are expensive and slow to contain: USD 4.99 million on average in 2026 [1]; in 2025 the combined time
+      to identify and contain a breach was 241 days [2].</li>
+    <li>Credentials are a leading way in: 22% of breaches in the 2025 DBIR began with credential abuse [3]; the 2026 DBIR
+      reports vulnerability exploitation (31%) overtaking credential abuse (13%) as the top initial access vector [4],
+      which is why EXILENS also watches known exploited vulnerabilities in the customer's software.</li>
+    <li>Telegram became a major venue for selling and publishing stolen data, with a 53% rise in cybercriminal posts in
+      2024 [5]; blocking has shortened channel lifetimes and is pushing activity back to forums [6], so a monitoring
+      system must cover both and discover new channels continuously.</li>
+    <li>Academic work confirms that stolen credentials come from several routes at once. A year-long study of the
+      underground market by Thomas et al. found 1.9 billion usernames and passwords exposed through data breaches,
+      12.4 million potential victims of phishing kits and 788,000 of keyloggers in twelve months [23]. A monitoring system therefore has to
+      watch breach dumps, paste sites and chat channels together, not one source.</li>
+    <li>Underground forums remain a long-lived, large venue: the CrimeBB dataset of Pastrana et al. holds more than
+      48 million posts from about one million accounts across four forums over a decade [24]. The dataset is shared with
+      researchers only under a legal agreement, a reminder that such collection must be governed carefully; EXILENS
+      therefore reads only public forum text from a curated catalog.</li>
+    <li>EPSS shows that only a small share of published vulnerabilities is ever exploited, and that exploitation
+      probability can be estimated from public data [21]; combining KEV and EPSS focuses remediation.</li>
+  </ul>
+
+  <h2><span class="n">4.4</span>Gaps the project addresses</h2>
+  <table class="t compact">
+    <tr><th style="width:30%">Gap in existing solutions</th><th>How EXILENS addresses it</th></tr>
+    <tr><td>Enterprise pricing and onboarding effort</td><td>Self-service sign-up, zero-configuration monitoring after one DNS record.</td></tr>
+    <tr><td>Weak coverage of regional, Russian- and Azerbaijani-language Telegram</td><td>Regional catalog, keyword and snowball discovery, name variants and transliteration, three interface languages.</td></tr>
+    <tr><td>Opaque risk scores</td><td>Written reasons for every point; separate technical confidence and business priority.</td></tr>
+    <tr><td>Monitoring tools that store raw leaked data</td><td>Masking, fingerprints, browser-side hashing and filtering.</td></tr>
+    <tr><td>Recon tools that anyone can point at any company</td><td>Monitoring only after DNS ownership verification.</td></tr>
+    <tr><td>Findings without a decision workflow</td><td>Attribution decisions, investigations, playbooks, response-time metrics.</td></tr>
+  </table>
+
+  <h2><span class="n">4.5</span>References</h2>
+  <ol class="refs">
+    <li>IBM Security. <em>Cost of a Data Breach Report 2026</em>. IBM, July 2026. https://www.ibm.com/reports/data-breach (accessed 9 Dec 2026).</li>
+    <li>IBM Security. <em>Cost of a Data Breach Report 2025</em>. IBM, July 2025. https://www.ibm.com/security/data-breach (accessed 9 Dec 2026).</li>
+    <li>Verizon. <em>2025 Data Breach Investigations Report</em>. Verizon Business, April 2025. https://www.verizon.com/business/resources/reports/dbir/ (accessed 9 Dec 2026).</li>
+    <li>Verizon. <em>2026 Data Breach Investigations Report — Executive Summary</em>. Verizon Business, May 2026. https://www.verizon.com/business/resources/executivebriefs/2026-dbir-executive-summary.pdf (accessed 9 Dec 2026).</li>
+    <li>Kaspersky. "Cybercriminal activity on Telegram surges by 53% in 2024". Kaspersky press release, July 2024. https://www.kaspersky.co.uk/about/press-releases/cybercriminal-activity-on-telegram-surges-by-53-in-2024 (accessed 9 Dec 2026).</li>
+    <li>Kaspersky Digital Footprint Intelligence. "Goodbye, dark Telegram: blocks are pushing the underground out". Securelist, 2025. https://securelist.com/goodbye-dark-telegram/118286/ (accessed 9 Dec 2026).</li>
+    <li>National Institute of Standards and Technology. <em>The NIST Cybersecurity Framework (CSF) 2.0</em>. NIST CSWP 29, February 2024. https://doi.org/10.6028/NIST.CSWP.29</li>
+    <li>Nelson, A., Rekhi, S., Souppaya, M., Scarfone, K. <em>Incident Response Recommendations and Considerations for Cybersecurity Risk Management</em>. NIST SP 800-61 Rev. 3, April 2025. https://doi.org/10.6028/NIST.SP.800-61r3</li>
+    <li>Johnson, C., Badger, L., Waltermire, D., Snyder, J., Skorupka, C. <em>Guide to Cyber Threat Information Sharing</em>. NIST SP 800-150, October 2016. https://doi.org/10.6028/NIST.SP.800-150</li>
+    <li>ISO/IEC 27001:2022 <em>Information security, cybersecurity and privacy protection — Information security management systems — Requirements</em>, Annex A control 5.7 "Threat intelligence". ISO, 2022.</li>
+    <li>The MITRE Corporation. <em>MITRE ATT&amp;CK Enterprise Matrix</em>: T1589, T1593, T1078, T1552, T1190, T1566, T1583.001. https://attack.mitre.org/ (accessed 9 Dec 2026).</li>
+    <li>Laurie, B., Langley, A., Kasper, E. <em>Certificate Transparency</em>. IETF RFC 6962, June 2013. https://www.rfc-editor.org/rfc/rfc6962</li>
+    <li>OASIS. <em>STIX Version 2.1</em>. OASIS Standard, June 2021. https://docs.oasis-open.org/cti/stix/v2.1/stix-v2.1.html</li>
+    <li>Hunt, T. "I've Just Launched Pwned Passwords V2 With Half a Billion Passwords for Download". troyhunt.com, February 2018. https://www.troyhunt.com/ive-just-launched-pwned-passwords-version-2/</li>
+    <li>Ali, J. "Validating Leaked Passwords with k-Anonymity". The Cloudflare Blog, February 2018. https://blog.cloudflare.com/validating-leaked-passwords-with-k-anonymity/</li>
+    <li>Kitterman, S. <em>Sender Policy Framework (SPF)</em>, RFC 7208, 2014; Kucherawy, M., Zwicky, E. (eds.) <em>DMARC</em>, RFC 7489, 2015; Margolis, D. et al. <em>SMTP MTA Strict Transport Security (MTA-STS)</em>, RFC 8461, 2018. https://www.rfc-editor.org/</li>
+    <li>OWASP Foundation. <em>OWASP API Security Top 10 — 2023</em>. https://owasp.org/API-Security/editions/2023/en/0x11-t10/</li>
+    <li>European Parliament and Council. <em>Regulation (EU) 2016/679 (General Data Protection Regulation)</em>, Articles 33–34. Official Journal L 119, 2016.</li>
+    <li>AKM Cyber Programme. <em>GRC — Day 1: GRC Introduction</em> (course materials), 2026.</li>
+    <li>AKM Cyber Programme. <em>GRC — Day 3: Incident Response, Business Continuity and Disaster Recovery Concepts</em> (course materials), 2026.</li>
+    <li>Jacobs, J., Romanosky, S., Edwards, B., Roytman, M., Adjerid, I. "Exploit Prediction Scoring System (EPSS)". arXiv:1908.04856, 2019; scores maintained by FIRST, https://www.first.org/epss/</li>
+    <li>Cybersecurity and Infrastructure Security Agency. <em>Known Exploited Vulnerabilities Catalog</em>. https://www.cisa.gov/known-exploited-vulnerabilities-catalog (accessed 9 Dec 2026).</li>
+    <li>Thomas, K., Li, F., Zand, A., Barrett, J., Ranieri, J., Invernizzi, L., Markov, Y., Comanescu, O., Eranti, V., Moscicki, A., Margolis, D., Paxson, V., Bursztein, E. "Data Breaches, Phishing, or Malware? Understanding the Risks of Stolen Credentials". <em>Proceedings of the 2017 ACM SIGSAC Conference on Computer and Communications Security (CCS)</em>, pp. 1421–1434. ACM, 2017. https://doi.org/10.1145/3133956.3134067</li>
+    <li>Pastrana, S., Thomas, D. R., Hutchings, A., Clayton, R. "CrimeBB: Enabling Cybercrime Research on Underground Forums at Scale". <em>Proceedings of the 2018 World Wide Web Conference (WWW '18)</em>, pp. 1845–1854. ACM, 2018. https://doi.org/10.1145/3178876.3186178</li>
+  </ol>
+</section>

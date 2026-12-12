@@ -1,0 +1,23 @@
+<!-- Section: 3 SME Technical Report — 3.8 Early-warning workflow and reporting
+     Owner: Chichak (@chichakabdullayeva). Edit only your own files; see docs/capstone/README.md. -->
+<section>
+  <h2><span class="n">3.8</span>Early-warning workflow and reporting</h2>
+  <ul>
+    <li><strong>Channels:</strong> Telegram (workspace bot or shared bot), webhooks signed with HMAC (Slack, Discord,
+      SIEM; Microsoft Teams receives an Adaptive Card), ntfy push, email to the asset's owner team, Jira Cloud issues
+      for investigations.</li>
+    <li><strong>Policy:</strong> alerts for assets at Medium priority or above; escalated exposures are always sent;
+      demo and test-context findings are suppressed.</li>
+    <li><strong>Delivery:</strong> a delivery row per finding and channel is claimed under a lease and retried with
+      exponential back-off (30 s up to 1 h). Alerts carry the masked indicator, the owner team and the first playbook
+      step, never the raw value.</li>
+    <li><strong>Reports:</strong> live Overview and Analysis dashboards; a weekly exposure report (webhook and/or
+      Telegram, Monday 06:00 UTC); an executive summary with period comparison and recommended actions (PDF); PDF and
+      CSV exports with masked indicators; STIX 2.1 and MISP exports.</li>
+  </ul>
+  <figure>
+    <img src="img/reports-1920x1080-owner-en.png" alt="">
+    <figcaption><b>Figure 3.</b> The executive summary: new findings, high risk, confirmed exposures and response
+    times against the previous period, with recommended actions. Synthetic workspace.</figcaption>
+  </figure>
+</section>

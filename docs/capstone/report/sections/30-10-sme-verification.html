@@ -1,0 +1,17 @@
+<!-- Section: 3 SME Technical Report — 3.10 How findings were identified and verified
+     Owner: Jamil (@JamilEldarov). Edit only your own files; see docs/capstone/README.md. -->
+<section>
+  <h2><span class="n">3.10</span>How findings were identified and verified</h2>
+  <p>We verified the system with controlled cases against our own domain <code>qa.exilens.site</code> and with
+  synthetic data on reserved example domains. No third-party data was planted or collected for testing.</p>
+  <table class="t compact">
+    <tr><th style="width:4%">#</th><th style="width:26%">Case</th><th style="width:36%">Procedure</th><th>Result</th></tr>
+    <tr><td>V1</td><td>Controlled Telegram leak</td><td>Posted synthetic addresses on the verified domain in a monitored public channel.</td><td>Findings created at the next catalog read; Telegram alert delivered to the workspace chat (live check, 1 December).</td></tr>
+    <tr><td>V2</td><td>Leak dump analysis</td><td>Uploaded a synthetic dump file (<code>test-files/leak-dump-test.txt</code>).</td><td>Only matching lines left the browser; credential pairs and addresses became masked findings (37 in the test workspace).</td></tr>
+    <tr><td>V3</td><td>Canary address</td><td>Registered a canary address and exposed it in a test source.</td><td>Classified as <em>Confirmed exposure</em> automatically and escalated to an investigation.</td></tr>
+    <tr><td>V4</td><td>Email security</td><td>Daily DNS check of the verified domain.</td><td>Missing SPF and DMARC on <code>qa.exilens.site</code> reported as Medium findings, with the exact record to publish.</td></tr>
+    <tr><td>V5</td><td>Known exploited vulnerabilities</td><td>Added "Microsoft Exchange Server" to the software inventory.</td><td>19 CISA KEV entries matched, with EPSS probabilities and ransomware-use flags.</td></tr>
+    <tr><td>V6</td><td>Look-alike domains</td><td>Daily permutation and DNS check.</td><td>10 registered look-alikes reported; those with MX records flagged "can receive email".</td></tr>
+    <tr><td>V7</td><td>Cross-tenant isolation</td><td>Automated browser test signs in as one company and requests another's objects.</td><td>404 for every foreign object (Playwright and API tests in CI).</td></tr>
+  </table>
+</section>

@@ -1,0 +1,33 @@
+<!-- Section: 3 SME Technical Report — 3.6 Ownership confirmation
+     Owner: Cavid (@cavidsafi). Edit only your own files; see docs/capstone/README.md. -->
+<section>
+  <h2><span class="n">3.6</span>Ownership confirmation</h2>
+  <p>Ownership is confirmed at two levels: the company proves it controls a domain before anything is monitored,
+  and an analyst decides whether each finding really belongs to the company.</p>
+  <h3>Domain verification, step by step</h3>
+  <ol>
+    <li>The owner adds a domain as an asset. EXILENS generates a random 256-bit challenge for it.</li>
+    <li>The owner publishes a DNS TXT record at <code>_exilens.&lt;domain&gt;</code> with the value
+      <code>exilens=&lt;challenge&gt;</code>.</li>
+    <li>EXILENS resolves the record (five-second limit, no search suffix) and compares it exactly. If the record is
+      missing or different, the domain stays unverified and the owner sees why.</li>
+    <li>On a match EXILENS stores a domain proof. A domain can be verified by only one workspace, so a second company
+      cannot claim it.</li>
+    <li>Only then does monitoring start, and a finding is attached to the workspace only when the text names the
+      verified domain as a whole token.</li>
+  </ol>
+  <h3>Assets and attribution</h3>
+  <ul>
+    <li><strong>Assets.</strong> Email addresses, usernames, repositories, cloud tenants and documents are registered
+      under a verified domain, each with a business priority (Low, Medium, High, Critical) and, optionally, an owner
+      team that receives its alerts.</li>
+    <li><strong>Finding attribution.</strong> An analyst records a decision on each finding: <em>Confirmed</em>,
+      <em>Rejected</em> (false positive) or <em>Needs evidence</em>, with a reason. Decisions are versioned and audited.</li>
+    <li><strong>Canary addresses.</strong> An address given to a single party proves which party leaked when it is
+      seen, and is confirmed automatically.</li>
+  </ul>
+  <figure>
+    <img src="img/asset-drawer-dns-1920x1080-en.png" alt="">
+    <figcaption><b>Figure 2.</b> Domain ownership verification by DNS TXT record (synthetic workspace).</figcaption>
+  </figure>
+</section>

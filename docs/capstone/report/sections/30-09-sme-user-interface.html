@@ -1,0 +1,52 @@
+<!-- Section: 3 SME Technical Report — 3.9 User interface and dashboard
+     Owner: Khayala (@khayalamammadovaa). Edit only your own files; see docs/capstone/README.md. -->
+<section>
+  <h2><span class="n">3.9</span>User interface and dashboard</h2>
+  <p>Analysts, managers and the platform operator work in one React single-page application, served from the same
+  origin as the API so that the session cookie never leaves the site. The interface is built so that the safe action is
+  the default one: indicators are masked everywhere, every figure on a dashboard can be opened to the findings behind
+  it, and nothing is shown that the data does not support.</p>
+
+  <table class="t compact">
+    <tr><th style="width:24%">Screen</th><th>What the user does there</th></tr>
+    <tr><td>Overview</td><td>Onboarding checklist, high-risk count, new findings, confirmed exposures, findings over time, items needing attention</td></tr>
+    <tr><td>Findings</td><td>Queue of masked findings with risk, exposure state, BPS/TCS, attribution and source; filters, CSV export; detail drawer with score explanation, playbook and decision</td></tr>
+    <tr><td>Assets, Attack surface</td><td>Domains and their DNS verification, emails, brands, repositories, owner teams; email security, subdomains, look-alike domains</td></tr>
+    <tr><td>Dark web, Sources</td><td>Ransomware-claim and onion-page results; automatic monitoring status per source, leak-dump and paste checks</td></tr>
+    <tr><td>Exposure clusters, Investigations</td><td>The same indicator across sources with its timeline; incident records with response timers and Jira links</td></tr>
+    <tr><td>Alerts, Analysis, Reports</td><td>Delivery log per channel; trends and distributions; weekly report and executive summary (PDF)</td></tr>
+    <tr><td>Settings, Admin console</td><td>Members, two-factor sign-in, integrations; for the operator: sources, providers, source health, dark-web settings, backups, audit log</td></tr>
+  </table>
+
+  <h3>Design principles</h3>
+  <ul>
+    <li><strong>Masked by default.</strong> Raw indicators are never sent to the browser; tables, drawers, exports and
+      alerts show the masked value only.</li>
+    <li><strong>No invented numbers.</strong> Every chart and count is computed from stored findings for the current
+      filters; empty states say what is missing (for example "Verify a domain in Assets") instead of showing sample
+      trends. Demonstration data is labelled "Synthetic demo data".</li>
+    <li><strong>Three languages, two themes.</strong> English, Azerbaijani and Russian, with dark and light themes; the
+      choice is remembered.</li>
+    <li><strong>Accessible and responsive.</strong> Keyboard navigation, visible focus, a global search (Ctrl + K) and
+      layouts from 375-pixel phones to 1920-pixel screens. Automated axe-core scans in the end-to-end tests report no
+      serious or critical WCAG 2.1 A/AA violations in either theme.</li>
+  </ul>
+
+  <h3>Processing that stays in the browser</h3>
+  <ul>
+    <li><strong>Leak dumps</strong> are read on the user's device; only the lines that name a verified domain are sent
+      to the server.</li>
+    <li><strong>Images and scanned PDFs</strong> are converted to text in the browser with pdf.js and Tesseract.js
+      (OCR), so the original file is never uploaded.</li>
+    <li><strong>Registered secrets</strong> are hashed in the browser before they are stored, and
+      <strong>document fingerprints</strong> are computed locally, so EXILENS can recognise a leaked secret or document
+      without ever holding it.</li>
+  </ul>
+
+  <figure>
+    <img src="img/findings-1920x1080-owner-en.png" alt="">
+    <figcaption><b>Figure 4.</b> The findings queue produced by the automated end-to-end test: masked indicators, risk
+    level, exposure state, business priority / technical confidence (BPS/TCS), attribution decision and source.
+    Synthetic data on a reserved example domain.</figcaption>
+  </figure>
+</section>

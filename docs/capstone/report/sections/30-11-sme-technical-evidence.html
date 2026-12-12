@@ -1,0 +1,28 @@
+<!-- Section: 3 SME Technical Report — 3.11 Technical evidence
+     Owner: Farid (@su-farid). Edit only your own files; see docs/capstone/README.md. -->
+<section>
+  <h2><span class="n">3.11</span>Technical evidence</h2>
+  <h3>Live system (production, read on 9 December 2026)</h3>
+  <table class="t compact">
+    <tr><th style="width:44%">Measure</th><th>Value</th></tr>
+    <tr><td>Health check <code>/api/v1/health</code></td><td>200, database ok</td></tr>
+    <tr><td>Worker</td><td>active, last heartbeat within the minute; 0 failing sources</td></tr>
+    <tr><td>Automatic checks</td><td>about 550–600 per day (early December)</td></tr>
+    <tr><td>Catalog</td><td>13 public Telegram channels read every 10 minutes, all succeeding</td></tr>
+    <tr><td>Findings across the platform</td><td>165 total, 110 in the last 7 days, 52 high-risk in the last 7 days</td></tr>
+    <tr><td>Test workspace findings by source</td><td>leak dump 37, CISA KEV 19, look-alikes 10, gists 6, Pastebin 6, Telegram 4, email security 2</td></tr>
+    <tr><td>Findings by category (test workspace)</td><td>vulnerability 19, credential 17, employee email 14, brand impersonation 10, public mention 10, username 8, document 3, email security 2, canary 1</td></tr>
+    <tr><td>Time to detect (median)</td><td>6.1 minutes from publication to detection (10 samples)</td></tr>
+    <tr><td>Alert deliveries</td><td>Telegram 27 sent, webhook 7 sent</td></tr>
+  </table>
+  <h3>Automated tests and security checks</h3>
+  <table class="t compact">
+    <tr><th style="width:44%">Suite</th><th>Result</th></tr>
+    <tr><td>Backend (pytest, offline: no test reaches the network)</td><td id="backend-tests">456 passed (61 test modules)</td></tr>
+    <tr><td>Frontend unit tests (Vitest)</td><td id="vitest-tests">41 passed</td></tr>
+    <tr><td>End-to-end, visual and accessibility (Playwright + axe-core)</td><td>34 passed; no serious or critical WCAG 2.1 A/AA violations in dark or light theme</td></tr>
+    <tr><td>Continuous integration</td><td>backend on SQLite and PostgreSQL 17, frontend checks, on every pull request</td></tr>
+    <tr><td>Dependencies</td><td>npm audit: 0 vulnerabilities; pip-audit: no known vulnerabilities (1 December)</td></tr>
+    <tr><td>Transport and headers</td><td>TLS (Let's Encrypt), HSTS, CSP, X-Frame-Options, nosniff, Referrer-Policy, COOP; foreign-origin CORS refused</td></tr>
+  </table>
+</section>

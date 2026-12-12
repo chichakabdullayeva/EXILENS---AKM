@@ -1,0 +1,20 @@
+<!-- Section: 3 SME Technical Report — 3.4 Data collection
+     Owner: Jamil (@JamilEldarov). Edit only your own files; see docs/capstone/README.md. -->
+<section>
+  <h2><span class="n">3.4</span>Data collection</h2>
+  <p>Collection is <strong>fan-out</strong>: a platform catalog of sources is read once and every new item is matched
+  against all verified customer domains, so adding a customer does not multiply requests. Customer-specific checks
+  (breach lookups, certificate logs, DNS) run per verified domain.</p>
+  <table class="t compact">
+    <tr><th style="width:22%">Source family</th><th style="width:34%">Method</th><th style="width:16%">Schedule</th><th>Notes</th></tr>
+    <tr><td>Telegram channels</td><td>MTProto client reads the latest 200 messages plus all since last read</td><td>every 10 min</td><td>Keyword discovery and "snowball" suggestions from forwards and links; admin approval</td></tr>
+    <tr><td>Paste sites</td><td>Raw paste fetch on approved hosts; site search via Brave</td><td>by priority / daily</td><td>Site search enabled by the operator</td></tr>
+    <tr><td>GitHub</td><td>Code search per domain; stream of new public gists</td><td>daily / 10 min</td><td>Gists: up to 300 new per run</td></tr>
+    <tr><td>Forums</td><td>RSS/Atom feeds and forum software endpoints</td><td>hourly</td><td>Added by the operator to the catalog</td></tr>
+    <tr><td>Leak dumps</td><td>File filtered in the customer's browser; only matching lines are sent</td><td>on upload</td><td>OCR for images and scanned PDFs</td></tr>
+    <tr><td>Breach data</td><td>XposedOrNot per email asset</td><td>daily</td><td></td></tr>
+    <tr><td>Attack surface</td><td>CT logs (crt.sh), DNS: SPF, DMARC, DKIM, MTA-STS, subdomains, look-alikes</td><td>daily</td><td>Takedown requests prepared, never sent automatically</td></tr>
+    <tr><td>Dark web</td><td>RansomLook (CC BY 4.0); onion pages from a reviewed allowlist via Tor</td><td>hourly</td><td>Ransomware.live off until written approval</td></tr>
+    <tr><td>Vulnerabilities and phishing</td><td>CISA KEV + FIRST EPSS against the software inventory; phishing feeds</td><td>daily / 6 h</td><td></td></tr>
+  </table>
+</section>

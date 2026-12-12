@@ -1,0 +1,17 @@
+<!-- Section: 5 Project Plan Reflection — 5.2 Technical and professional learnings
+     Owner: Banu (@dreadpiraterobertsss). Edit only your own files; see docs/capstone/README.md. -->
+<section>
+  <h2><span class="n">5.2</span>Technical and professional learnings</h2>
+  <ul>
+    <li>Keeping business logic independent of the user interface made the rebuild safe: the legacy tests stayed the
+      authority and caught regressions.</li>
+    <li>Collecting from real sources is mostly about their rules, limits and failures: rate limits, paid search APIs,
+      terms of use, upstream outages. Source health monitoring and back-off were as important as the parsers.</li>
+    <li>Privacy by design is cheaper at the start: masking and fingerprinting from day one meant we never had to clean
+      raw leaked data out of the database.</li>
+    <li>End-to-end tests with accessibility scans caught problems that unit tests could not, including layout and
+      contrast defects.</li>
+    <li>Writing for two audiences — analysts and managers — is a skill in itself; the executive summary feature came
+      from that lesson.</li>
+  </ul>
+</section>

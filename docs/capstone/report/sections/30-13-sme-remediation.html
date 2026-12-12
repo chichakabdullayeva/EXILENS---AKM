@@ -1,0 +1,19 @@
+<!-- Section: 3 SME Technical Report — 3.13 Mitigation and remediation
+     Owner: Chichak (@chichakabdullayeva). Edit only your own files; see docs/capstone/README.md. -->
+<section>
+  <h2><span class="n">3.13</span>Recommended mitigation and remediation</h2>
+  <table class="t compact">
+    <tr><th style="width:24%">Finding</th><th>Remediation steps (built into EXILENS as playbooks)</th></tr>
+    <tr><td>Credential pair</td><td>Reset the password and revoke sessions; enforce two-factor sign-in; check for reuse on other services; search sign-in logs for use since the post date.</td></tr>
+    <tr><td>API token / secret</td><td>Revoke and rotate the token; review the provider's audit log for use; remove it from the repository history; add secret scanning to CI.</td></tr>
+    <tr><td>Canary / document</td><td>Identify the party that received the canary or document; open an incident; assess personal data for notification duties (GDPR Art. 33/34 where applicable).</td></tr>
+    <tr><td>KEV software</td><td>Patch or apply the vendor mitigation by the CISA due date; restrict exposure; hunt for indicators of compromise.</td></tr>
+    <tr><td>Look-alike domain</td><td>Block it at the mail gateway and proxy; warn staff; send the prepared takedown request to the registrar.</td></tr>
+    <tr><td>Missing SPF / DMARC</td><td>Publish <code>v=spf1 … -all</code>; publish DMARC at <code>p=none</code> with reporting, then move to quarantine and reject.</td></tr>
+    <tr><td>Employee emails</td><td>Targeted phishing awareness for the listed people; make sure two-factor sign-in is on.</td></tr>
+  </table>
+  <p><strong>Platform-level recommendations</strong> for organisations adopting EXILENS: name an owner for finding
+  review with a service-level target (for example, high findings decided within one working day); keep the asset
+  register and priorities current; connect alerts to the existing ticketing or SIEM; review the weekly report in the
+  security meeting.</p>
+</section>

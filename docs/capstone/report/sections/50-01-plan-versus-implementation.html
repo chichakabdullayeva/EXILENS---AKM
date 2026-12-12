@@ -1,0 +1,25 @@
+<!-- Section: 5 Project Plan Reflection — 5.1 Original plan versus actual implementation
+     Owner: Farid (@su-farid). Edit only your own files; see docs/capstone/README.md. -->
+<section class="chapter">
+  <p class="num">05</p>
+  <h1>Project Plan Reflection</h1>
+
+  <h2><span class="n">5.1</span>Original plan versus actual implementation</h2>
+  <p>Our 24-hour hackathon plan put a reliable synthetic end-to-end demonstration first, one scoped live collector
+  second, then a second collector, prioritisation, alert webhooks and, as a stretch goal, scheduled scanning. The
+  final-project plan added the theme's MVP: multi-source collection, entity extraction, ownership and scoring,
+  early-warning alerts and periodic reports.</p>
+  <table class="t compact">
+    <tr><th style="width:20%">Period</th><th style="width:40%">Planned</th><th>Delivered</th></tr>
+    <tr><td>20–21 Nov (hackathon)</td><td>Docker PostgreSQL, regex extraction, Telegram and paste collectors, Streamlit dashboard, scoring, optional alert</td><td>All delivered in the "LeakWatch" prototype, plus scheduled monitoring (the stretch goal). 70 of our 177 commits were made in these two days.</td></tr>
+    <tr><td>23–25 Nov</td><td>Refine the prototype</td><td>Changed course: rebuilt as FastAPI + React to make it a sellable product, keeping the tested logic (release 1.0.0).</td></tr>
+    <tr><td>26–27 Nov</td><td>Final MVP features</td><td>Production deployment; automatic and zero-configuration monitoring; leak-dump analysis; webhooks and weekly report. Final MVP complete on 27 Nov.</td></tr>
+    <tr><td>27 Nov – 2 Dec</td><td>Not planned</td><td>Sales readiness: 2FA, email verification, invitations, Google sign-in, admin console, dark-web intelligence.</td></tr>
+    <tr><td>3–4 Dec</td><td>Documentation</td><td>Interface redesign, detection expansion (timelines, playbooks, KEV/EPSS, phishing feeds), team ownership document, compliance matrix.</td></tr>
+  </table>
+  <p><strong>Assessment.</strong> The core plan was met early and the final MVP was complete a week before the end. The
+  main deviation was the decision to rebuild rather than polish the prototype, which cost three days but produced an
+  architecture that could carry the later features. The main weakness was scope: after the MVP we kept adding features
+  rather than freezing, and documentation and operational tidying (for example curating forum sources and switching on
+  reports in the demonstration workspace) were left until the end.</p>
+</section>

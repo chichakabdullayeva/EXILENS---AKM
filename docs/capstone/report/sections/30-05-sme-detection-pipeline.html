@@ -1,0 +1,30 @@
+<!-- Section: 3 SME Technical Report — 3.5 Detection pipeline
+     Owner: Banu (@dreadpiraterobertsss). Edit only your own files; see docs/capstone/README.md. -->
+<section>
+  <h2><span class="n">3.5</span>Detection pipeline, step by step</h2>
+  <ol>
+    <li><strong>Normalise.</strong> Text is extracted (HTML, PDF, OCR), Unicode-normalised and size-limited.</li>
+    <li><strong>Scope.</strong> The text must name a verified domain as a whole token (or a registered brand variant,
+      canary address, document fingerprint or secret fingerprint). Text that does not is discarded, so nothing about
+      unrelated people is stored.</li>
+    <li><strong>Extract.</strong> <code>detector.extract_entities</code> finds emails on the domain, usernames
+      (<code>user:</code>/<code>login=</code> patterns), document markers (CONFIDENTIAL, PAYROLL…), credential pairs
+      (<code>address:password</code>), API-token formats and other indicator kinds.</li>
+    <li><strong>Mask and fingerprint.</strong> The stored indicator is masked; secrets become SHA-256 fingerprints;
+      documents become winnowed fingerprints.</li>
+    <li><strong>Deduplicate.</strong> A fingerprint of source, location and indicator makes collection idempotent;
+      repeated sightings update the record instead of creating noise.</li>
+    <li><strong>Score</strong> (section 3.7) and <strong>classify</strong> the exposure state.</li>
+    <li><strong>Store evidence</strong> with visibility, validity and environment, and the asset it affects.</li>
+    <li><strong>Correlate.</strong> Identical indicators seen in several sources form an exposure cluster with a
+      timeline.</li>
+    <li><strong>Alert.</strong> If the policy says so, a delivery is queued per channel and sent with back-off.</li>
+  </ol>
+
+  <figure>
+    <img src="img/finding-drawer-1920x1080-en.png" alt="">
+    <figcaption><b>Figure 1.</b> A finding as the analyst sees it: masked indicator, risk, exposure state, "what to do
+    now" playbook, business priority (BPS) and technical confidence (TCS), the written score explanation and the
+    attribution decision. Synthetic demonstration data.</figcaption>
+  </figure>
+</section>

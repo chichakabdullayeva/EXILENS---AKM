@@ -1,0 +1,15 @@
+<!-- Section: 3 SME Technical Report — 3.3 Tools, frameworks and techniques
+     Owner: Farid (@su-farid). Edit only your own files; see docs/capstone/README.md. -->
+<section>
+  <h2><span class="n">3.3</span>Tools, frameworks and techniques</h2>
+  <table class="t">
+    <tr><th style="width:24%">Area</th><th>Tools and techniques</th></tr>
+    <tr><td>Backend</td><td>Python 3.11, FastAPI, SQLAlchemy 2, PostgreSQL 17 (SQLite for tests), Uvicorn, Telethon (Telegram MTProto), dnspython, requests/httpx, BeautifulSoup, pypdf, ReportLab, cryptography (Fernet), Authlib (Google sign-in)</td></tr>
+    <tr><td>Frontend</td><td>React 18, TypeScript 5, Vite 8, Tailwind CSS, Recharts, React Router 7, pdf.js and Tesseract.js (in-browser OCR), IBM Plex fonts bundled locally</td></tr>
+    <tr><td>Detection</td><td>Conservative regular expressions, token-format rules for API keys, name variants (confusables, transliteration), winnowed shingle fingerprints for documents (HMAC-keyed per workspace), SHA-256 fingerprints for secrets, Pwned Passwords k-anonymity range queries</td></tr>
+    <tr><td>Intelligence sources</td><td>Telegram, Pastebin/Rentry, GitHub code search and gists, forum feeds, XposedOrNot breach data, crt.sh (Certificate Transparency), public DNS, RansomLook, reviewed onion pages via Tor, CISA KEV, FIRST EPSS, Phishing.Database, Common Crawl, Brave Search (site queries)</td></tr>
+    <tr><td>Standards and formats</td><td>STIX 2.1 and MISP export, MITRE ATT&amp;CK mapping of the threats watched, SPF/DKIM/DMARC/MTA-STS checks, HMAC-signed webhooks, Microsoft Teams Adaptive Cards</td></tr>
+    <tr><td>Quality</td><td>pytest (offline socket guard), Vitest, Playwright end-to-end tests with axe-core (WCAG 2.1 A/AA), GitHub Actions CI on PostgreSQL 17, npm audit, pip-audit</td></tr>
+    <tr><td>Operations</td><td>Docker, Docker Compose, Northflank, Cloudflare DNS, Let's Encrypt, Resend (email), encrypted backups with S3 SigV4 upload</td></tr>
+  </table>
+</section>

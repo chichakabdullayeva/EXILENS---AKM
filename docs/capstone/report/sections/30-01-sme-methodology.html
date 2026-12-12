@@ -1,0 +1,50 @@
+<!-- Section: 3 SME Technical Report — 3.1 Methodology
+     Owner: Farid (@su-farid). Edit only your own files; see docs/capstone/README.md. -->
+<section class="chapter">
+  <p class="num">03</p>
+  <h1>SME Technical Report</h1>
+  <p class="muted">Structured in the style of a cyber threat intelligence and security assessment report. Intended for
+  subject-matter experts and evaluators.</p>
+
+  <h2><span class="n">3.1</span>Methodology</h2>
+  <p>We followed an iterative design-and-build method in four stages, each closed by tests and a live check:</p>
+  <ol>
+    <li><strong>Prototype (24-hour hackathon, 20–21 November 2026).</strong> A Python/Streamlit prototype
+      ("LeakWatch") proved the core loop on a synthetic target domain: read public Telegram channels and paste URLs,
+      extract entities with regular expressions, store them in PostgreSQL and list them in a dashboard.</li>
+    <li><strong>Product rebuild (23–25 November).</strong> The tested business logic was kept and wrapped in a FastAPI
+      service with a React single-page application, sessions, tenancy and a test harness (release 1.0.0).</li>
+    <li><strong>Capability increments (26 November – 4 December).</strong> Each increment was a pull request with tests:
+      automatic monitoring, zero-configuration discovery, leak-dump analysis, webhooks and weekly reports, two-factor
+      sign-in, invitations, the admin console, dark-web intelligence, the attack-surface module and the expansion of
+      detection (releases 1.1 to 1.26).</li>
+    <li><strong>Validation.</strong> Every increment was deployed to production and verified against our own domain
+      <code>qa.exilens.site</code>, with controlled test leaks, canary addresses and synthetic leak files.</li>
+  </ol>
+  <p>Three principles guided design decisions: <strong>data minimisation</strong> (store masked indicators and
+  fingerprints, never raw secrets), <strong>explainability</strong> (every score has written reasons) and
+  <strong>verifiability</strong> (every claim in the interface comes from stored data; fake trends and unsupported
+  claims were removed, see decision D9 in the repository).</p>
+
+  <h3>Threat model (abridged)</h3>
+  <table class="t compact">
+    <tr><th>Threat</th><th>Mitigation in EXILENS</th></tr>
+    <tr><td>The tool is used to monitor someone else's company</td><td>DNS TXT ownership verification before any monitoring; findings are attached only to the verified domain they name.</td></tr>
+    <tr><td>EXILENS itself becomes a leak</td><td>Masked indicators, hashed secrets, browser-side filtering of leak dumps, encrypted provider keys, audit log.</td></tr>
+    <tr><td>Cross-tenant data access (BOLA)</td><td>Every query is scoped through the authenticated account's company; foreign objects return 404 (decision D6); negative tests in CI.</td></tr>
+    <tr><td>Account takeover of an analyst</td><td>Two-factor sign-in, workspace-enforced 2FA, Pwned Passwords checks, session expiry, CSRF protection, rate limits.</td></tr>
+    <tr><td>Malicious source content (SSRF, HTML, archives)</td><td>Approved hosts only, SSRF-safe fetch, text extraction, size and time limits, no file downloads from onion pages.</td></tr>
+  </table>
+
+  <h3>Assessment scope and rules of engagement</h3>
+  <table class="t compact" style="break-inside:avoid">
+    <tr><th style="width:24%">Item</th><th>Definition</th></tr>
+    <tr><td>Target</td><td>Our own domain <code>qa.exilens.site</code>, verified by DNS, and synthetic data on reserved example domains (<code>example.com</code>, <code>training.example</code>).</td></tr>
+    <tr><td>Period</td><td>20 November – 9 December 2026.</td></tr>
+    <tr><td>Environment</td><td>Production service at exilens.site (release 1.26.1) and the automated test suites in CI.</td></tr>
+    <tr><td>Sources</td><td>Public sources only; dark-web pages from an administrator-reviewed allowlist, read as text through Tor.</td></tr>
+    <tr><td>Rules of engagement</td><td>No sign-in to third-party services, no purchase or download of leaked data, no interaction with threat actors, no third-party data planted.</td></tr>
+    <tr><td>Data handling</td><td>Indicators masked and secrets fingerprinted on collection; figures in this report use synthetic data.</td></tr>
+    <tr><td>Severity scale</td><td>HIGH ≥ 75, MEDIUM ≥ 45, otherwise LOW (section 3.7), mapped to MITRE ATT&amp;CK (section 3.12).</td></tr>
+  </table>
+</section>

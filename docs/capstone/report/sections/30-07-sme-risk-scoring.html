@@ -1,0 +1,57 @@
+<!-- Section: 3 SME Technical Report — 3.7 Risk-scoring engine
+     Owner: Banu (@dreadpiraterobertsss). Edit only your own files; see docs/capstone/README.md. -->
+<section>
+  <h2><span class="n">3.7</span>Risk-scoring engine</h2>
+  <p>Scoring is rules-based and explainable rather than a statistical model, because analysts and auditors must be
+  able to see why a finding was rated as it was. It has two layers.</p>
+  <h3>Layer 1 — finding score and level (<code>app/risk.py</code>)</h3>
+  <p>Each indicator kind starts from a base score; context in the same post adds points; facts checked directly by a
+  collector add more. Every point is written down as a reason. Level: <span class="pill high">HIGH</span> ≥ 75,
+  <span class="pill medium">MEDIUM</span> ≥ 45, otherwise <span class="pill low">LOW</span>.</p>
+  <div class="two">
+    <table class="t compact">
+      <tr><th>Indicator kind</th><th>Base</th></tr>
+      <tr><td>Canary email</td><td>100</td></tr>
+      <tr><td>Registered secret, ransomware claim</td><td>95</td></tr>
+      <tr><td>API token, GitHub secret alert</td><td>90</td></tr>
+      <tr><td>Credential pair (address:password)</td><td>85</td></tr>
+      <tr><td>Document fragment / similar document</td><td>80</td></tr>
+      <tr><td>KEV vulnerability in inventory</td><td>80</td></tr>
+      <tr><td>Phishing URL</td><td>75</td></tr>
+      <tr><td>Dark-web mention, document marker</td><td>70</td></tr>
+      <tr><td>Email on the domain</td><td>60</td></tr>
+      <tr><td>Email-security gap</td><td>55</td></tr>
+      <tr><td>Look-alike domain</td><td>50</td></tr>
+      <tr><td>Username</td><td>40</td></tr>
+      <tr><td>Domain mention</td><td>25</td></tr>
+    </table>
+    <table class="t compact">
+      <tr><th>Modifier</th><th>Points</th></tr>
+      <tr><td>Document marker in the same post</td><td>+15</td></tr>
+      <tr><td>Credential wording (password, api_key, secret=)</td><td>+15</td></tr>
+      <tr><td>Three or more indicator types together</td><td>+10</td></tr>
+      <tr><td>Look-alike domain can receive email (MX)</td><td>+25</td></tr>
+      <tr><td>Domain named on the phishing page</td><td>+15</td></tr>
+      <tr><td>Known ransomware use (CISA KEV)</td><td>+10</td></tr>
+      <tr><td colspan="2" class="small muted">Scores are capped at 100. Example: an employee address on the monitored
+        domain (60) in a post with credential wording (+15) and three indicator types (+10) scores 85, HIGH; the written
+        reasons are stored with the finding.</td></tr>
+    </table>
+  </div>
+  <h3>Layer 2 — exposure state, confidence and escalation (<code>app/context.py</code>)</h3>
+  <ul>
+    <li><strong>TCS</strong> (technical confidence, 0–100) comes from the evidence, including Pwned Passwords
+      k-anonymity checks, and is capped at 40 when public visibility is unproven and at 50 in a test context.</li>
+    <li><strong>BPS</strong> (business priority score) comes from the affected asset or the workspace policy: Low 25,
+      Medium 50, High 75, Critical 100.</li>
+    <li><strong>Exposure state:</strong> <em>Confirmed exposure</em> (canary address, or an exact public match outside
+      a test context), <em>Likely exposure</em> (public secret, document fragment or ransomware claim),
+      <em>Unverified finding</em>, or <em>False positive</em> after an analyst rejection.</li>
+    <li><strong>Escalation</strong> (an incident is opened automatically) when the state is confirmed or likely, BPS ≥ 75
+      and the credential is not known to be inactive.</li>
+  </ul>
+  <p><strong>Justification.</strong> Base scores reflect the attacker's immediate utility: a working credential pair or
+  token gives access, a canary proves a specific leak, while a bare domain mention is weak. Separating TCS from BPS keeps
+  "how sure are we" apart from "how much does it matter to this company", which is the distinction used in
+  intelligence-led risk assessment and avoids a single opaque number.</p>
+</section>

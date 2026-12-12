@@ -1,0 +1,38 @@
+<!-- Section: Appendices A and B
+     Owner: Farid (@su-farid). Edit only your own files; see docs/capstone/README.md. -->
+<section class="chapter">
+  <p class="num">A</p>
+  <h1>Appendix A — Requirement compliance matrix</h1>
+  <p>The full matrix with file paths, tests and evidence for every requirement is in
+  <code>CAPSTONE_COMPLIANCE.md</code> in the repository.</p>
+  <table class="t">
+    <tr><th style="width:44%">Requirement</th><th style="width:14%">Status</th><th>Where</th></tr>
+    <tr><td colspan="3"><strong>24-hour hackathon MVP</strong></td></tr>
+    <tr><td>Keyword search on Telegram and 1–2 paste sites for a synthetic target domain</td><td><span class="pill ok">Met</span></td><td>Delivered in the hackathon prototype; in the product, the Telegram catalog with keyword discovery and Pastebin/Rentry checks</td></tr>
+    <tr><td>Regex / entity extraction: emails, usernames, domains</td><td><span class="pill ok">Met</span></td><td><code>detector.py</code>, <code>signals.py</code></td></tr>
+    <tr><td>Store leak records in PostgreSQL</td><td><span class="pill ok">Met</span></td><td>PostgreSQL 17 in production and CI</td></tr>
+    <tr><td>List or dashboard of matched findings</td><td><span class="pill ok">Met</span></td><td>Findings, Overview, Analysis</td></tr>
+    <tr><td colspan="3"><strong>Final project MVP</strong></td></tr>
+    <tr><td>Multi-source collection: Telegram, paste sites, forums</td><td><span class="pill ok">Met</span></td><td>Collectors for all three; forum sources curated by the operator (S3)</td></tr>
+    <tr><td>Automated entity extraction: email, domain, username, document fragment</td><td><span class="pill ok">Met</span></td><td><code>detector.py</code>, <code>doc_fingerprint.py</code>, <code>secret_rules.py</code></td></tr>
+    <tr><td>Ownership confirmation and risk-scoring engine</td><td><span class="pill ok">Met</span></td><td>DNS TXT verification, attribution decisions, <code>risk.py</code>, <code>context.py</code></td></tr>
+    <tr><td>Early-warning alerting (webhooks / notifications)</td><td><span class="pill ok">Met</span></td><td>Telegram, webhooks, ntfy, owner-team email, Jira</td></tr>
+    <tr><td>Monitoring dashboard with periodic exposure reports</td><td><span class="pill ok">Met</span></td><td>Overview, Analysis, weekly report, executive summary</td></tr>
+  </table>
+  <p class="small muted" id="test-note">Test counts: backend suite run on 9 December 2026 on release 1.26.1.</p>
+
+  <h1 style="font-size:17pt;margin-top:10mm;border-bottom:2px solid var(--ink);padding-bottom:2mm">Appendix B — Glossary</h1>
+  <table class="t compact">
+    <tr><th style="width:24%">Term</th><th>Meaning</th></tr>
+    <tr><td>Finding</td><td>One piece of company data found in a source, with its risk and evidence.</td></tr>
+    <tr><td>Masked indicator</td><td>The found value with most characters hidden, e.g. <code>j.d***@example.com</code>.</td></tr>
+    <tr><td>Verified domain</td><td>A domain whose owner proved control by publishing a DNS TXT record.</td></tr>
+    <tr><td>Attribution decision</td><td>An analyst's ruling that a finding does or does not belong to the company.</td></tr>
+    <tr><td>TCS / BPS</td><td>Technical confidence score / business priority score.</td></tr>
+    <tr><td>Canary address</td><td>An email address given to a single party, so its appearance proves who leaked it.</td></tr>
+    <tr><td>KEV / EPSS</td><td>CISA's list of exploited vulnerabilities / FIRST's exploit probability score.</td></tr>
+    <tr><td>Fan-out</td><td>Reading a shared source once and matching it against every customer.</td></tr>
+    <tr><td>Lease</td><td>A database lock that makes sure only one worker runs a given job at a time.</td></tr>
+    <tr><td>Webhook</td><td>An automatic message from EXILENS to another system (chat, SIEM, ticketing).</td></tr>
+  </table>
+</section>

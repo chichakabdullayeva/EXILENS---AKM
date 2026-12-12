@@ -1,0 +1,33 @@
+<!-- Section: 3 SME Technical Report — 3.2 System architecture
+     Owner: Farid (@su-farid). Edit only your own files; see docs/capstone/README.md. -->
+<section>
+  <h2><span class="n">3.2</span>System architecture</h2>
+  <div class="arch">
+    <div class="row" style="grid-template-columns:repeat(5,1fr)">
+      <div class="box"><b>Telegram</b>13 catalog channels, keyword and snowball discovery</div>
+      <div class="box"><b>Paste sites</b>Pastebin, Rentry, GitHub gists, GitLab snippets</div>
+      <div class="box"><b>Forums</b>RSS/Atom, phpBB, XenForo, Discourse, MyBB, vBulletin</div>
+      <div class="box"><b>Leak dumps</b>filtered in the browser, matching lines only</div>
+      <div class="box"><b>Other intelligence</b>CT logs, DNS, breaches, ransomware sites, Tor allowlist, KEV, phishing feeds</div>
+    </div>
+    <div class="arrow">▼ scheduled jobs under database leases</div>
+    <div class="row" style="grid-template-columns:1fr">
+      <div class="box accent"><b>Worker — <code>monitor.py</code></b>collect → normalise → extract entities → match verified domain → mask / hash → deduplicate (fingerprint) → score → classify → store evidence → correlate → queue alerts → deliver with retries</div>
+    </div>
+    <div class="arrow">▼ shared database only</div>
+    <div class="row" style="grid-template-columns:1fr 1.4fr 1fr">
+      <div class="box dark"><b>PostgreSQL 17</b>findings, evidence, assets, decisions, deliveries, audit log</div>
+      <div class="box accent"><b>Web service — FastAPI</b>154 REST endpoints under <code>/api/v1</code>; session cookie + CSRF; security headers; serves the React SPA</div>
+      <div class="box"><b>React SPA</b>workspace pages, admin console; EN/AZ/RU; dark and light</div>
+    </div>
+    <div class="arrow">▼ alerts</div>
+    <div class="row" style="grid-template-columns:repeat(5,1fr)">
+      <div class="box">Telegram bot</div><div class="box">Signed webhooks (Slack, Teams, SIEM)</div>
+      <div class="box">Email (owner team)</div><div class="box">ntfy push</div><div class="box">Jira Cloud</div>
+    </div>
+  </div>
+  <p>The web service and the worker are the same Docker image started with different commands and share only the
+  database. Jobs run under database leases, so exactly one process reads each source once per interval even if
+  several workers run. Production runs on Northflank (web service, worker, managed PostgreSQL 17) behind Cloudflare
+  DNS with TLS.</p>
+</section>

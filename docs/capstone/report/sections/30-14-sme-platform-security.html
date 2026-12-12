@@ -1,0 +1,19 @@
+<!-- Section: 3 SME Technical Report — 3.14 Security of the platform itself
+     Owner: Cavid (@cavidsafi). Edit only your own files; see docs/capstone/README.md. -->
+<section>
+  <h2><span class="n">3.14</span>Security of the platform itself</h2>
+  <ul>
+    <li><strong>Sessions:</strong> HttpOnly, SameSite=Strict cookie; CSRF token derived from the session and required in
+      a header; origin and fetch-site checks; idle and absolute expiry.</li>
+    <li><strong>Accounts:</strong> email verification, two-factor sign-in with recovery codes, Google sign-in,
+      invitations, roles (Owner, Analyst), workspace-wide 2FA requirement, Pwned Passwords on new passwords.</li>
+    <li><strong>Data protection:</strong> masking, browser-side hashing and filtering, Fernet-encrypted provider keys,
+      encrypted backups, 400-day audit log of every change.</li>
+    <li><strong>Isolation:</strong> every query scoped to the authenticated company; uniform 404 for foreign objects.</li>
+    <li><strong>Transport and browser:</strong> TLS with HSTS, Content Security Policy, frame, MIME-type, referrer and
+      opener policies; requests from foreign origins refused.</li>
+    <li><strong>Secure development:</strong> every change through a pull request with CI; tests run with network access
+      blocked; dependency audits with npm audit and pip-audit; configuration and secrets only in environment variables,
+      with example files in the repository.</li>
+  </ul>
+</section>
